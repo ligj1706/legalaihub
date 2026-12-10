@@ -8,17 +8,17 @@
 
 Open-source projects related to legal work — from the infrastructure layer to end-user products:
 
-- **MCP servers** — connect official legal data to any MCP-capable agent
-- **Agent skills** — reusable procedures and prompt packs for legal tasks
-- **Open-weight models** — legal and legal-adapted LLMs you can download and run
-- **Data & corpora** — statute scrapers, court scrapers, corpus builders
-- **Retrieval & citation tooling** — citation parsing, verification, legal search
-- **Benchmarks** — evaluation suites and rubrics for legal AI
-- **Full-stack platforms** — self-hostable legal AI you can run as a whole product
-- **Agent frameworks** — multi-agent orchestration and harnesses for legal work
-- **General agent harnesses** — coding/agent harnesses legal projects are built on
-- **Document processing** — OCR, redaction, redlining, diffing for legal files
-- **Other lists** — related indexes worth reading
+- **Full-stack Legal Platforms** — Self-hostable or open-source platforms you can run as a whole product.
+- **Legal Agent Frameworks & Orchestration** — Agent frameworks, multi-agent orchestration, and harnesses built for legal work.
+- **MCP Servers** — Model Context Protocol servers exposing legal data and tools to any MCP-capable agent.
+- **Agent Skills & Prompt Packs** — Reusable SKILL.md / prompt packages encoding legal procedures.
+- **Open-weight Legal Models** — Legal-domain and legal-adapted language models you can download and run.
+- **Data & Corpora (code only)** — Repositories that ship the code to build a legal dataset — statute scrapers, court scrapers, corpus builders.
+- **Retrieval & Citation Tooling** — Citation parsing, verification, legal search, and RAG infrastructure.
+- **Document Processing** — OCR, parsing, redaction, redlining, and document diffing for legal files.
+- **Benchmarks & Evaluation** — Evaluation suites, benchmarks, and rubrics for legal AI.
+- **Other Awesome Lists** — Other legal open-source indexes — read these too.
+- **General Agent Harnesses (legal-ready)** — General-purpose agent harnesses that legal projects are actually built on.
 
 **How to read it:**
 

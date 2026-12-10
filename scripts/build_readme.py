@@ -24,7 +24,7 @@ for _r in rows:
 SECTIONS = [
     ("platform", "Full-stack Legal Platforms", "可自托管或开源的完整法律 AI 平台",
      "Self-hostable or open-source platforms you can run as a whole product.",
-     "可自托管或开源的完整法律 AI 平台。"),
+     "合同审查、法律研究、案件管理等一体化工作台，可整体部署。"),
     ("harness", "Legal Agent Frameworks & Orchestration", "法律 Agent 框架与编排",
      "Agent frameworks, multi-agent orchestration, and harnesses built for legal work.",
      "面向法律工作的 agent 框架、多 agent 编排与 harness。"),
@@ -85,17 +85,7 @@ HEADER_EN = """# Legal AI Hub
 
 Open-source projects related to legal work — from the infrastructure layer to end-user products:
 
-- **MCP servers** — connect official legal data to any MCP-capable agent
-- **Agent skills** — reusable procedures and prompt packs for legal tasks
-- **Open-weight models** — legal and legal-adapted LLMs you can download and run
-- **Data & corpora** — statute scrapers, court scrapers, corpus builders
-- **Retrieval & citation tooling** — citation parsing, verification, legal search
-- **Benchmarks** — evaluation suites and rubrics for legal AI
-- **Full-stack platforms** — self-hostable legal AI you can run as a whole product
-- **Agent frameworks** — multi-agent orchestration and harnesses for legal work
-- **General agent harnesses** — coding/agent harnesses legal projects are built on
-- **Document processing** — OCR, redaction, redlining, diffing for legal files
-- **Other lists** — related indexes worth reading
+{CATLIST_EN}
 
 **How to read it:**
 
@@ -123,17 +113,7 @@ HEADER_ZH = """# 法律 AI Hub
 
 收录**与法律工作相关的开源项目**，从底层基础设施到面向终端用户的产品：
 
-- **MCP 服务器** —— 把官方法律数据接入任意支持 MCP 的 agent
-- **Agent 技能** —— 可复用的法律任务流程与提示词包
-- **开源模型** —— 可下载运行的法律领域语言模型
-- **数据与语料** —— 法条爬虫、法院爬虫、语料构建
-- **检索与引证工具** —— 引证解析、核验、法律检索
-- **评测基准** —— 法律 AI 的评测集与 rubric
-- **全栈平台** —— 可自托管、能整体跑起来的法律 AI
-- **Agent 框架** —— 面向法律工作的多 agent 编排与 harness
-- **通用 Harness** —— 法律项目实际基于的通用 agent harness
-- **文档处理** —— 法律文件的 OCR、脱敏、红线、比对
-- **其他索引** —— 值得一看的相关清单
+{CATLIST_ZH}
 
 **怎么看：**
 
@@ -152,7 +132,43 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 """
 
 def build(zh=False):
-    h = HEADER_ZH if zh else HEADER_EN
+    # 开头分类说明与目录都从 SECTIONS 生成，名称和顺序天然一致
+    blurb = {
+        "platform": ("Full-stack platforms — self-hostable legal AI you can run as a whole product",
+                     "全栈平台 —— 可自托管、能整体跑起来的法律 AI 产品"),
+        "harness": ("Agent frameworks — multi-agent orchestration and harnesses for legal work",
+                    "Agent 框架 —— 面向法律工作的多 agent 编排与 harness"),
+        "mcp": ("MCP servers — connect official legal data to any MCP-capable agent",
+                "MCP 服务器 —— 把官方法律数据接入任意支持 MCP 的 agent"),
+        "skills": ("Agent skills — reusable procedures and prompt packs for legal tasks",
+                   "Agent 技能 —— 可复用的法律任务流程与提示词包"),
+        "model": ("Open-weight models — legal and legal-adapted LLMs you can download and run",
+                  "开源模型 —— 可下载运行的法律领域语言模型"),
+        "data": ("Data & corpora — statute scrapers, court scrapers, corpus builders",
+                 "数据与语料 —— 法条爬虫、法院爬虫、语料构建"),
+        "retrieval": ("Retrieval & citation tooling — citation parsing, verification, legal search",
+                      "检索与引证工具 —— 引证解析、核验、法律检索"),
+        "docproc": ("Document processing — OCR, redaction, redlining, diffing for legal files",
+                    "文档处理 —— 法律文件的 OCR、脱敏、红线、比对"),
+        "benchmark": ("Benchmarks — evaluation suites and rubrics for legal AI",
+                      "评测基准 —— 法律 AI 的评测集与 rubric"),
+        "awesome": ("Other lists — related indexes worth reading",
+                    "其他索引 —— 值得一看的相关清单"),
+        "general": ("General agent harnesses — coding/agent harnesses legal projects are built on",
+                    "通用 Harness —— 法律项目实际基于的通用 agent harness"),
+    }
+    lines = []
+    for k, en, cn, den, dcn in SECTIONS:
+        if not any(r["cat"] == k for r in rows):
+            continue
+        name = cn if zh else en
+        desc = dcn if zh else den
+        if zh:
+            lines.append(f"- **{name}**：{desc}") if name not in desc else lines.append(f"- **{name}**")
+        else:
+            lines.append(f"- **{name}** — {desc}")
+    catlist = "\n".join(lines)
+    h = (HEADER_ZH if zh else HEADER_EN).replace("{CATLIST_ZH}" if zh else "{CATLIST_EN}", catlist)
     out = [h]
     # TOC
     toc = ["## Contents\n"] if not zh else ["## 目录\n"]
