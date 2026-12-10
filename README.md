@@ -67,7 +67,6 @@ Self-hostable or open-source platforms you can run as a whole product.
 - [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — ⚠️ للبحث الأولي فقط — ليس استشارة قانونية. For preliminary research only — not legal advice. · `MIT` 🟢 2026-12-02
 - [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱 · 🟢 2026-07-11
 - [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
-- [OneC0de/legal-ai-architect-toolkit](https://github.com/OneC0de/legal-ai-architect-toolkit) — The Legal AI Architect Toolkit · `MIT` 🟢 2026-04-30
 - [sanketjadhav09/ClearClause-Legal-AI-Assistant](https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant) — ⚖️ ClearClause — A Legal AI Assistant · `MIT` 🟢 2026-06-06
 - [varunreddy03-builds/vidhi-legal-platform](https://github.com/varunreddy03-builds/vidhi-legal-platform) — AI assists. Sources support. Graphs connect. Logic verifies. Lawyers decide. · 🟢 2026-11-19
 - [Vaquill-AI/google-docs-addon](https://github.com/Vaquill-AI/google-docs-addon) — Legal AI contract copilot for Google Docs. Svelte 5 + Apps Script thin client with native tracked-change redlines, review, drafting, and grounded c… · `Sv` `Apache` 🟢 2026-09-06
@@ -95,6 +94,8 @@ Agent frameworks, multi-agent orchestration, and harnesses built for legal work.
 General-purpose agent harnesses that legal projects are actually built on.
 
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness: Everything is a Plugin. · `TS` `MIT` 🟢 2026-12-05
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — Open-source coding agent for the terminal — a Claude Code alternative. · `TS` `MIT` 🟢 2026-12-10
+- [earendil-works/pi](https://github.com/earendil-works/pi) — Minimal, extensible terminal coding agent harness — agent loop, TUI, and coding CLI; a Claude Code alternative. · `TS` `MIT` 🟢 2026-12-10
 - [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — Your lightweight open-source personal agent. · `Py` `MIT` 🟢 2026-12-10
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. · `Rs` `MIT` 🟢 2026-12-10
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — A reliable coding agent for complex software engineering tasks. · `Go` `MIT` 🟢 2026-11-12

@@ -2784,19 +2784,6 @@
   "desc_zh": "巴西判例 AI（JurisprudênciaIA）MCP"
  },
  {
-  "full": "OneC0de/legal-ai-architect-toolkit",
-  "url": "https://github.com/OneC0de/legal-ai-architect-toolkit",
-  "desc": "The Legal AI Architect Toolkit",
-  "stars": 15,
-  "lang": "",
-  "lic": "MIT",
-  "status": "🟢",
-  "pushed": "2026-04-30",
-  "cat": "platform",
-  "src": "gh",
-  "desc_zh": "法律 AI 架构师工具箱"
- },
- {
   "full": "wahidur028/Legal-Query-RAG",
   "url": "https://github.com/wahidur028/Legal-Query-RAG",
   "desc": "Legal Query RAG (LQ-RAG)",
@@ -4662,5 +4649,31 @@
   "src": "gh",
   "status": "🔴",
   "desc_zh": "S2ORC —— Semantic Scholar 开放研究语料库：8100 万+ 全文论文（JSON），广泛用于法律与科学检索"
+ },
+ {
+  "full": "anomalyco/opencode",
+  "url": "https://github.com/anomalyco/opencode",
+  "desc": "Open-source coding agent for the terminal — a Claude Code alternative.",
+  "desc_zh": "终端里的开源 coding agent，Claude Code 的替代品。",
+  "stars": 232208,
+  "lang": "TS",
+  "lic": "MIT",
+  "status": "🟢",
+  "pushed": "2026-12-10",
+  "cat": "general",
+  "src": "gh"
+ },
+ {
+  "full": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "desc": "Minimal, extensible terminal coding agent harness — agent loop, TUI, and coding CLI; a Claude Code alternative.",
+  "desc_zh": "极简可扩展的终端 coding agent harness——agent loop、TUI 与 coding CLI，Claude Code 的替代品。",
+  "stars": 126556,
+  "lang": "TS",
+  "lic": "MIT",
+  "status": "🟢",
+  "pushed": "2026-12-10",
+  "cat": "general",
+  "src": "gh"
  }
 ]

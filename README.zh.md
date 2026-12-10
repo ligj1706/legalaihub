@@ -67,7 +67,6 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — 仅供初步检索——不构成法律意见 · `MIT` 🟢 2026-12-02
 - [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱 · 🟢 2026-07-11
 - [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
-- [OneC0de/legal-ai-architect-toolkit](https://github.com/OneC0de/legal-ai-architect-toolkit) — 法律 AI 架构师工具箱 · `MIT` 🟢 2026-04-30
 - [sanketjadhav09/ClearClause-Legal-AI-Assistant](https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant) — ClearClause —— 法律 AI 助理 · `MIT` 🟢 2026-06-06
 - [varunreddy03-builds/vidhi-legal-platform](https://github.com/varunreddy03-builds/vidhi-legal-platform) — AI 辅助，资料支撑，图谱连接，逻辑验证，律师决定 · 🟢 2026-11-19
 - [Vaquill-AI/google-docs-addon](https://github.com/Vaquill-AI/google-docs-addon) — 面向 Google Docs 的法律 AI 合同 Copilot。Svelte 5 + Apps Script 轻客户端，带原生修订痕迹红线 · `Sv` `Apache` 🟢 2026-09-06
@@ -95,6 +94,8 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 法律项目实际基于的通用 agent harness。
 
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness：一切皆插件 · `TS` `MIT` 🟢 2026-12-05
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) — 终端里的开源 coding agent，Claude Code 的替代品。 · `TS` `MIT` 🟢 2026-12-10
+- [earendil-works/pi](https://github.com/earendil-works/pi) — 极简可扩展的终端 coding agent harness——agent loop、TUI 与 coding CLI，Claude Code 的替代品。 · `TS` `MIT` 🟢 2026-12-10
 - [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — 轻量开源个人 agent · `Py` `MIT` 🟢 2026-12-10
 - [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — 开源 Rust coding agent，支持终端、Web 与桌面。任意模型、多 agent 编队、MCP 与插件、操作系统沙箱 · `Rs` `MIT` 🟢 2026-12-10
 - [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — 面向复杂软件工程任务的可靠 coding agent · `Go` `MIT` 🟢 2026-11-12
