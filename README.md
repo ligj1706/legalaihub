@@ -258,7 +258,7 @@ Legal-domain and legal-adapted language models you can download and run.
 - [Azure-Samples/ally-legal-assistant](https://github.com/Azure-Samples/ally-legal-assistant) — Ally – AI Contract Assistant is a Word plugin using Azure OpenAI for contract analysis, real-time Q&A, and auto-markup. · `JS` 🟡 2025-04-29
 - [Ranjith00005/LawLens](https://github.com/Ranjith00005/LawLens) — AI-powered legal research assistant providing legal advisory, case outcome prediction, and report generation from PDF documents using FastAPI, Stre… · `Py` `MIT` 🟢 2026-09-07
 - [medelman17/blackstone-api](https://github.com/medelman17/blackstone-api) — Blackstone is a spaCy model and library for processing long-form, unstructured legal text. Here, we wrap Blackstone with a performant API layer wri… · `Py` 🔴 2021-01-12
-- [Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding](https://github.com/Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding) — — · 🟢 2026-08-15
+- [Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding](https://github.com/Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding) — Bengali legal document understanding with LLMs. · 🟢 2026-08-15
 - [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench) — The official repo for our paper: LegalAgentBench: Evaluating LLM Agents in Legal Domainl · `Py` 🟢 2026-04-10
 - [aieng-abdullah/production-rag-assistant](https://github.com/aieng-abdullah/production-rag-assistant) — RAG for legal and academic documents with quote-level verification: each claim cites a source chunk, the quoted text is checked word for word, and… · `Py` `MIT` 🟢 2026-10-24
 - [suryanshgupta9933/Law-GPT](https://github.com/suryanshgupta9933/Law-GPT) — Chatbot for Indian Law using Llama-7B-chat using Langchain integration and Streamlit UI. · `Py` `MIT` 🔴 2023-09-24
@@ -412,7 +412,7 @@ Evaluation suites, benchmarks, and rubrics for legal AI.
 - [mjyanna/legal-ai-data](https://github.com/mjyanna/legal-ai-data) — A curated collection of legal AI datasets and benchmarks, with data structures, task types, evaluation methods, and links to original resources. · 🟢 2026-11-10
 - [alshehriamal1994/uk-statute-retrieval](https://github.com/alshehriamal1994/uk-statute-retrieval) — Neural Reranking for UK Statutory Retrieval · `MIT` 🟢 2026-06-07
 - [raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation](https://github.com/raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation) — Legal Contract LLM: QLoRA Fine-Tuning with Before/After Evaluation · `None` 🟢 2026-10-06
-- [SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering](https://github.com/SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering) — — · `None` 🟢 2026-03-11
+- [SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering](https://github.com/SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering) — RAG framework for Nepali legal domain question answering. · `None` 🟢 2026-03-11
 - [Sergey-Kit/hybrid-retrieval-over-russian-tax-law](https://github.com/Sergey-Kit/hybrid-retrieval-over-russian-tax-law) — P3 — hybrid retrieval over Russian tax law · 🟢 2026-10-28
 
 ## Other Awesome Lists

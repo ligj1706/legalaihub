@@ -9,7 +9,8 @@
   "status": "🟡",
   "pushed": "2025-01-04",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "ChatLaw：A Powerful LLM Tailored for Chinese Legal. 中文法律大模型"
  },
  {
   "full": "hiddendevj/Crawler_Illegal_Cases_In_China",
@@ -21,7 +22,8 @@
   "status": "🟢",
   "pushed": "2026-03-12",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从业者了解我国相关法律，避免触碰数据合规红线。"
  },
  {
   "full": "open-legal-products/mike",
@@ -33,7 +35,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开源法律 AI 平台"
  },
  {
   "full": "chrisryugj/korean-law-mcp",
@@ -45,7 +48,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "MCP 服务器：AI 从法制处原文检索法令与判例，并核验引用出处"
  },
  {
   "full": "zubair-trabzada/ai-legal-claude",
@@ -57,7 +61,8 @@
   "status": "🟢",
   "pushed": "2026-03-27",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Claude Code 的 AI 法律助理技能"
  },
  {
   "full": "harveyai/harvey-labs",
@@ -69,7 +74,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于评估和提升 agent 处理法律工作能力的基准"
  },
  {
   "full": "ankane/awesome-legal",
@@ -81,7 +87,8 @@
   "status": "🟢",
   "pushed": "2026-07-04",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向公司的免费法律文书模板合集（是文档不是 AI 代码，仅供参考）"
  },
  {
   "full": "freelawproject/courtlistener",
@@ -93,7 +100,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "可全文检索的法院数据档案库，收录判决书、口头辩论、法官等持续增长的数据"
  },
  {
   "full": "lawve-ai/awesome-legal-skills",
@@ -105,7 +113,8 @@
   "status": "🟢",
   "pushed": "2026-10-19",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "精选的 Agent 技能清单，用于自动化法律工作"
  },
  {
   "full": "pengxiao-song/awesome-chinese-legal-resources",
@@ -117,7 +126,8 @@
   "status": "🔴",
   "pushed": "2023-06-20",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "📝 An Awesome Collection of Chinese Legal Dataset and Relevant Resources. 致力于收集全面的中文法律数据源"
  },
  {
   "full": "AndrewZhe/lawyer-llama",
@@ -129,7 +139,8 @@
   "status": "🔴",
   "pushed": "2024-08-28",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中文法律LLaMA (LLaMA for Chinese legel domain)"
  },
  {
   "full": "DevnorsAI/devnors-data-python",
@@ -141,7 +152,8 @@
   "status": "🟢",
   "pushed": "2026-09-15",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual Report,税号开票,Tax Invoice,失信核查,Dishonest Judgment Deb…"
  },
  {
   "full": "FudanDISC/DISC-LawLLM",
@@ -153,7 +165,8 @@
   "status": "🟡",
   "pushed": "2025-05-27",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "[中文法律大模型] DISC-LawLLM: an intelligent legal system powered by large language models (LLMs) to provide a wide range of legal services."
  },
  {
   "full": "DevnorsAI/devnors-data-mcp",
@@ -165,7 +178,8 @@
   "status": "🟢",
   "pushed": "2026-09-15",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Devnors Data - MCP Server: MCP,Model Context Protocol,Claude,Cursor,WorkBuddy,接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual…"
  },
  {
   "full": "LexPredict/lexpredict-lexnlp",
@@ -177,7 +191,8 @@
   "status": "🔴",
   "pushed": "2024-05-27",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LexNLP —— 面向法律与监管文本的开源 NLP 库（抽取日期、金额、引证、定义）"
  },
  {
   "full": "Liquid-Legal-Institute/Legal-Text-Analytics",
@@ -189,7 +204,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律文本分析领域的资源、方法与工具精选"
  },
  {
   "full": "ICLRandD/Blackstone",
@@ -201,7 +217,8 @@
   "status": "🔴",
   "pushed": "2024-07-16",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于非结构化法律文本 NLP 的 spaCy 处理管线与模型"
  },
  {
   "full": "HazyResearch/legalbench",
@@ -213,7 +230,8 @@
   "status": "🟢",
   "pushed": "2026-03-30",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "对基础模型法律推理能力进行评测的开放科学项目"
  },
  {
   "full": "openaccountants/openaccountants",
@@ -225,7 +243,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 AI 的开放税务技能：2,000+ 技能，覆盖 190+ 国家和地区，每个数字都引用法条。可用于 ChatGPT、Claude 等"
  },
  {
   "full": "evolsb/claude-legal-skill",
@@ -237,7 +256,8 @@
   "status": "🟢",
   "pushed": "2026-07-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI 合同审查技能：CUAD 风险识别、市场基准对比、律师可直接使用的红线建议。兼容 Claude 等"
  },
  {
   "full": "worldwidelaw/legal-sources",
@@ -249,7 +269,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "由 Legal Data Hunter agent 维护的开放法律数据采集脚本，覆盖 110+ 国家"
  },
  {
   "full": "ahmeabd/italia-corpus",
@@ -261,7 +282,8 @@
   "status": "🟢",
   "pushed": "2026-07-18",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "持续更新的意大利立法机读语料库"
  },
  {
   "full": "open-compass/LawBench",
@@ -273,7 +295,8 @@
   "status": "🔴",
   "pushed": "2023-11-13",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "评测大语言模型法律知识能力的基准"
  },
  {
   "full": "neelguha/legal-ml-datasets",
@@ -285,7 +308,8 @@
   "status": "🟢",
   "pushed": "2026-04-19",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于法律机器学习的数据集与任务合集"
  },
  {
   "full": "shawnpang/startup-founder-skills",
@@ -297,7 +321,8 @@
   "status": "🟢",
   "pushed": "2026-03-16",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向科技创业者的 AI agent 技能——融资、销售、产品、招聘、工程、法律、运营和增长"
  },
  {
   "full": "irlab-sdu/fuzi.mingcha",
@@ -309,7 +334,8 @@
   "status": "🟡",
   "pushed": "2025-07-30",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。"
  },
  {
   "full": "nevillegrech/gigahorse-toolchain",
@@ -321,7 +347,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "以太坊智能合约的二进制提升与分析框架"
  },
  {
   "full": "aa0101181514/tw-legal-rag",
@@ -333,7 +360,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,289 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。"
  },
  {
   "full": "ttttccxxui/legal-prompts-for-gpt",
@@ -345,7 +373,8 @@
   "status": "🔴",
   "pushed": "2023-03-15",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "一个开源的法律提示词集"
  },
  {
   "full": "wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution",
@@ -357,7 +386,8 @@
   "status": "🔴",
   "pushed": "2024-11-06",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本次竞赛的参赛方案，与 Jiang Yan、Guan Shuicheng 合作完成"
  },
  {
   "full": "w95/awesome-claude-corporate-skills",
@@ -369,7 +399,8 @@
   "status": "🟢",
   "pushed": "2026-02-26",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "166 个可直接使用的 Claude AI 技能，按企业职能组织——高管、财务、HR、市场、销售等"
  },
  {
   "full": "DCCouncil/law-xml",
@@ -381,7 +412,8 @@
   "status": "🟢",
   "pushed": "2026-12-03",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "华盛顿特区法条与法典，XML 格式"
  },
  {
   "full": "thomasunise/casecite",
@@ -393,7 +425,8 @@
   "status": "🟢",
   "pushed": "2026-11-05",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CaseCite —— 开源、可自托管的法 RAG 判例研究与文档分析平台"
  },
  {
   "full": "maastrichtlawtech/awesome-legal-nlp",
@@ -405,7 +438,8 @@
   "status": "🟡",
   "pushed": "2025-10-14",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "来自全网的法律 NLP（LegalNLP）资源精选"
  },
  {
   "full": "lawglance/lawglance",
@@ -417,7 +451,8 @@
   "status": "🟢",
   "pushed": "2026-09-21",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "免费开源的、基于 RAG 的 AI 法律助理"
  },
  {
   "full": "Ramseygithub/ai-legal-compliance-assistant",
@@ -429,7 +464,8 @@
   "status": "🟢",
   "pushed": "2026-02-03",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI 法律合规助理：针对酒精饮料定价法规，抽取、分析并解释纽约州法规"
  },
  {
   "full": "Jeryi-Sun/LLM-and-Law",
@@ -441,7 +477,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本仓库专门汇总法律领域大语言模型相关论文"
  },
  {
   "full": "openlegaldata/awesome-legal-data",
@@ -453,7 +490,8 @@
   "status": "🟢",
   "pushed": "2026-12-01",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律文本处理的数据集与资源合集"
  },
  {
   "full": "CSlawyer1985/contract-review-pro",
@@ -465,7 +503,8 @@
   "status": "🟢",
   "pushed": "2026-08-14",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用"
  },
  {
   "full": "CSHaitao/Awesome-LegalAI-Resources",
@@ -477,7 +516,8 @@
   "status": "🔴",
   "pushed": "2023-07-15",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本仓库旨在汇集全部 LegalAI 数据，推动智能司法系统开发"
  },
  {
   "full": "ilhamfp/pasal",
@@ -489,7 +529,8 @@
   "status": "🟢",
   "pushed": "2026-03-01",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Pasal.id —— 首个开放的 AI 原生印尼法律平台。MCP 服务器 + REST API + Web 应用，让 AI 获得有依据的法律数据访问"
  },
  {
   "full": "Vaquill-AI/awesome-legaltech",
@@ -501,7 +542,8 @@
   "status": "🟢",
   "pushed": "2026-10-26",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "精选 LegalTech 资源清单——开源平台、AI 模型、MCP 服务器、公司、数据集等"
  },
  {
   "full": "coastalcph/lex-glue",
@@ -513,7 +555,8 @@
   "status": "🟡",
   "pushed": "2025-07-23",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LexGLUE：英文法律语言理解基准数据集"
  },
  {
   "full": "sybil-solutions/all-historical-evidence-of-jesus-christ",
@@ -525,7 +568,8 @@
   "status": "🟢",
   "pushed": "2026-10-27",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "耶稣的历史证据档案：研究资料（PDF）、新约、诺斯替与经外福音书、教会文献"
  },
  {
   "full": "lawchat-oss/mcp-taiwan-legal-db",
@@ -537,7 +581,8 @@
   "status": "🟢",
   "pushed": "2026-10-21",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent"
  },
  {
   "full": "rohasnagpal/legal-ai-skills",
@@ -549,7 +594,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "90 秒搭建一个 AI 驱动的全服务律所"
  },
  {
   "full": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
@@ -561,7 +607,8 @@
   "status": "🟢",
   "pushed": "2026-10-03",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于合同分析、法律研究和诉讼的开源法律 AI"
  },
  {
   "full": "zeroentropy-ai/legalbenchrag",
@@ -573,7 +620,8 @@
   "status": "🟡",
   "pushed": "2025-05-30",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalBench-RAG 论文的配套仓库"
  },
  {
   "full": "el1ght/aulite",
@@ -585,7 +633,8 @@
   "status": "🟢",
   "pushed": "2026-06-14",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 AI 系统的欧盟 AI 法案合规代理"
  },
  {
   "full": "QiYao-Wang/AutoPatent",
@@ -597,7 +646,8 @@
   "status": "🟢",
   "pushed": "2026-01-04",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AutoPatent 官方仓库（JCIP 2026）"
  },
  {
   "full": "Paparusi/legal-ai-agent",
@@ -609,7 +659,8 @@
   "status": "🟢",
   "pushed": "2026-03-21",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "越南语 | 英语"
  },
  {
   "full": "AI-WorkDeck/aiworkdeck",
@@ -621,7 +672,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK. 开源法律 AI 文档工作台"
  },
  {
   "full": "harvard-lil/capstone",
@@ -633,7 +685,8 @@
   "status": "🔴",
   "pushed": "2024-09-10",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "判例访问项目（CAP）——把 690 万份美国法院判决转为结构化数据的脚本"
  },
  {
   "full": "yinhao0214/pkulaw_spider",
@@ -645,7 +698,8 @@
   "status": "🔴",
   "pushed": "2018-06-10",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "爬取北大法宝网http://www.pkulaw.cn/Case/"
  },
  {
   "full": "microsoft/mattercenter",
@@ -657,7 +711,8 @@
   "status": "🔴",
   "pushed": "2023-07-07",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "微软公司法务部（CELA）与 Office 扩展团队合作开发的庭审中心（Matter Center）"
  },
  {
   "full": "lilialla/awesome-legal-ai-zh",
@@ -669,7 +724,8 @@
   "status": "🟢",
   "pushed": "2026-10-28",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list"
  },
  {
   "full": "zh-xx/legal-assistant-skills",
@@ -681,7 +737,8 @@
   "status": "🟢",
   "pushed": "2026-04-18",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律工作的 AI 助理技能。兼容 Claude Code、Codex 等平台"
  },
  {
   "full": "elenanereiss/Legal-Entity-Recognition",
@@ -693,7 +750,8 @@
   "status": "🔴",
   "pushed": "2022-10-19",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "德语法律文书命名实体识别数据集"
  },
  {
   "full": "muellerberndt/smashing-smart-contracts",
@@ -705,7 +763,8 @@
   "status": "🔴",
   "pushed": "2019-08-12",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "关于基于符号执行的 EVM 智能合约安全分析的文章"
  },
  {
   "full": "Golden2002/legal-research-skill",
@@ -717,7 +776,8 @@
   "status": "🟢",
   "pushed": "2026-08-28",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本项目提供一套专业的法律检索 Agent Skill，可用于 Cursor、Claude Code、OpenCode 等 AI 编程工具。无论是非法律专业人士需要了解法律知识，还是法律从业者进行法律检索，都能提供系统性的法律规范查找与整理服务。"
  },
  {
   "full": "xiaodingfeng/contract-review",
@@ -729,7 +789,8 @@
   "status": "🟢",
   "pushed": "2026-08-05",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答和受控联网搜索。【 ChatGPT逆向文生文，文生图为爱发电网站 https://gpt.fengzhengx.cn 】"
  },
  {
   "full": "myx666/LeCaRD",
@@ -741,7 +802,8 @@
   "status": "🔴",
   "pushed": "2024-01-02",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中文法律案例检索数据集"
  },
  {
   "full": "harvard-lil/olaw",
@@ -753,7 +815,8 @@
   "status": "🔴",
   "pushed": "2024-10-29",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI + 法律 API：面向法律 AI 用户体验研究的、基于工具的 RAG 工作台"
  },
  {
   "full": "usyd-blockchain/vandal",
@@ -765,7 +828,8 @@
   "status": "🟢",
   "pushed": "2026-04-13",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "以太坊智能合约字节码的静态程序分析框架"
  },
  {
   "full": "HKUST-KnowComp/NewtonBench",
@@ -777,7 +841,8 @@
   "status": "🟢",
   "pushed": "2026-02-27",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "NewtonBench：评测 LLM agent 科学定律发现泛化能力的基准（ICLR 2026）"
  },
  {
   "full": "llSourcell/InstantLegalDotAI",
@@ -789,7 +854,8 @@
   "status": "🟡",
   "pushed": "2025-08-19",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 AI 生成法律文书的完整 Web 应用"
  },
  {
   "full": "openlegaldata/oldp",
@@ -801,7 +867,8 @@
   "status": "🟢",
   "pushed": "2026-12-04",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放法律数据平台"
  },
  {
   "full": "tomasonjo-labs/legal-tech-chat",
@@ -813,7 +880,8 @@
   "status": "🟡",
   "pushed": "2025-06-03",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 LangChain 从 CUAD 合同中抽取结构化数据、构建知识图谱，并通过 LangGraph agent 查询洞察"
  },
  {
   "full": "Vaquill-AI/open-india-law",
@@ -825,7 +893,8 @@
   "status": "🟢",
   "pushed": "2026-11-17",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放结构化的印度一手法律数据：最高法院与全部 25 个高等法院的 3,250 万条判决片段"
  },
  {
   "full": "duhu2000/dsh-mcp-connector",
@@ -837,7 +906,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "DeepSeek Harness 的 MCP 连接器：连接企业、金融、法律、专利与研究数据的数据市场"
  },
  {
   "full": "ThomasMoreAI/legal-skills-open",
@@ -849,7 +919,8 @@
   "status": "🟢",
   "pushed": "2026-10-12",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 MCP 兼容 agent 的开放法律 AI 技能库（SKILL.md）——18,000+ 技能、54 个法域、410+ 插件"
  },
  {
   "full": "bukosabino/justicio",
@@ -861,7 +932,8 @@
   "status": "🔴",
   "pushed": "2024-07-17",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于西班牙官方公报（BOE）法律数据的检索式助理"
  },
  {
   "full": "Breakend/PileOfLaw",
@@ -873,7 +945,8 @@
   "status": "🔴",
   "pushed": "2022-06-30",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律任务、用于预训练语言模型的数据集"
  },
  {
   "full": "zoharbabin/due-diligence-agents",
@@ -885,7 +958,8 @@
   "status": "🟢",
   "pushed": "2026-12-04",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律标注一种风险，财务标注另一种"
  },
  {
   "full": "eigenweltlabs/legalwork",
@@ -897,7 +971,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "harness",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalWork —— Eigenwelt Labs 出品的律所本地 computer-use agent。在本机审阅、红线与起草文书"
  },
  {
   "full": "isaacus-dev/open-australian-legal-corpus-creator",
@@ -909,7 +984,8 @@
   "status": "🟡",
   "pushed": "2025-05-26",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于创建和更新“开放澳大利亚法律语料库”的代码——首个也是唯一的多法域开放语料库"
  },
  {
   "full": "AlphaMao1/AlphaMao_Skills",
@@ -921,7 +997,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "可直接使用的 AI agent 技能：正式合同审查、创作者追踪、结构化思考、多周学习、UI 等"
  },
  {
   "full": "prinz-ai/prinzbench",
@@ -933,7 +1010,8 @@
   "status": "🟢",
   "pushed": "2026-11-28",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "prinzbench —— 私有基准，按 LLM 开展法律研究与分析、定位法源的能力排名"
  },
  {
   "full": "LouisTsai-Csie/awesome-smart-contract-analysis-tools",
@@ -945,7 +1023,8 @@
   "status": "🔴",
   "pushed": "2024-03-30",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "智能合约分析工具精选"
  },
  {
   "full": "Azure-Samples/graphrag-legalcases-postgres",
@@ -957,7 +1036,8 @@
   "status": "🟡",
   "pushed": "2025-03-06",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 Azure 上 PostgreSQL 的生成式 AI 能力构建的法律研究 Copilot 示例方案"
  },
  {
   "full": "neo4j-product-examples/graphrag-contract-review",
@@ -969,7 +1049,8 @@
   "status": "🔴",
   "pushed": "2024-11-02",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "合同审查 Agent 演示"
  },
  {
   "full": "foxminchan/LawKnowledge",
@@ -981,7 +1062,8 @@
   "status": "🔴",
   "pushed": "2024-03-17",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于越南法典与法律文书数据库的法律知识检索问答应用"
  },
  {
   "full": "thunlp/LEVEN",
@@ -993,7 +1075,8 @@
   "status": "🔴",
   "pushed": "2023-08-04",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "ACL2022 Findings 论文“LEVEN：大规模中文法律事件检测数据集”的代码与数据"
  },
  {
   "full": "pa1nrui1/legal-skills",
@@ -1005,7 +1088,8 @@
   "status": "🟢",
   "pushed": "2026-07-03",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 AI agent 的中文法律工作流技能"
  },
  {
   "full": "akunikkola/claude-for-legal-finland",
@@ -1017,7 +1101,8 @@
   "status": "🟢",
   "pushed": "2026-10-11",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向芬兰法律工作的开源 Claude 技能与插件"
  },
  {
   "full": "lawflow-boop/LawLink",
@@ -1029,7 +1114,8 @@
   "status": "🟢",
   "pushed": "2026-11-02",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management."
  },
  {
   "full": "crane-in-clear-sky/WorkWit-AI-Agent",
@@ -1041,7 +1127,8 @@
   "status": "🟢",
   "pushed": "2026-08-27",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "WorkWit —— 自托管、开源（MIT）的企业 AI agent 平台，用于办公自动化，内置合同审查"
  },
  {
   "full": "discover-legal/BigLaw",
@@ -1053,7 +1140,8 @@
   "status": "🟢",
   "pushed": "2026-12-03",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律工作的 AI"
  },
  {
   "full": "CSHaitao/LexEval",
@@ -1065,7 +1153,8 @@
   "status": "🔴",
   "pushed": "2024-10-30",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LexEval：法律领域大语言模型综合评测基准"
  },
  {
   "full": "ZongziForu/cn-law-hub",
@@ -1077,7 +1166,8 @@
   "status": "🟢",
   "pushed": "2026-10-15",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中国法条与法律法规检索 Agent Skill｜Chinese legal research Agent Skill for retrieving and verifying Chinese laws from official sources｜支持具体法条检索、现行有效核验、10 个官方法律数据源"
  },
  {
   "full": "GPTScan/GPTScan",
@@ -1089,7 +1179,8 @@
   "status": "🟡",
   "pushed": "2024-12-11",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "ICSE'24 GPTScan：结合 GPT 与程序分析检测智能合约逻辑漏洞"
  },
  {
   "full": "vanga/indian-high-court-judgments",
@@ -1101,7 +1192,8 @@
   "status": "🟢",
   "pushed": "2026-11-23",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "抓取印度高等法院判决的代码，数据集通过 AWS 开放数据交换发布"
  },
  {
   "full": "lixx21/legal-document-assistant",
@@ -1113,7 +1205,8 @@
   "status": "🔴",
   "pushed": "2024-09-08",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用于查询法律文档的 RAG 应用"
  },
  {
   "full": "caipeijia833/doc-redaction",
@@ -1125,7 +1218,8 @@
   "status": "🟢",
   "pushed": "2026-10-03",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本地优先的离线文档脱敏与还原：办公文档、法律案卷、图片、音视频"
  },
  {
   "full": "THUIR/LeCaRDv2",
@@ -1137,7 +1231,8 @@
   "status": "🟡",
   "pushed": "2024-12-29",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "大规模中文法律案例检索数据集"
  },
  {
   "full": "Ali-Marandi/FinLegal-Chat",
@@ -1149,7 +1244,8 @@
   "status": "🟢",
   "pushed": "2026-08-26",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向金融法律文档分析的 AI 聊天机器人"
  },
  {
   "full": "paveldevyatov/refund-anything-ai-prompt",
@@ -1161,7 +1257,8 @@
   "status": "🟢",
   "pushed": "2026-10-06",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI 提示词与 agent 技能，帮你把钱要回来——订阅、数字购买、预订。先礼后兵"
  },
  {
   "full": "wesky820/china-law-case-analysis-skills",
@@ -1173,7 +1270,8 @@
   "status": "🟢",
   "pushed": "2026-07-30",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "通过类案裁判方法和案例库，形成中国法律类案分析skills"
  },
  {
   "full": "OpenNyAI/Opennyai",
@@ -1185,7 +1283,8 @@
   "status": "🟢",
   "pushed": "2026-04-01",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "OpenNyAI：高效的印度法律文书 NLP 管线"
  },
  {
   "full": "Vaquill-AI/open-us-law",
@@ -1197,7 +1296,8 @@
   "status": "🟢",
   "pushed": "2026-11-24",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放结构化的美国一手法律语料：500 万+ 条目，涵盖法条、法规、宪法、法院规则等"
  },
  {
   "full": "hieuphung97/dely",
@@ -1209,7 +1309,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "多 harness 控制协议：把请求转成经批准的设计契约，编排隔离的工人会话"
  },
  {
   "full": "vanga/indian-supreme-court-judgments",
@@ -1221,7 +1322,8 @@
   "status": "🟢",
   "pushed": "2026-10-14",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "抓取印度最高法院判决的代码，数据集通过 AWS 开放数据交换发布"
  },
  {
   "full": "UpstageAI/korean-tax-calc-mcp",
@@ -1233,7 +1335,8 @@
   "status": "🟢",
   "pushed": "2026-12-04",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "韩国税务计算 MCP 服务器：企业税、所得税、增值税、非居民预扣税、外籍劳工单一税等"
  },
  {
   "full": "Liquid-Legal-Institute/Legal-LLMs-GPTs",
@@ -1245,7 +1348,8 @@
   "status": "🔴",
   "pushed": "2023-04-13",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律的大语言模型与生成式预训练 Transformer"
  },
  {
   "full": "Legal-NLP-EkStep/legal_NER",
@@ -1257,7 +1361,8 @@
   "status": "🔴",
   "pushed": "2024-05-15",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "OpenNyAI：开发开源软件与数据集，推动 AI 驱动的法律解决方案"
  },
  {
   "full": "NisaarAgharia/Indian-LawyerGPT",
@@ -1269,7 +1374,8 @@
   "status": "🔴",
   "pushed": "2024-02-04",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 QLoRA 微调 Falcon-7B 与 LLaMA 2，构建深入理解印度法律的 AI 模型"
  },
  {
   "full": "qingyun1022/smart_contract_reviewer",
@@ -1281,7 +1387,8 @@
   "status": "🟡",
   "pushed": "2025-05-14",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "智能合同审查系统是一个基于人工智能的合同分析工具，旨在帮助法律专业人员和企业快速识别合同中的风险条款，提供法律建议，并生成专业的审查报告。"
  },
  {
   "full": "reglab/casehold",
@@ -1293,7 +1400,8 @@
   "status": "🔴",
   "pushed": "2023-03-27",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Zheng 与 Guha 等人 2021 年论文《预训练何时有用？评估法律领域的自监督学习》的代码仓库"
  },
  {
   "full": "run-llama/legal-kb",
@@ -1305,7 +1413,8 @@
   "status": "🟢",
   "pushed": "2026-11-03",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律文档知识库。Index v2 演示"
  },
  {
   "full": "CTU-LinguTechies/VN-Law-Advisor",
@@ -1317,7 +1426,8 @@
   "status": "🔴",
   "pushed": "2024-01-11",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于越南法律汇编与法规数据库的法律知识检索问答应用"
  },
  {
   "full": "ConsenSysDiligence/mythx-cli",
@@ -1329,7 +1439,8 @@
   "status": "🔴",
   "pushed": "2024-03-20",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "MythX 智能合约安全分析 API 的命令行工具"
  },
  {
   "full": "jamietso/Tabular_Review",
@@ -1341,7 +1452,8 @@
   "status": "🟢",
   "pushed": "2026-01-27",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律从业者的 AI 表格化审阅工具"
  },
  {
   "full": "adityaprasad-sudo/ExploreSingapore",
@@ -1353,7 +1465,8 @@
   "status": "🟢",
   "pushed": "2026-04-21",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向新加坡法律、政策与历史的精密 RAG 智能引擎"
  },
  {
   "full": "Dai-shen/LAiW",
@@ -1365,7 +1478,8 @@
   "status": "🔴",
   "pushed": "2024-07-03",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LAiW：中文法律大语言模型基准"
  },
  {
   "full": "firica/legalai",
@@ -1377,7 +1491,8 @@
   "status": "🔴",
   "pushed": "2024-07-07",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向欧盟 AI 法规的 AI 助理"
  },
  {
   "full": "nguyenthai-duong/Deploying-RAG-on-Kubernetes-with-Jenkins-for-Legal-Document-Retrieval",
@@ -1389,7 +1504,8 @@
   "status": "🟡",
   "pushed": "2025-08-10",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "在混合 GCP 架构上构建并部署可扩展的 LLM 检索 API，含完整 CI/CD、IaC 与监控"
  },
  {
   "full": "smartbugs/smartbugs-results",
@@ -1401,7 +1517,8 @@
   "status": "🔴",
   "pushed": "2020-07-24",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本仓库包含 9 款工具对 47,587 份智能合约的漏洞分析原始结果"
  },
  {
   "full": "billvsme/train_law_llm",
@@ -1413,7 +1530,8 @@
   "status": "🔴",
   "pushed": "2023-12-27",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "✏️0成本LLM微调上手项目，⚡️一步一步使用colab训练法律LLM，基于microsoft/phi-1_5、chatglm3，包含lora微调，全参微调"
  },
  {
   "full": "i-dot-ai/lex",
@@ -1425,7 +1543,8 @@
   "status": "🟢",
   "pushed": "2026-12-06",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 AI agent 与研究者的英国法律 API"
  },
  {
   "full": "sure-scale/doc-haus",
@@ -1437,7 +1556,8 @@
   "status": "🟢",
   "pushed": "2026-11-28",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开源法律 AI agent。文档留在你的硬盘，红线以 Word 修订痕迹返回。OpenCode 分支"
  },
  {
   "full": "Vaquill-AI/ms-word-addin",
@@ -1449,7 +1569,8 @@
   "status": "🟢",
   "pushed": "2026-10-01",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Word 插件形式的开源法律 AI 助理——合同审查、playbook、起草与法律研究任务面板"
  },
  {
   "full": "TilmanLudewigtHaufe/GraphAugmented-Legal-RAG",
@@ -1461,7 +1582,8 @@
   "status": "🔴",
   "pushed": "2024-09-22",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "从非结构化法律文本构建知识图谱，并用于图谱增强的 RAG"
  },
  {
   "full": "DependableSystemsLab/SolidiFI",
@@ -1473,7 +1595,8 @@
   "status": "🔴",
   "pushed": "2024-02-03",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "SolidiFI：通过缺陷注入系统性评估智能合约静态分析工具的自动化框架"
  },
  {
   "full": "AnjaneyaTripathi/knowledge_graph",
@@ -1485,7 +1608,8 @@
   "status": "🔴",
   "pushed": "2022-02-15",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于 SEC 网站诉讼公告文本的法律文档知识图谱"
  },
  {
   "full": "jonashertner/opencaselaw",
@@ -1497,7 +1621,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放瑞士法律语料 + MCP 服务器：100 万+ 法院判决（1875 年至今）、2.4 万部法律、1000 万条引证图谱、45 个 MCP 工具"
  },
  {
   "full": "Azure-Samples/ally-legal-assistant",
@@ -1509,7 +1634,8 @@
   "status": "🟡",
   "pushed": "2025-04-29",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Ally —— AI 合同助理，基于 Azure OpenAI 的 Word 插件，提供合同分析、实时问答与自动批注"
  },
  {
   "full": "sboghossian/master-claude-for-legal",
@@ -1521,7 +1647,8 @@
   "status": "🟢",
   "pushed": "2026-05-18",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律团队使用 Claude 的主技能包"
  },
  {
   "full": "trusthlt/mining-legal-arguments",
@@ -1533,7 +1660,8 @@
   "status": "🔴",
   "pushed": "2023-05-15",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "挖掘法院判决中的法律论证——数据与软件"
  },
  {
   "full": "hoorangyee/LRAGE",
@@ -1545,7 +1673,8 @@
   "status": "🟢",
   "pushed": "2026-07-03",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "专为法律领域适配的 RAG 管线评测框架"
  },
  {
   "full": "OssamaLouati/Legal-AI_Project",
@@ -1557,7 +1686,8 @@
   "status": "🟢",
   "pushed": "2026-03-15",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "自动化法律文书分析平台，把繁琐的分析流程自动化"
  },
  {
   "full": "antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT",
@@ -1569,7 +1699,8 @@
   "status": "🟢",
   "pushed": "2026-07-24",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律 RAG 聊天机器人——越南法律问答 API"
  },
  {
   "full": "bcefghj/multi-agent-contract-review",
@@ -1581,7 +1712,8 @@
   "status": "🟢",
   "pushed": "2026-04-05",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "多Agent智能合同审查系统 Python/Java/Go"
  },
  {
   "full": "crytic/diffusc",
@@ -1593,7 +1725,8 @@
   "status": "🔴",
   "pushed": "2024-03-25",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "简化智能合约升级审阅的实验性工具"
  },
  {
   "full": "JKerbin/SCO-Smart-Contract-Obfuscation-Tool",
@@ -1605,7 +1738,8 @@
   "status": "🟡",
   "pushed": "2025-03-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "可视化、高度集成的一体化代码混淆工具，专用于智能合约源码"
  },
  {
   "full": "meta-models/legal-agent-workshop",
@@ -1617,7 +1751,8 @@
   "status": "🟢",
   "pushed": "2026-11-06",
   "cat": "harness",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "使用 Muse Code 与 Muse Spark 构建 AI 法律 agent 的代码"
  },
  {
   "full": "XMUDeepLIT/LegalGraphRAG",
@@ -1629,7 +1764,8 @@
   "status": "🟢",
   "pushed": "2026-10-31",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalGraphRAG：用于可靠法律推理的多 agent 图谱检索增强生成（ACL'26 Main）官方代码"
  },
  {
   "full": "Ranjith00005/LawLens",
@@ -1641,7 +1777,8 @@
   "status": "🟢",
   "pushed": "2026-09-07",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI 法律研究助理，从 PDF 文档中提供法律咨询、案件结果预测与报告生成"
  },
  {
   "full": "mazulo/leis-mcp",
@@ -1653,7 +1790,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "MCP 服务器：在 Claude 及任意 AI 助手中检索并引用巴西立法，提供 120 万+ 条法律原文"
  },
  {
   "full": "NEU-ZHA/legal-ai-skills",
@@ -1665,7 +1803,8 @@
   "status": "🟢",
   "pushed": "2026-11-25",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向北大法宝、引证与 DOCX 工作流的开源法律 AI agent 技能"
  },
  {
   "full": "borghei/AI-Skills-German-Law",
@@ -1677,7 +1816,8 @@
   "status": "🟢",
   "pushed": "2026-12-03",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向德国法律实务与欧盟合规的 AI 技能"
  },
  {
   "full": "JustVugg/judicex",
@@ -1689,7 +1829,8 @@
   "status": "🟢",
   "pushed": "2026-05-16",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向有据可依的法律起草、事项分析与可验证答案的开源法律 AI 工作台"
  },
  {
   "full": "harvard-lil/cap-examples",
@@ -1701,7 +1842,8 @@
   "status": "🔴",
   "pushed": "2022-09-13",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开始使用 case.law 的示例"
  },
  {
   "full": "Mahender22/legal-mcp",
@@ -1713,7 +1855,8 @@
   "status": "🟢",
   "pushed": "2026-06-19",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "首个全面的美国法律 MCP 服务器——为 AI 助手提供判例、引证、案件管理与法院文件"
  },
  {
   "full": "open-agreements/open-agreements",
@@ -1725,7 +1868,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放的一手资料美国法律内容——实务指南、50 州调研、审阅清单与标准协议"
  },
  {
   "full": "cakho6179/AI_RAG_LEGAL",
@@ -1737,7 +1881,8 @@
   "status": "🟢",
   "pushed": "2026-08-10",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalRAG —— 面向越南的 AI 法律助理"
  },
  {
   "full": "cc-archive/legaldb",
@@ -1749,7 +1894,8 @@
   "status": "🟢",
   "pushed": "2026-02-26",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CC 法律数据库：以 Django 网站形式精选的全球判例与学术资料库"
  },
  {
   "full": "meowwkhoa/End-To-End-Agentic-RAG-Workflow-for-Answering-Vietnamese-Legal-Traffic-questions",
@@ -1761,7 +1907,8 @@
   "status": "🟡",
   "pushed": "2025-04-02",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 Jenkins 在 K8s 上部署 agentic RAG 工作流，回答越南交通法问题"
  },
  {
   "full": "evolsb/legal-redline-tools",
@@ -1773,7 +1920,8 @@
   "status": "🟢",
   "pushed": "2026-07-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "从合同审查生成带修订痕迹的 Word 文档与红线 PDF——律师真正会发出去的那种交付物"
  },
  {
   "full": "notch776/law_rag_system",
@@ -1785,7 +1933,8 @@
   "status": "🟢",
   "pushed": "2026-06-28",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "企业法 agent 系统，采用创新的检索与上下文策略"
  },
  {
   "full": "AbhaySingh71/AI-Lawyer-RAG-with-Deepseek",
@@ -1797,7 +1946,8 @@
   "status": "🟡",
   "pushed": "2025-07-15",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI Lawyer：基于 DeepSeek、Ollama RAG 与 LangChain 的智能推理法律助理"
  },
  {
   "full": "leo123-tto/case-board",
@@ -1809,7 +1959,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "案件看板 CaseBoard · 免费律师案件管理软件与本地优先法律 AI 办案工作台 (0.4.x 开源源码；0.5 新版免费下载见 lawtools.top) | Local-first Legal AI Workbench & Lawyer Case Management for macOS & Windows"
  },
  {
   "full": "Gingernaut/Robot-Lawyer",
@@ -1821,7 +1972,8 @@
   "status": "🔴",
   "pushed": "2017-10-04",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "帮助生成法律文书的友好聊天机器人。获 CourtHack2016 冠军"
  },
  {
   "full": "medelman17/blackstone-api",
@@ -1833,7 +1985,8 @@
   "status": "🔴",
   "pushed": "2021-01-12",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Blackstone 是处理长篇非结构化法律文本的 spaCy 模型与库"
  },
  {
   "full": "judsonmitchell/ClinicCases",
@@ -1845,7 +1998,8 @@
   "status": "🔴",
   "pushed": "2023-09-30",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "ClinicCases：专为法学院诊所设计的 Web 案件管理系统"
  },
  {
   "full": "gasgauge/gasgauge.github.io",
@@ -1857,19 +2011,21 @@
   "status": "🔴",
   "pushed": "2021-05-06",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Gas Gauge 官网：分析智能合约 Gas 耗尽漏洞的安全工具"
  },
  {
   "full": "Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding",
   "url": "https://github.com/Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding",
-  "desc": "",
+  "desc": "Bengali legal document understanding with LLMs.",
   "stars": 60,
   "lang": "",
   "lic": "",
   "status": "🟢",
   "pushed": "2026-08-15",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用大语言模型理解孟加拉语法律文书"
  },
  {
   "full": "param20h/PDF-Assistant-RAG",
@@ -1881,7 +2037,8 @@
   "status": "🟢",
   "pushed": "2026-08-19",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "PDF-Assistant-RAG：完整的生产级 AI 文档助理，可上传复杂 PDF、财务报告等"
  },
  {
   "full": "AI4CharityPL/kancelaria-lex",
@@ -1893,7 +2050,8 @@
   "status": "🟢",
   "pushed": "2026-08-23",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "完全本地化的波兰法律案卷 AI——设计上杜绝编造引证。免费使用"
  },
  {
   "full": "adelevie/walverine",
@@ -1905,7 +2063,8 @@
   "status": "🔴",
   "pushed": "2014-05-07",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 Node 抽取判例引证"
  },
  {
   "full": "msmahdinejad/iran-bourse-mcp",
@@ -1917,7 +2076,8 @@
   "status": "🟢",
   "pushed": "2026-12-02",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "MCP 服务器：为 AI agent 提供德黑兰证券交易所与 Codal 的完整数据"
  },
  {
   "full": "cool-japan/legalis",
@@ -1929,7 +2089,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Legalis-RS：用 Rust 解析、分析与模拟法律法规的框架"
  },
  {
   "full": "CSHaitao/LegalAgentBench",
@@ -1941,7 +2102,8 @@
   "status": "🟢",
   "pushed": "2026-04-10",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalAgentBench：法律领域 LLM agent 评测（论文官方仓库）"
  },
  {
   "full": "CSHaitao/LexRAG",
@@ -1953,7 +2115,8 @@
   "status": "🟡",
   "pushed": "2025-03-03",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "多轮法律咨询对话中的 RAG 评测"
  },
  {
   "full": "vivy-yi/Greater-China-Legal",
@@ -1965,7 +2128,8 @@
   "status": "🟢",
   "pushed": "2026-08-20",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Greater China Legal Agent Skills — 大中华区法律智能体Skill体系，基于Anthropic claude-for-legal适配，支持中国大陆/香港/澳门/台湾/新加坡，覆盖30个法律场景478个Skills"
  },
  {
   "full": "aieng-abdullah/production-rag-assistant",
@@ -1977,7 +2141,8 @@
   "status": "🟢",
   "pushed": "2026-10-24",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律与学术文档的 RAG，带引用级核验：每个论断都引用源文本块并核对原文"
  },
  {
   "full": "fedec65/bettercallclaude",
@@ -1989,7 +2154,8 @@
   "status": "🟢",
   "pushed": "2026-11-28",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "为瑞士法律从业者打造的 Claude Cowork Desktop 强力插件"
  },
  {
   "full": "HeShen-1/AI-Powered-LegalComplianceAssistant",
@@ -2001,7 +2167,8 @@
   "status": "🟢",
   "pushed": "2026-03-09",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "本项目是一个集自动化审查、智能化问答、专业化报告生成于一体的 AI 法律服务平台，旨在帮助中小企业和律师事务所提高合同审查效率，降低法律风险。平台通过先进的 AI 技术，实现了对法律文本的深度理解和分析，为用户提供精准、高效的法律合规支持。"
  },
  {
   "full": "courtsbr/JurisMiner",
@@ -2013,7 +2180,8 @@
   "status": "🟡",
   "pushed": "2025-07-16",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "司法判决挖掘工具"
  },
  {
   "full": "suryanshgupta9933/Law-GPT",
@@ -2025,7 +2193,8 @@
   "status": "🔴",
   "pushed": "2023-09-24",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于 Llama-7B-chat、LangChain 与 Streamlit 的印度法聊天机器人"
  },
  {
   "full": "harvard-lil/lawskills-hub",
@@ -2037,7 +2206,8 @@
   "status": "🟢",
   "pushed": "2026-10-16",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律教育的 AI agent 技能合集"
  },
  {
   "full": "betobetico/claude-para-abogados",
@@ -2049,7 +2219,8 @@
   "status": "🟢",
   "pushed": "2026-09-30",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向西班牙法律的 AI 法律 agent——把 Anthropic 的 claude-for-legal 适配到西班牙法体系"
  },
  {
   "full": "lexifina/global-law",
@@ -2061,7 +2232,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把全世界的法律放进一份 git 历史。每个字都可追溯到写下它的法律，任何国家、任何日期"
  },
  {
   "full": "mhfed/vn-law-check",
@@ -2073,7 +2245,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向越南网站和应用的开源合规审计。让 AI coding agent 按越南法核查法律风险并给出修改建议"
  },
  {
   "full": "Lawyer-ray/FachuanHybridSystem",
@@ -2085,7 +2258,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套"
  },
  {
   "full": "apiotrowski-afk/commercial-legal-pl",
@@ -2097,7 +2271,8 @@
   "status": "🟢",
   "pushed": "2026-12-06",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "波兰商事法律"
  },
  {
   "full": "MiaoQichuan/new-litigation-visualization",
@@ -2109,7 +2284,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把法律画出来 · Make the Law Visible"
  },
  {
   "full": "he-yufeng/ContractGuard",
@@ -2121,7 +2297,8 @@
   "status": "🟢",
   "pushed": "2026-10-22",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "上传任意合同 → 几秒内得到红旗条款、不公平条款与白话解释"
  },
  {
   "full": "moyupeng0422/legal-doc-redactor",
@@ -2133,7 +2310,8 @@
   "status": "🟢",
   "pushed": "2026-03-29",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "一款完全离线的法律文档脱敏工具，支持脱敏和还原两大核心功能，数据不上传，安全可控。"
  },
  {
   "full": "39la/gitlaw-jp",
@@ -2145,7 +2323,8 @@
   "status": "🟢",
   "pushed": "2026-11-13",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "日本立法作为 Git 仓库"
  },
  {
   "full": "yuc16/PatentRadar",
@@ -2157,7 +2336,8 @@
   "status": "🟢",
   "pushed": "2026-08-29",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "输入一个专利公开号，输出一份竞品侵权分析报告——内容包括：逐项技术特征对比表、可点击的公开证据 URL、以及“还缺什么证据 / 下一步去哪查”的可执行建议。"
  },
  {
   "full": "lsj4232/KR_PATENT_SKILL",
@@ -2169,7 +2349,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "辅助韩国专利撰写实务的 24 个 Agent 技能与文档、附图工具"
  },
  {
   "full": "kimlawtech/korean-contracts",
@@ -2181,7 +2362,8 @@
   "status": "🟢",
   "pushed": "2026-08-29",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向韩国经营者的 AI 合同自动起草工具"
  },
  {
   "full": "lttxzmj/chinese-law-corpus",
@@ -2193,7 +2375,8 @@
   "status": "🟢",
   "pushed": "2026-11-17",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中国法律法规、司法解释与法院判例的结构化语料，干净 JSON 格式"
  },
  {
   "full": "tanko-r/awesome-legal-tech",
@@ -2205,7 +2388,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向律师与法律科技开发者的实用软件、仓库与应用合集"
  },
  {
   "full": "Samix2026/saudi-legal-ai-framework",
@@ -2217,7 +2401,8 @@
   "status": "🟢",
   "pushed": "2026-12-02",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "仅供初步检索——不构成法律意见"
  },
  {
   "full": "Youchu-lawhub/cn-litigation-toolkit",
@@ -2229,7 +2414,8 @@
   "status": "🟢",
   "pushed": "2026-07-11",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱"
  },
  {
   "full": "janderswag/docuchat.app",
@@ -2241,7 +2427,8 @@
   "status": "🟢",
   "pushed": "2026-07-22",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向律师的私有自托管文档问答：解析法律 PDF，用本地开源 LLM（Ollama）查询"
  },
  {
   "full": "LexCraft-IT/mcp-legal-it",
@@ -2253,7 +2440,8 @@
   "status": "🟢",
   "pushed": "2026-12-02",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向意大利法律的 MCP 服务器 + 插件"
  },
  {
   "full": "miles2005-web/eu-ai-act-legal-rag-prototype",
@@ -2265,7 +2453,8 @@
   "status": "🟢",
   "pushed": "2026-08-02",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "欧盟数字法规评估平台"
  },
  {
   "full": "derekgan08/CaseAce-law-firm-management-system-backend",
@@ -2277,7 +2466,8 @@
   "status": "🟡",
   "pushed": "2024-12-21",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Web 工程与技术课程项目：CaseAce 后端"
  },
  {
   "full": "codearranger/claude-legal",
@@ -2289,7 +2479,8 @@
   "status": "🟢",
   "pushed": "2026-10-10",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Claude Code / Cowork 的美国法院文书准备插件市场，按州组织，一州一插件"
  },
  {
   "full": "georgejeffers/uk-case-law-mcp-server",
@@ -2301,7 +2492,8 @@
   "status": "🟢",
   "pushed": "2025-12-28",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "英国判例 MCP 服务器"
  },
  {
   "full": "scvcoder/korean-law-alio-mcp",
@@ -2313,7 +2505,8 @@
   "status": "🟢",
   "pushed": "2026-09-13",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "检索、比较、分析国家法制信息中心与 ALIO 公共机构内部规定的 MCP"
  },
  {
   "full": "yxk-lawyer/litigation-prep-skill-cn",
@@ -2325,7 +2518,8 @@
   "status": "🟢",
   "pushed": "2026-06-13",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中国企业诉讼案件指南"
  },
  {
   "full": "autodevx/legal-skills",
@@ -2337,7 +2531,8 @@
   "status": "🟢",
   "pushed": "2026-10-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向巴西法律业务的 AI 技能"
  },
  {
   "full": "apiotrowski-afk/awesome-legaltech-pl",
@@ -2349,7 +2544,8 @@
   "status": "🟢",
   "pushed": "2026-11-27",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律即代码——波兰法律工具、数据与模型目录"
  },
  {
   "full": "CSlawyer1985/china-lawyer-analyst",
@@ -2361,7 +2557,8 @@
   "status": "🟢",
   "pushed": "2026-02-02",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中国律师分析技能"
  },
  {
   "full": "openlawteam/openlaw-core",
@@ -2373,7 +2570,8 @@
   "status": "🔴",
   "pushed": "2021-08-03",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "OpenLaw 项目共享的 Scala 库"
  },
  {
   "full": "jlawyerorg/j-lawyer-org",
@@ -2385,7 +2583,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "j-lawyer.org 核心项目与构建"
  },
  {
   "full": "deftio/provisional-patent-template",
@@ -2397,7 +2596,8 @@
   "status": "🟡",
   "pushed": "2025-09-15",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向发明人的临时专利申请模板"
  },
  {
   "full": "civictech-India/Indian-Law-Penal-Code-Json",
@@ -2409,7 +2609,8 @@
   "status": "🔴",
   "pushed": "2021-06-10",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "印度法律、印度法案、刑法典的 JSON 格式数据"
  },
  {
   "full": "CSlawyer1985/legal-skillhub",
@@ -2421,7 +2622,8 @@
   "status": "🟢",
   "pushed": "2026-09-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "⚖️ Legal SkillHub · 法律 Skill 聚合站"
  },
  {
   "full": "CSlawyer1985/excellent-judgment-doc-skill",
@@ -2433,7 +2635,8 @@
   "status": "🟢",
   "pushed": "2026-02-08",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "专业的裁判文书生成与质量评判辅助工具"
  },
  {
   "full": "block42-blockchain-company/smart-wedding-contract",
@@ -2445,7 +2648,8 @@
   "status": "🔴",
   "pushed": "2019-07-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "智能婚礼合同"
  },
  {
   "full": "officeanddragons/awesome-lawtech",
@@ -2457,7 +2661,8 @@
   "status": "🔴",
   "pushed": "2019-10-03",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "社区精选的法律科技软件与学习资源清单"
  },
  {
   "full": "AniketTati/draft-legal",
@@ -2469,7 +2674,8 @@
   "status": "🟢",
   "pushed": "2026-10-02",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Ironclad + Harvey 的开源替代方案"
  },
  {
   "full": "gaeldatascience/iattorney-french-legal-rag",
@@ -2481,7 +2687,8 @@
   "status": "🟡",
   "pushed": "2025-08-06",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "IAttorney —— 法国法律 RAG 助理"
  },
  {
   "full": "lilialla/legal-document-format-skill",
@@ -2493,7 +2700,8 @@
   "status": "🟢",
   "pushed": "2026-05-29",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把 Word 模板交给 Claude Code、Codex 或兼容 Agent，让 AI 按模板生成、批处理并校验法律文书。"
  },
  {
   "full": "andy-viera/contractorsUy",
@@ -2505,7 +2713,8 @@
   "status": "🟢",
   "pushed": "2026-03-01",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "简化软件开发者从受雇到独立承包过渡的工具"
  },
  {
   "full": "Vlad1343/ContractLawAI-UK",
@@ -2517,7 +2726,8 @@
   "status": "🟢",
   "pushed": "2026-02-14",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向英国合同法的离线 AI 法律研究助理"
  },
  {
   "full": "thunlp/TopJudge",
@@ -2529,7 +2739,8 @@
   "status": "🔴",
   "pushed": "2018-08-28",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "TopJudge 源码，用于法律判决预测（LJP）"
  },
  {
   "full": "NJU-LegalAI/Legal-ChatGLM",
@@ -2541,7 +2752,8 @@
   "status": "🔴",
   "pushed": "2023-04-28",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Legal-ChatGLM: 基于中文法律知识的ChatGLM微调模型"
  },
  {
   "full": "ahmetkumass/contract-analyzer",
@@ -2553,7 +2765,8 @@
   "status": "🔴",
   "pushed": "2024-10-07",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "使用 Meta-Llama-3-8B-Instruct 的合同分析 RAG 系统"
  },
  {
   "full": "brunoflma/jurisprudenciaia-mcp",
@@ -2565,7 +2778,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "巴西判例 AI（JurisprudênciaIA）MCP"
  },
  {
   "full": "OneC0de/legal-ai-architect-toolkit",
@@ -2577,7 +2791,8 @@
   "status": "🟢",
   "pushed": "2026-04-30",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律 AI 架构师工具箱"
  },
  {
   "full": "wahidur028/Legal-Query-RAG",
@@ -2589,7 +2804,8 @@
   "status": "🟢",
   "pushed": "2026-09-01",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律查询 RAG（LQ-RAG）"
  },
  {
   "full": "zj-ai-lab/shuanglv-legal-skills",
@@ -2601,7 +2817,8 @@
   "status": "🟢",
   "pushed": "2026-08-20",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "让 AI Agent 按照律师的工作逻辑处理事实、证据、法律、策略与文书。"
  },
  {
   "full": "falltwo/Contract-compliance-agent",
@@ -2613,7 +2830,8 @@
   "status": "🟢",
   "pushed": "2026-10-11",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "合同合规 Agent"
  },
  {
   "full": "THUboran/china-law-mcp",
@@ -2625,7 +2843,8 @@
   "status": "🟢",
   "pushed": "2026-11-03",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "中国法律条文 MCP 服务器 · 让 AI 引用法条不再编造"
  },
  {
   "full": "varunreddy03-builds/vidhi-legal-platform",
@@ -2637,7 +2856,8 @@
   "status": "🟢",
   "pushed": "2026-11-19",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "AI 辅助，资料支撑，图谱连接，逻辑验证，律师决定"
  },
  {
   "full": "sanketjadhav09/ClearClause-Legal-AI-Assistant",
@@ -2649,7 +2869,8 @@
   "status": "🟢",
   "pushed": "2026-06-06",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "ClearClause —— 法律 AI 助理"
  },
  {
   "full": "Themis-Legal-Framework/themis-skills",
@@ -2661,7 +2882,8 @@
   "status": "🟢",
   "pushed": "2025-12-28",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Themis 技能：诉讼文书"
  },
  {
   "full": "regardscitoyens/the-law-factory",
@@ -2673,7 +2895,8 @@
   "status": "🔴",
   "pushed": "2020-11-20",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律工厂（La Fabrique de la Loi）"
  },
  {
   "full": "mikeethanh/Vietnamese-Legal-Chatbot-RAG-System",
@@ -2685,7 +2908,8 @@
   "status": "🟢",
   "pushed": "2026-03-23",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "越南法律聊天机器人 RAG 系统"
  },
  {
   "full": "lightbluetitan/legaldatasets-py",
@@ -2697,7 +2921,8 @@
   "status": "🟢",
   "pushed": "2026-03-09",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "legaldatasets 包提供精选的法律、刑事司法与政治数据集合"
  },
  {
   "full": "Park-Hip/Legal-RAG-Chatbot",
@@ -2709,7 +2934,8 @@
   "status": "🟡",
   "pushed": "2025-08-23",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "直接从官方法律来源提供可靠法律建议的 RAG 聊天机器人"
  },
  {
   "full": "legalize-kr/precedent-kr",
@@ -2721,7 +2947,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把韩国判例管理为 Git 仓库。每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期"
  },
  {
   "full": "russellbrenner/jurisd",
@@ -2733,7 +2960,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "jurisd：面向澳新法律的开放、本地优先的研究与起草工作台"
  },
  {
   "full": "freelawproject/courtlistener-api-client",
@@ -2745,7 +2973,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CourtListener API 客户端"
  },
  {
   "full": "maastrichtlawtech/case-law-explorer",
@@ -2757,7 +2986,8 @@
   "status": "🟢",
   "pushed": "2026-11-27",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "判例探索器的 CI/CD 配置目录"
  },
  {
   "full": "paulieb89/uk-legal-mcp",
@@ -2769,7 +2999,8 @@
   "status": "🟢",
   "pushed": "2026-11-19",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "由 BOUCH 维护的英国法律 MCP：私有托管、定制工具与部署"
  },
  {
   "full": "DefendTheDisabled/courtlistener-mcp",
@@ -2781,7 +3012,8 @@
   "status": "🟢",
   "pushed": "2026-03-07",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CourtListener MCP 服务器"
  },
  {
   "full": "Vaquill-AI/courtlistener-mcp",
@@ -2793,7 +3025,8 @@
   "status": "🟢",
   "pushed": "2026-09-06",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CourtListener MCP 服务器"
  },
  {
   "full": "cyanheads/courtlistener-mcp-server",
@@ -2805,7 +3038,8 @@
   "status": "🟢",
   "pushed": "2026-11-21",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "@cyanheads/courtlistener-mcp-server"
  },
  {
   "full": "duhu2000/qcc-mcp-legal-oauth",
@@ -2817,7 +3051,8 @@
   "status": "🟢",
   "pushed": "2026-11-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "企查查法律数据 MCP OAuth 插件（DeepSeek Harness）"
  },
  {
   "full": "Nimistu/nimistu-estonia-case-law-citations",
@@ -2829,7 +3064,8 @@
   "status": "🟢",
   "pushed": "2026-11-30",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "爱沙尼亚判例引证网络"
  },
  {
   "full": "rohitjain-rohitjain/global-case-law-tracker",
@@ -2841,7 +3077,8 @@
   "status": "🟢",
   "pushed": "2026-12-06",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "全球判例追踪器"
  },
  {
   "full": "ShannonLeeYuehErn/SG-LegalCite",
@@ -2853,7 +3090,8 @@
   "status": "🟢",
   "pushed": "2026-10-31",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "SG-LegalCite：面向新加坡法引证检索的原理增强基准"
  },
  {
   "full": "pakistancaselaw/pakistan-case-law-mcp",
@@ -2865,7 +3103,8 @@
   "status": "🟢",
   "pushed": "2026-11-04",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "巴基斯坦判例 MCP 服务器"
  },
  {
   "full": "directcase/legal-mcp",
@@ -2877,7 +3116,8 @@
   "status": "🟢",
   "pushed": "2026-12-04",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向国内法与欧盟法的法律 MCP 服务器：DirectCase 法律检索"
  },
  {
   "full": "cyanheads/finland-law-mcp-server",
@@ -2889,7 +3129,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "@cyanheads/finland-law-mcp-server"
  },
  {
   "full": "ypatel39-commits/c2-contract-risk",
@@ -2901,7 +3142,8 @@
   "status": "🟢",
   "pushed": "2026-05-01",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "C2 —— LLM 合同条款风险引擎"
  },
  {
   "full": "NavodPeiris/Sri-Lanka-Case-Law-Dataset",
@@ -2913,7 +3155,8 @@
   "status": "🟢",
   "pushed": "2026-05-01",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "斯里兰卡判例数据集"
  },
  {
   "full": "johnisanerd/n8n-nodes-google-scholar-case-law-api",
@@ -2925,7 +3168,8 @@
   "status": "🟢",
   "pushed": "2026-06-18",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "n8n 节点：Google 学术判例 API"
  },
  {
   "full": "rnckp/opencaselaw-client",
@@ -2937,7 +3181,8 @@
   "status": "🟢",
   "pushed": "2026-12-07",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "OpenCaseLaw Python 客户端"
  },
  {
   "full": "eoin-obrien/courts-service-scraper",
@@ -2949,7 +3194,8 @@
   "status": "🟢",
   "pushed": "2026-07-23",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "归档已发布书面判决的研究工具"
  },
  {
   "full": "nulegal-startup/recht-mcp",
@@ -2961,7 +3207,8 @@
   "status": "🟢",
   "pushed": "2026-11-01",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向德国法律的 MCP 服务器：联邦法律法规与州法"
  },
  {
   "full": "jurisatlas/pl-legal-mcp",
@@ -2973,7 +3220,8 @@
   "status": "🟢",
   "pushed": "2026-12-01",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南"
  },
  {
   "full": "jurisatlas/pt-legal-mcp",
@@ -2985,7 +3233,8 @@
   "status": "🟢",
   "pushed": "2026-12-01",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南"
  },
  {
   "full": "jurisatlas/cz-legal-mcp",
@@ -2997,7 +3246,8 @@
   "status": "🟢",
   "pushed": "2026-12-01",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南"
  },
  {
   "full": "s4nniyusuf/nigerian-legal-corpus",
@@ -3009,7 +3259,8 @@
   "status": "🟢",
   "pushed": "2026-10-16",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "尼日利亚法律文本精选语料，含 1999 年宪法、部分法案与拉各斯租赁法"
  },
  {
   "full": "javohirmat/uzbek-legal-corpus",
@@ -3021,7 +3272,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "乌兹别克语法律语料库"
  },
  {
   "full": "yabooung/jp-law-citation-graph",
@@ -3033,7 +3285,8 @@
   "status": "🟢",
   "pushed": "2026-12-04",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "English · 日本語 · 한국어"
  },
  {
   "full": "kgoyal15/dapei-legal-rag",
@@ -3045,7 +3298,8 @@
   "status": "🟢",
   "pushed": "2026-05-12",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "DAPEI：面向法律合同检索的定义感知预嵌入注入"
  },
  {
   "full": "KarlaDSJ/LegalArgumentsLLM",
@@ -3057,7 +3311,8 @@
   "status": "🟡",
   "pushed": "2025-11-04",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "探索 LLM 在法律文本论证挖掘标注中的潜力"
  },
  {
   "full": "harshildarji/openlegaldata",
@@ -3069,7 +3324,8 @@
   "status": "🟢",
   "pushed": "2026-05-31",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "干净开放的 legal data"
  },
  {
   "full": "nmhieuhieuhieu/LegalChatbotVN_UETThesis",
@@ -3081,7 +3337,8 @@
   "status": "🟢",
   "pushed": "2026-05-14",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向越南法律的 AI 法律咨询系统"
  },
  {
   "full": "raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation",
@@ -3093,7 +3350,8 @@
   "status": "🟢",
   "pushed": "2026-10-06",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律合同 LLM：QLoRA 微调与前后评估对比"
  },
  {
   "full": "zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-",
@@ -3105,7 +3363,8 @@
   "status": "🟢",
   "pushed": "2026-05-28",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "夜航星中国法学公开文本清洗语料｜Night Cruise Chinese Legal Corpus"
  },
  {
   "full": "beatricemalatesta99/contract-review-agent",
@@ -3117,7 +3376,8 @@
   "status": "🟢",
   "pushed": "2026-04-27",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "合同审查 Agent —— 原型"
  },
  {
   "full": "HumblePaper/awesome-legal-ai-benchmarks",
@@ -3129,7 +3389,8 @@
   "status": "🟢",
   "pushed": "2026-11-06",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律 AI 基准精选"
  },
  {
   "full": "alshehriamal1994/uk-statute-retrieval",
@@ -3141,19 +3402,21 @@
   "status": "🟢",
   "pushed": "2026-06-07",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向英国法条检索的神经重排序"
  },
  {
   "full": "SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering",
   "url": "https://github.com/SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering",
-  "desc": "",
+  "desc": "RAG framework for Nepali legal domain question answering.",
   "stars": 1,
   "lang": "",
   "lic": "None",
   "status": "🟢",
   "pushed": "2026-03-11",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向尼泊尔法律领域问答的 RAG 框架"
  },
  {
   "full": "dacheah/aml-sanctions-law-corpus",
@@ -3165,7 +3428,8 @@
   "status": "🟢",
   "pushed": "2026-10-15",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "反洗钱/反恐融资与金融制裁法律语料（澳、英、美、欧盟 v1）"
  },
  {
   "full": "gandhiashutosh14/contract-clause-extraction",
@@ -3177,7 +3441,8 @@
   "status": "🟢",
   "pushed": "2026-09-17",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "合同条款抽取：审计与检查权"
  },
  {
   "full": "Somnath1998g/LegalMind-Qwen3-Hybrid-RAG",
@@ -3189,7 +3454,8 @@
   "status": "🟢",
   "pushed": "2026-10-17",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 7,973 份印度与英国法院判决的端到端法律 NLP 与生成式 AI 管线"
  },
  {
   "full": "shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification",
@@ -3201,7 +3467,8 @@
   "status": "🟡",
   "pushed": "2025-04-30",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律判决分类的零样本与半监督模型"
  },
  {
   "full": "navinsreyas/LLM-Finetune-LegalRisk",
@@ -3213,7 +3480,8 @@
   "status": "🟢",
   "pushed": "2026-07-24",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Legalrisk 分析器"
  },
  {
   "full": "Sergey-Kit/hybrid-retrieval-over-russian-tax-law",
@@ -3225,7 +3493,8 @@
   "status": "🟢",
   "pushed": "2026-10-28",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "P3 —— 俄罗斯税法混合检索"
  },
  {
   "full": "aaked-app/aakd",
@@ -3237,7 +3506,8 @@
   "status": "🟢",
   "pushed": "2026-09-10",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开源、可自托管的 AI 原生合同全生命周期管理（CLM）"
  },
  {
   "full": "advocatebhatnagar/the-legal-stack",
@@ -3249,7 +3519,8 @@
   "status": "🟢",
   "pushed": "2026-07-27",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向印度法律体系的开源工具、数据集、模型与资源精选"
  },
  {
   "full": "agentic-ops/legal-mcp",
@@ -3261,7 +3532,8 @@
   "status": "🟢",
   "pushed": "2026-07-17",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律工作流的综合 MCP 服务器——正在寻找法律专业人士合作案例研究"
  },
  {
   "full": "alperu/soundsuite",
@@ -3273,7 +3545,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律案件管理的本地优先 AI 文档智能：14 个 MCP 工具、语义检索、OCR 与草稿编辑器"
  },
  {
   "full": "Ansvar-Systems/EU_compliance_MCP",
@@ -3285,7 +3558,8 @@
   "status": "🟢",
   "pushed": "2026-07-22",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向欧盟合规的 MCP 服务器"
  },
  {
   "full": "Ansvar-Systems/French-law-mcp",
@@ -3297,7 +3571,8 @@
   "status": "🟢",
   "pushed": "2026-07-07",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法国立法（民法典、刑法典、劳动法典）的 MCP 服务器"
  },
  {
   "full": "ayunis-core/ayunis-legal-mcp",
@@ -3309,7 +3584,8 @@
   "status": "🟢",
   "pushed": "2026-11-08",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向德国法典的 MCP 服务器"
  },
  {
   "full": "chen-friedman/awesome-legaltech",
@@ -3321,7 +3597,8 @@
   "status": "🟢",
   "pushed": "2026-04-06",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "精选开源法律 AI 与 LegalTech——工具、数据集、基准与学习资源。全球范围，按法域标注"
  },
  {
   "full": "china-ai-law-challenge/CAIL2018",
@@ -3333,7 +3610,8 @@
   "status": "🔴",
   "pushed": "2020-05-07",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "该项目为 CAIL2018 的代码和模型提交说明。"
  },
  {
   "full": "clarvia-org/clarvia-graph",
@@ -3345,7 +3623,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开放式后果图谱、全球 1,000 页指南库（196 国、14 种语言）、Ask Clarvia 与立法变更追踪"
  },
  {
   "full": "CSOAI-ORG/cobol-bridge-mcp",
@@ -3357,7 +3636,8 @@
   "status": "🟢",
   "pushed": "2026-11-16",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把大型机记录映射为 AI 治理证据——欧盟 AI 法案第 12 条审计 + Ed25519 签名"
  },
  {
   "full": "dalinvip/Awesome-Law-NLP-Research-Work",
@@ -3369,7 +3649,8 @@
   "status": "🔴",
   "pushed": "2023-03-20",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律 NLP 研究、论文、竞赛与在线系统精选"
  },
  {
   "full": "DrBaher/compare-cli",
@@ -3381,7 +3662,8 @@
   "status": "🟢",
   "pushed": "2026-08-03",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "两份合同版本之间的条款感知漂移检测——签署前的一道闸门，适用于法律团队与 agent 管线"
  },
  {
   "full": "DrBaher/contract-ops-mcp",
@@ -3393,7 +3675,8 @@
   "status": "🟢",
   "pushed": "2026-07-16",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "一个 MCP 服务器驱动整套合同运维 CLI ——连接一次，把九个本地优先 CLI 当 agent 工具用"
  },
  {
   "full": "DrBaher/sign-cli",
@@ -3405,7 +3688,8 @@
   "status": "🟢",
   "pushed": "2026-07-13",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 agent 的电子签名 CLI。完全离线的 PAdES（PKCS#7）签名器，无需注册；也支持托管服务商"
  },
  {
   "full": "ELS-RD/anonymisation",
@@ -3417,7 +3701,8 @@
   "status": "🔴",
   "pushed": "2020-12-09",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "基于 Flair 嵌入的法国法律案件匿名化"
  },
  {
   "full": "eoylab/jftc-actions",
@@ -3429,7 +3714,8 @@
   "status": "🟢",
   "pushed": "2026-11-18",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "公正取引委員会の排除措置命令・取適法勧告のデータセットと MCP サーバー。361件・全件に出典URL。違反の判定はしない。"
  },
  {
   "full": "eoylab/keihyo-cases",
@@ -3441,7 +3727,8 @@
   "status": "🟢",
   "pushed": "2026-11-18",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "景品表示法の措置命令・課徴金納付命令のデータセットと MCP サーバー / Machine-readable dataset of Japanese advertising-law enforcement actions, with an MCP server"
  },
  {
   "full": "firelex/suzielaw",
@@ -3453,7 +3740,8 @@
   "status": "🟢",
   "pushed": "2026-10-07",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Harvey 的开源替代。法律 AI 工作台，律师可与专用助理对话、上传合同与文件"
  },
  {
   "full": "FiscalNote/BillSum",
@@ -3465,7 +3753,8 @@
   "status": "🔴",
   "pushed": "2023-08-14",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "美国法案摘要语料库"
  },
  {
   "full": "freelawproject/eyecite",
@@ -3477,7 +3766,8 @@
   "status": "🟢",
   "pushed": "2026-12-01",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "从任意文本块中查找法律引证"
  },
  {
   "full": "freelawproject/juriscraper",
@@ -3489,7 +3779,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "抓取美国法院网站元数据的 API"
  },
  {
   "full": "gbrussich52/awesome-legal-mcp-servers",
@@ -3501,7 +3792,8 @@
   "status": "🟢",
   "pushed": "2026-11-23",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向律所的 AI 工具与 MCP 服务器精选——法律研究、合同审查、案件管理、计费、合规"
  },
  {
   "full": "hecongqing/Awesome-LLM4Law",
@@ -3513,7 +3805,8 @@
   "status": "🟢",
   "pushed": "2026-01-14",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律任务大语言模型综述：进展、前景与挑战（Computer Science Review）"
  },
  {
   "full": "iliaschalkidis/LegalCrawler",
@@ -3525,7 +3818,8 @@
   "status": "🔴",
   "pushed": "2022-08-18",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalCrawler：自动抓取英文法律语料的工具"
  },
  {
   "full": "inhouseapac/awesome-in-house-legal",
@@ -3537,7 +3831,8 @@
   "status": "🟢",
   "pushed": "2026-06-11",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "为公司法务团队做实际工作的开源项目精选，由 IN-HOUSE APAC 维护"
  },
  {
   "full": "InternLM/InternLM-Law",
@@ -3549,7 +3844,8 @@
   "status": "🔴",
   "pushed": "2024-05-14",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "InternLM-Law：开源中文法律大语言模型（COLING 2025）"
  },
  {
   "full": "isaacus-dev/mleb",
@@ -3561,7 +3857,8 @@
   "status": "🟢",
   "pushed": "2026-12-06",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "在海量法律嵌入基准（MLEB）上评测嵌入模型的代码"
  },
  {
   "full": "ishandutta2007/Awesome-Legal",
@@ -3573,7 +3870,8 @@
   "status": "🟢",
   "pushed": "2026-11-07",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向法律工作流的 AI agent 相关 SaaS 产品与开源项目精选"
  },
  {
   "full": "jaablon/buried-events-parser",
@@ -3585,7 +3883,8 @@
   "status": "🟢",
   "pushed": "2026-06-19",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "在 SEC 8-K 文件中找出申报人未披露的重大事件。纯 Python 正则分类器，不用 LLM"
  },
  {
   "full": "khizar-anjum/courtlistener-mcp",
@@ -3597,7 +3896,8 @@
   "status": "🟡",
   "pushed": "2025-09-08",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 CourtListener 的 MCP"
  },
  {
   "full": "kingselyjoe/awesome-legal-dsh",
@@ -3609,7 +3909,8 @@
   "status": "🟢",
   "pushed": "2026-08-17",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "⚖️ 法律版 DeepSeek Harness 工具集合——DSH 原生法律项目/Skill/广义法律 AI 全景清单，按 star 排列。Awesome list for legal x DeepSeek Harness."
  },
  {
   "full": "lowtidebuild/contract-review",
@@ -3621,7 +3922,8 @@
   "status": "🟢",
   "pushed": "2026-07-24",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "合同审查 Agent"
  },
  {
   "full": "Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset",
@@ -3633,7 +3935,8 @@
   "status": "🟢",
   "pushed": "2026-10-27",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "欧盟 AI 法案开放数据集：把义务映射到应有证据、期限与审计红旗"
  },
  {
   "full": "kvasir-legal/kvasir-mcp",
@@ -3645,7 +3948,8 @@
   "status": "🟢",
   "pushed": "2026-11-24",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向德、奥、瑞士与欧盟法律的可验证 MCP 服务器——对照官方文本解析、检索并核验引证"
  },
  {
   "full": "Law-AI/summarization",
@@ -3657,7 +3961,8 @@
   "status": "🔴",
   "pushed": "2022-11-09",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "不同摘要算法在法院判决上的实现"
  },
  {
   "full": "LEXam-Benchmark/LEXam",
@@ -3669,7 +3974,8 @@
   "status": "🟢",
   "pushed": "2026-01-30",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "在 LEXam 上评测 LLM 的代码——评估 AI 系统法律推理能力的综合基准（ICLR）"
  },
  {
   "full": "Liquid-Legal-Institute/Legal-Ontologies",
@@ -3681,7 +3987,8 @@
   "status": "🔴",
   "pushed": "2024-03-30",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律数据模式与本体领域的资源、方法与工具精选"
  },
  {
   "full": "Liquid-Legal-Institute/Meta-Lex",
@@ -3693,7 +4000,8 @@
   "status": "🔴",
   "pushed": "2022-06-27",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向所有对法律职业与行业变革感兴趣者的精选清单"
  },
  {
   "full": "maiconfuhr/direito-familiar-imobiliario",
@@ -3705,7 +4013,8 @@
   "status": "🟢",
   "pushed": "2026-05-23",
   "cat": "skills",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 Claude Code 的技能：用通俗语言指导外行处理巴西不动产法律问题"
  },
  {
   "full": "matematicsolutions/awesome-matematic-skills-pl",
@@ -3717,7 +4026,8 @@
   "status": "🟢",
   "pushed": "2026-11-20",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "波兰法律 AI 技能中心——8 个 Claude Code / Cowork 包中的 45 个技能（LLM 输出核验、波兰/欧盟判例、DOCX）"
  },
  {
   "full": "matematicsolutions/br-eli-mcp",
@@ -3729,7 +4039,8 @@
   "status": "🟢",
   "pushed": "2026-11-21",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向巴西法律的 MCP 服务器——8 个无需密钥的开放数据 API：议会法案、DataJud CNJ、STJ、TST 等"
  },
  {
   "full": "matematicsolutions/mcp-eu-compliance",
@@ -3741,7 +4052,8 @@
   "status": "🟢",
   "pushed": "2026-10-13",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "欧盟法律离线 MCP 语料库（经本地 SQLite FTS5 存 EUR-Lex 全文，零 LLM 原文检索）"
  },
  {
   "full": "matematicsolutions/mcp-eu-sparql",
@@ -3753,7 +4065,8 @@
   "status": "🟢",
   "pushed": "2026-10-13",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向欧盟立法与 5.7 万+ 欧盟法院判决的 MCP 服务器（经 Publications Office SPARQL 端点）"
  },
  {
   "full": "matematicsolutions/patron",
@@ -3765,7 +4078,8 @@
   "status": "🟢",
   "pushed": "2026-11-16",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向律所的本地优先 AI 工作台：案卷留在本机，本地或自选云模型，哈希链审计"
  },
  {
   "full": "mjyanna/legal-ai-data",
@@ -3777,7 +4091,8 @@
   "status": "🟢",
   "pushed": "2026-11-10",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "法律 AI 数据集与基准精选，含数据结构、任务类型、评测方法与链接"
  },
  {
   "full": "monk1337/awesome-legal-machine-learning",
@@ -3789,7 +4104,8 @@
   "status": "🔴",
   "pushed": "2021-11-22",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "按语言整理的法律机器学习算法、学习资料、库与软件精选"
  },
  {
   "full": "multilexsum/dataset",
@@ -3801,7 +4117,8 @@
   "status": "🔴",
   "pushed": "2022-12-15",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Multi-LexSum：美国民权诉讼的摘要式数据集"
  },
  {
   "full": "numikel/law-scrapper-mcp",
@@ -3813,7 +4130,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向波兰法律的分析式 MCP 服务器——从 Sejm API 访问波兰法案"
  },
  {
   "full": "pythonclcoding/Free-Books",
@@ -3825,7 +4143,8 @@
   "status": "🟢",
   "pushed": "2026-08-23",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向编程、Python、数据科学、工程等的合法免费书籍与学习资源精选"
  },
  {
   "full": "R-A-J-1-3/Law-Advisor",
@@ -3837,7 +4156,8 @@
   "status": "🟡",
   "pushed": "2025-09-27",
   "cat": "model",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "用 LLaMA 3.2（3B）微调的法律顾问，专门协助法律查询"
  },
  {
   "full": "raindrum/citeurl",
@@ -3849,7 +4169,8 @@
   "status": "🟢",
   "pushed": "2026-09-25",
   "cat": "retrieval",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "从法律引证生成超链接的可扩展工具"
  },
  {
   "full": "RinkeHoekstra/lkif-core",
@@ -3861,7 +4182,8 @@
   "status": "🟢",
   "pushed": "2026-02-23",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LKIF 基础法律概念核心本体"
  },
  {
   "full": "rnanda17/bluelab-corpus",
@@ -3873,7 +4195,8 @@
   "status": "🟢",
   "pushed": "2026-10-11",
   "cat": "data",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "关于海洋遗传资源及其获取与惠益分享的九部国际与欧盟法律文书精选语料"
  },
  {
   "full": "rnckp/awesome-open-legal-switzerland",
@@ -3885,7 +4208,8 @@
   "status": "🟢",
   "pushed": "2026-11-28",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "瑞士开放法律数据源、工具与资源精选"
  },
  {
   "full": "saidsurucu/yargi-mcp",
@@ -3897,7 +4221,8 @@
   "status": "🟢",
   "pushed": "2026-10-28",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向土耳其法律数据库的 MCP 服务器"
  },
  {
   "full": "simonpierreboucher02/awesome-llm-law",
@@ -3909,7 +4234,8 @@
   "status": "🟢",
   "pushed": "2026-02-24",
   "cat": "awesome",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "大语言模型与法律领域交叉的资源精选——模型、数据等"
  },
  {
   "full": "stepuplaw/elder-fraud-toolkit",
@@ -3921,7 +4247,8 @@
   "status": "🟢",
   "pushed": "2026-09-28",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向三大征信机构的信用冻结函生成器（自助或代理/监护人路径），以及一键防欺诈"
  },
  {
   "full": "SuffolkLITLab/docassemble-AssemblyLine",
@@ -3933,7 +4260,8 @@
   "status": "🟢",
   "pushed": "2026-12-08",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "从一纸法院表格，快速变成 Docassemble 驱动的分步引导式 Web 应用"
  },
  {
   "full": "Travis-Prall/court-listener-mcp",
@@ -3945,7 +4273,8 @@
   "status": "🟢",
   "pushed": "2026-11-26",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "CourtListener ++ MCP 服务器"
  },
  {
   "full": "Vaquill-AI/integrations",
@@ -3957,7 +4286,8 @@
   "status": "🟢",
   "pushed": "2026-09-06",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Vaquill 的 MCP 服务器与集成——CourtListener、CanLII、聊天机器人、Slack、Discord、WordPress 等"
  },
  {
   "full": "Vaquill-AI/open-legal-answer-benchmark",
@@ -3969,7 +4299,8 @@
   "status": "🟢",
   "pushed": "2026-09-06",
   "cat": "benchmark",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "美国法律回答质量的开放可复现基准：经验证的题目、标准库评分器与任何人可复算的结果"
  },
  {
   "full": "Vaquill-AI/google-docs-addon",
@@ -3981,7 +4312,8 @@
   "status": "🟢",
   "pushed": "2026-09-06",
   "cat": "platform",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 Google Docs 的法律 AI 合同 Copilot。Svelte 5 + Apps Script 轻客户端，带原生修订痕迹红线"
  },
  {
   "full": "Vaquill-AI/vaquill-mcp",
@@ -3993,7 +4325,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向 Vaquill 法律研究 API 的 MCP 服务器，覆盖美国联邦 + 50 州法律"
  },
  {
   "full": "veronica-builds/emilie",
@@ -4005,7 +4338,8 @@
   "status": "🟢",
   "pushed": "2026-08-25",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "瑞士主权法律 AI。Mike 的分支，扩展了 MCP 客户端与本地模型支持（Apertus），以 Emilie K 命名"
  },
  {
   "full": "wraft/wraft",
@@ -4017,7 +4351,8 @@
   "status": "🟢",
   "pushed": "2026-10-03",
   "cat": "docproc",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Wraft 是一个开源文档全生命周期管理平台"
  },
  {
   "full": "yoda-digital/mcp-cerebra-legal-server",
@@ -4029,7 +4364,8 @@
   "status": "🟡",
   "pushed": "2025-03-24",
   "cat": "mcp",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Cerebra 法律 MCP 服务器"
  },
  {
   "full": "deepseek-ai/deepseek-harness",
@@ -4041,7 +4377,8 @@
   "status": "🟢",
   "pushed": "2026-12-05",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "DeepSeek Harness：一切皆插件"
  },
  {
   "full": "omnigent-ai/omnigent",
@@ -4053,7 +4390,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Omnigent —— 开源 AI agent 框架与元 harness：可编排 Claude Code、Codex、Cursor、Pi 与自定义 agent"
  },
  {
   "full": "agentplugins/agent-plugins-spec",
@@ -4065,7 +4403,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Agent Plugins —— 把 agent 扩展打包为可分发包的开放标准"
  },
  {
   "full": "codewhale-hq/Codewhale",
@@ -4077,7 +4416,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "开源 Rust coding agent，支持终端、Web 与桌面。任意模型、多 agent 编队、MCP 与插件、操作系统沙箱"
  },
  {
   "full": "jackwener/OpenCLI",
@@ -4089,7 +4429,8 @@
   "status": "🟢",
   "pushed": "2026-12-09",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把任意网站变成 CLI，并为 AI agent 自动化你已登录的 Chrome（Claude Code、Cursor、MCP）"
  },
  {
   "full": "HKUDS/nanobot",
@@ -4101,7 +4442,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "轻量开源个人 agent"
  },
  {
   "full": "aden-hive/hive",
@@ -4113,7 +4455,8 @@
   "status": "🟢",
   "pushed": "2026-12-10",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向生产级 AI 的多 agent harness"
  },
  {
   "full": "iAmCorey/Wake",
@@ -4125,7 +4468,8 @@
   "status": "🟢",
   "pushed": "2026-11-25",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "把所有 AI agent 会话集中到一处——浏览、搜索、恢复。Rust + GPUI"
  },
  {
   "full": "esengine/DeepSeek-Reasonix",
@@ -4137,7 +4481,8 @@
   "status": "🟢",
   "pushed": "2026-11-12",
   "cat": "general",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "面向复杂软件工程任务的可靠 coding agent"
  },
  {
   "full": "Equall/SaulLM-141B-Instruct",
@@ -4149,7 +4494,8 @@
   "status": "🔴",
   "pushed": "2024-07",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "SaulLM 141B —— 在 540B+ 法律 token（法/美）上继续预训练的法律 LLM。最大的开放法律基础模型族，最后更新 2024-07"
  },
  {
   "full": "X-LawJapan/xlaw-jp-27b",
@@ -4161,7 +4507,8 @@
   "status": "🔴",
   "pushed": "2026-10",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "XLaw-JP-27B —— Qwen3.8-27B 底座，混合检索全部日本法令 + 3.1 万判例摘要，自蒸馏 QLoRA，合同 LoRA 适配器，四样本投票。唯一连续三年通过日本法考的开源模型（129/120/130 分，满分 175），单张 48GB GPU 可跑"
  },
  {
   "full": "iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b",
@@ -4173,7 +4520,8 @@
   "status": "🔴",
   "pushed": "2026-07",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "OpenThai 2.0 Legal —— Nemotron-3 上的 30B MoE（约 3B 激活），用 NeMo 训练（CPT/SFT/GRPO）。闭卷记住泰国法条并按 JSON 引用法名与条号；民法商法召回约为 Qwen3.6-35B 的 4 倍；单张 24GB GPU 可跑。许可：NVIDIA Open Model Agreement"
  },
  {
   "full": "litil/litil-one",
@@ -4185,7 +4533,8 @@
   "status": "🔴",
   "pushed": "2026-09",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "LiTiL One —— 27B（16.5GB），基于 Qwen3.8-27B 后训练；单张工作站显卡可跑；LAB Contracts 13.3%，胜过 Kimi K3 与 Opus 5.5"
  },
  {
   "full": "ivo/sage",
@@ -4197,7 +4546,8 @@
   "status": "🔴",
   "pushed": "2026-10",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "Ivo Sage —— DeepSeek V4 Flash 底座，后训练；LAB 全过率 7.2%→15.6%"
  },
  {
   "full": "swiss-ai/Apertus-v1.5-70B",
@@ -4209,7 +4559,8 @@
   "status": "🔴",
   "pushed": "2026-09",
   "cat": "model",
-  "src": "hf"
+  "src": "hf",
+  "desc_zh": "Apertus 1.5 70B —— 瑞士 AI Initiative，完全开放（权重 + 数据 + 配方），17T token，262k 上下文，多模态。Apache-2.0；用于瑞士公共部门法律工作，含法院判决翻译"
  },
  {
   "full": "WenzhuoXu/lawgent",
@@ -4222,7 +4573,8 @@
   "archived": false,
   "cat": "harness",
   "status": "🟢",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "Lawgent —— 开源法律 AI agent。覆盖 23 个法域的 40 个官方法律数据库，带引证核验；可跑在自己的循环里或 Claude Code 中"
  },
  {
   "full": "AnttiHero/lavern",
@@ -4235,7 +4587,8 @@
   "archived": false,
   "cat": "harness",
   "status": "🟢",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "一家 agentic 律所。67 个专家 AI agent 通过有证据支撑的辩论审阅文书，带强制人工闸门"
  },
  {
   "full": "beita6969/JusticeAxis",
@@ -4248,7 +4601,8 @@
   "archived": false,
   "cat": "benchmark",
   "status": "🟢",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "JusticeAxis —— 18 国 256 个多模态刑事案件的判例推理基准（规则适用 vs 无依据的自由裁量）"
  },
  {
   "full": "vikashjeyaraman/opencouncil-contract-inspector",
@@ -4261,7 +4615,8 @@
   "archived": false,
   "cat": "harness",
   "status": "🟢",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "2026 已验证的多 agent AI 审阅系统——裁决驱动的质量控制"
  },
  {
   "full": "XMUDeepLIT/LegalGraphRAG",
@@ -4274,7 +4629,8 @@
   "archived": false,
   "cat": "harness",
   "status": "🟢",
-  "src": "gh"
+  "src": "gh",
+  "desc_zh": "LegalGraphRAG：用于可靠法律推理的多 agent 图谱检索增强生成（ACL'26 Main）官方代码"
  },
  {
   "full": "The-Atticus-Project/cuad",
@@ -4287,7 +4643,8 @@
   "archived": false,
   "cat": "data",
   "src": "gh",
-  "status": "🔴"
+  "status": "🔴",
+  "desc_zh": "CUAD（NeurIPS 2021）——510 份合同、41 类条款上的 13,000+ 专家标注，合同审查的标准基准"
  },
  {
   "full": "allenai/s2orc",
@@ -4300,6 +4657,7 @@
   "archived": false,
   "cat": "data",
   "src": "gh",
-  "status": "🔴"
+  "status": "🔴",
+  "desc_zh": "S2ORC —— Semantic Scholar 开放研究语料库：8100 万+ 全文论文（JSON），广泛用于法律与科学检索"
  }
 ]

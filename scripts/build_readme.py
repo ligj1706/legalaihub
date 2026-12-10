@@ -68,9 +68,11 @@ def md_line(r, zh=False):
     meta = " ".join(x for x in [f"`{r['lang']}`" if r["lang"] else "",
                                  f"`{r['lic']}`" if r["lic"] else "",
                                  st] if x)
-    d = esc(r["desc"]) or ("—")
-    if len(d) > 150:
-        d = d[:147].rstrip() + "…"
+    # 中文版优先用 desc_zh
+    d = esc(r.get("desc_zh") if zh and r.get("desc_zh") else r.get("desc")) or ("—")
+    limit = 110 if zh else 150   # 中文信息密度更高，截断阈值更短
+    if len(d) > limit:
+        d = d[:limit - 3].rstrip() + "…"
     return f"- [{r['full']}]({r['url']}) — {d} · {meta}"
 
 HEADER_EN = """# Legal AI Hub
