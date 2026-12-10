@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""从 data/readme.json 生成 README.md（英文）与 README.zh.md（中文）。"""
+"""Generate README.md (English) and README.zh.md (Chinese) from data/readme.json."""
 import json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 rows = json.loads((ROOT / "data/readme.json").read_text())
 
-# 校正状态：统一按 pushed 日期重算，避免字段写入时硬编码出错
+# Recompute status from pushed date to avoid stale hard-coded values
 import datetime as _dt
 _TODAY = _dt.date(2026, 12, 10)
 def _months(p):
@@ -61,16 +61,16 @@ def esc(s):
     return (s or "").replace("|", "\\|").replace("\n", " ").strip()
 
 def md_line(r, zh=False):
-    # status 字段已经自带日期（如 "🟢 2026-10"），不再拼接 pushed，避免重复
+    # status may already include a date ("🟢 2026-10"); only append pushed when it is bare
     st = r["status"]
-    if len(st) <= 3:  # 只有 emoji，补日期
+    if len(st) <= 3:  # emoji only -> append date
         st = f"{st} {r['pushed'] or '?'}"
     meta = " ".join(x for x in [f"`{r['lang']}`" if r["lang"] else "",
                                  f"`{r['lic']}`" if r["lic"] else "",
                                  st] if x)
-    # 中文版优先用 desc_zh
+    # Chinese edition prefers desc_zh
     d = esc(r.get("desc_zh") if zh and r.get("desc_zh") else r.get("desc")) or ("—")
-    limit = 110 if zh else 150   # 中文信息密度更高，截断阈值更短
+    limit = 110 if zh else 150   # CJK is denser; use a shorter cutoff
     if len(d) > limit:
         d = d[:limit - 3].rstrip() + "…"
     return f"- [{r['full']}]({r['url']}) — {d} · {meta}"
@@ -132,7 +132,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 """
 
 def build(zh=False):
-    # 开头分类说明与目录都从 SECTIONS 生成，名称和顺序天然一致
+    # Both the intro list and the TOC derive from SECTIONS, so names and order always match
     blurb = {
         "platform": ("Full-stack platforms — self-hostable legal AI you can run as a whole product",
                      "全栈平台 —— 可自托管、能整体跑起来的法律 AI 产品"),
@@ -186,14 +186,14 @@ def build(zh=False):
         items = [r for r in rows if r["cat"] == key]
         if not items:
             continue
-        # 排序：先按维护状态（🟢→🟡→🔴）分组，组内按星数降序；
-        # 若条目带 rank，则用它替代星数参与排序（rank 越小越靠前）
+        # Sort by maintenance status (active -> stale -> archived), then by stars descending;
+        # an optional 'rank' overrides stars as the ordering key (higher rank = earlier)
         STATUS_RANK = {"🟢": 0, "🟡": 1, "🔴": 2}
         def _rank(r):
             st = (r.get("status") or "")[:1]
             return STATUS_RANK.get(st, 3)
         def _order(r):
-            # rank 语义：直接作为“虚拟星数”，越大越靠前
+            # 'rank' acts as a virtual star count: larger value sorts earlier
             return r.get("rank", r["stars"])
         items.sort(key=lambda x: (_rank(x), -_order(x), x["full"].lower()))
         title = cn if zh else en
