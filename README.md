@@ -61,12 +61,12 @@ Self-hostable or open-source platforms you can run as a whole product.
 - [jlawyerorg/j-lawyer-org](https://github.com/jlawyerorg/j-lawyer-org) — j-lawyer.org core project and builds. · `AGPL` 🟢 2026-12-07
 - [antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT](https://github.com/antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT) — ⚖️ Legal RAG Chatbot — Vietnamese Legal Q&A API · `Py` 🟢 2026-07-24
 - [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine) — Quickly go from a paper court form to a runnable, guided, step-by-step web application powered by Docassemble. · `Py` `MIT` 🟢 2026-12-08
-- [leo123-tto/case-board](https://github.com/leo123-tto/case-board) — 案件看板 CaseBoard · 免费律师案件管理软件与本地优先法律 AI 办案工作台 (0.4.x 开源源码；0.5 新版免费下载见 lawtools.top) \| Local-first Legal AI Workbench & Lawyer Case Management for ma… · `Rs` 🟢 2026-12-07
-- [HeShen-1/AI-Powered-LegalComplianceAssistant](https://github.com/HeShen-1/AI-Powered-LegalComplianceAssistant) — 本项目是一个集自动化审查、智能化问答、专业化报告生成于一体的 AI 法律服务平台，旨在帮助中小企业和律师事务所提高合同审查效率，降低法律风险。平台通过先进的 AI 技术，实现了对法律文本的深度理解和分析，为用户提供精准、高效的法律合规支持。 · `Jv` `Apache` 🟢 2026-03-09
-- [Lawyer-ray/FachuanHybridSystem](https://github.com/Lawyer-ray/FachuanHybridSystem) — 源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套 · 🟢 2026-12-09
-- [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — ⚠️ للبحث الأولي فقط — ليس استشارة قانونية. For preliminary research only — not legal advice. · `MIT` 🟢 2026-12-02
-- [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱 · 🟢 2026-07-11
-- [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
+- [leo123-tto/case-board](https://github.com/leo123-tto/case-board) — CaseBoard: free lawyer case-management software and a local-first legal AI workbench for macOS and Windows (0.4.x source open; 0.5 available as a f… · `Rs` 🟢 2026-12-07
+- [HeShen-1/AI-Powered-LegalComplianceAssistant](https://github.com/HeShen-1/AI-Powered-LegalComplianceAssistant) — AI legal service platform combining automated review, Q&A and report generation, aimed at helping SMEs and law firms review contracts faster and re… · `Jv` `Apache` 🟢 2026-03-09
+- [Lawyer-ray/FachuanHybridSystem](https://github.com/Lawyer-ray/FachuanHybridSystem) — Source-available legal system for private deployment with self-hosted data — not a demo, but a stack running 24/7 in production. · 🟢 2026-12-09
+- [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — Preliminary legal research only — not legal advice. · `MIT` 🟢 2026-12-02
+- [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — End-to-end litigation toolkit for practising lawyers and in-house counsel in China. · 🟢 2026-07-11
+- [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — Open-source, self-hosted case management for solo lawyers and small firms: matter workbench, admin console, approvals, court correspondence, financ… · `TS` `MIT` 🟢 2026-11-02
 - [sanketjadhav09/ClearClause-Legal-AI-Assistant](https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant) — ⚖️ ClearClause — A Legal AI Assistant · `MIT` 🟢 2026-06-06
 - [varunreddy03-builds/vidhi-legal-platform](https://github.com/varunreddy03-builds/vidhi-legal-platform) — AI assists. Sources support. Graphs connect. Logic verifies. Lawyers decide. · 🟢 2026-11-19
 - [Vaquill-AI/google-docs-addon](https://github.com/Vaquill-AI/google-docs-addon) — Legal AI contract copilot for Google Docs. Svelte 5 + Apps Script thin client with native tracked-change redlines, review, drafting, and grounded c… · `Sv` `Apache` 🟢 2026-09-06
@@ -131,15 +131,15 @@ Legal-domain and legal-adapted language models you can download and run.
 - [navinsreyas/LLM-Finetune-LegalRisk](https://github.com/navinsreyas/LLM-Finetune-LegalRisk) — title: Legalrisk Analyzer · `MIT` 🟢 2026-07-24
 - [swiss-ai/Apertus-v1.5-70B](https://huggingface.co/swiss-ai/Apertus-v1.5-70B) — Apertus 1.5 70B — Swiss AI Initiative, fully open (weights + data + recipes), 17T tokens, 262k context, multimodal. Apache-2.0; used by Swiss publi… · `Apache` 🟢 2026-09
 - [X-LawJapan/xlaw-jp-27b](https://huggingface.co/X-LawJapan/xlaw-jp-27b) — XLaw-JP-27B — Qwen3.8-27B base, hybrid retrieval over all JP statutes + 31k case summaries, self-distilled QLoRA, contract LoRA adapter, 4-sample v… · `Apache` 🟢 2026-10
-- [PKU-YuanGroup/ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) — ChatLaw：A Powerful LLM Tailored for Chinese Legal. 中文法律大模型 · `AGPL` 🟡 2025-01-04
-- [FudanDISC/DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) — [中文法律大模型] DISC-LawLLM: an intelligent legal system powered by large language models (LLMs) to provide a wide range of legal services. · `Py` `Apache` 🟡 2025-05-27
-- [irlab-sdu/fuzi.mingcha](https://github.com/irlab-sdu/fuzi.mingcha) — 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。 · `Py` `Apache` 🟡 2025-07-30
+- [PKU-YuanGroup/ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) — ChatLaw: a powerful LLM tailored for Chinese legal work, trained to answer law questions grounded in Chinese statutes. · `AGPL` 🟡 2025-01-04
+- [FudanDISC/DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) — DISC-LawLLM: an intelligent legal system powered by large language models, offering a wide range of legal services for Chinese law. · `Py` `Apache` 🟡 2025-05-27
+- [irlab-sdu/fuzi.mingcha](https://github.com/irlab-sdu/fuzi.mingcha) — Fuzi Mingcha judicial LLM, built by Shandong University, Inspur Cloud and China University of Political Science and Law on a ChatGLM base with larg… · `Py` `Apache` 🟡 2025-07-30
 - [tomasonjo-labs/legal-tech-chat](https://github.com/tomasonjo-labs/legal-tech-chat) — Extract structured data from CUAD contracts using LangChain, build a knowledge graph, and query insights through a LangGraph agent - transforming l… · `Nb` `MIT` 🟡 2025-06-03
 - [Azure-Samples/ally-legal-assistant](https://github.com/Azure-Samples/ally-legal-assistant) — Ally – AI Contract Assistant is a Word plugin using Azure OpenAI for contract analysis, real-time Q&A, and auto-markup. · `JS` 🟡 2025-04-29
 - [R-A-J-1-3/Law-Advisor](https://github.com/R-A-J-1-3/Law-Advisor) — The fine-tuned Law Advisor with LLaMA 3.2 (3B) is a specialized AI model designed to assist with legal queries and provide insights based on legal… · `Py` `MIT` 🟡 2025-09-27
 - [KarlaDSJ/LegalArgumentsLLM](https://github.com/KarlaDSJ/LegalArgumentsLLM) — Discovering the Potential of LLMs in Annotating Legal Texts for Argument Mining · `None` 🟡 2025-11-04
 - [shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification](https://github.com/shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification) — zero-shot-and-semi-supervised-models-for-legal-judgement-classification · `None` 🟡 2025-04-30
-- [AndrewZhe/lawyer-llama](https://github.com/AndrewZhe/lawyer-llama) — 中文法律LLaMA (LLaMA for Chinese legel domain) · `Py` `Apache` 🔴 2024-08-28
+- [AndrewZhe/lawyer-llama](https://github.com/AndrewZhe/lawyer-llama) — Chinese legal LLaMA — a LLaMA model adapted to the Chinese legal domain. · `Py` `Apache` 🔴 2024-08-28
 - [ICLRandD/Blackstone](https://github.com/ICLRandD/Blackstone) — :black_circle: A spaCy pipeline and model for NLP on unstructured legal text. · `Py` `Apache` 🔴 2024-07-16
 - [Law-AI/summarization](https://github.com/Law-AI/summarization) — Implementation of different summarization algorithms applied to legal case judgements. · `Py` 🔴 2022-11-09
 - [microsoft/mattercenter](https://github.com/microsoft/mattercenter) — Microsoft’s Corporate, External, and Legal Affairs (CELA) group, in partnership with the Office extensibility team, developed Matter Center for Off… · `C#` 🔴 2023-07-07
@@ -148,10 +148,10 @@ Legal-domain and legal-adapted language models you can download and run.
 - [NisaarAgharia/Indian-LawyerGPT](https://github.com/NisaarAgharia/Indian-LawyerGPT) — Fine-Tuning Falcon-7B, LLAMA 2 with QLoRA to create an advanced AI model with a profound understanding of the Indian legal context. · `Nb` 🔴 2024-02-04
 - [thunlp/TopJudge](https://github.com/thunlp/TopJudge) — This is source code of TopJudge which is used to solve the Legal Judgment Prediction(LJP). The details of this model can be found from http://thunlp.o · `MIT` 🔴 2018-08-28
 - [CTU-LinguTechies/VN-Law-Advisor](https://github.com/CTU-LinguTechies/VN-Law-Advisor) — Ứng dụng hỗ trợ tra cứu, hỏi đáp tri thức pháp luật dựa trên Bộ pháp điển và CSDL văn bản QPPL Việt Nam. · `TS` `GPL3` 🔴 2024-01-11
-- [billvsme/train_law_llm](https://github.com/billvsme/train_law_llm) — ✏️0成本LLM微调上手项目，⚡️一步一步使用colab训练法律LLM，基于microsoft/phi-1_5、chatglm3，包含lora微调，全参微调 · `Nb` 🔴 2023-12-27
+- [billvsme/train_law_llm](https://github.com/billvsme/train_law_llm) — Zero-cost LLM fine-tuning starter: step-by-step Colab notebooks to train a legal LLM on microsoft/phi-1_5 and chatglm3, covering LoRA and full-para… · `Nb` 🔴 2023-12-27
 - [medelman17/blackstone-api](https://github.com/medelman17/blackstone-api) — Blackstone is a spaCy model and library for processing long-form, unstructured legal text. Here, we wrap Blackstone with a performant API layer wri… · `Py` 🔴 2021-01-12
 - [suryanshgupta9933/Law-GPT](https://github.com/suryanshgupta9933/Law-GPT) — Chatbot for Indian Law using Llama-7B-chat using Langchain integration and Streamlit UI. · `Py` `MIT` 🔴 2023-09-24
-- [NJU-LegalAI/Legal-ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM) — Legal-ChatGLM: 基于中文法律知识的ChatGLM微调模型 · `None` 🔴 2023-04-28
+- [NJU-LegalAI/Legal-ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM) — Legal-ChatGLM: a ChatGLM model fine-tuned on Chinese legal knowledge. · `None` 🔴 2023-04-28
 - [InternLM/InternLM-Law](https://github.com/InternLM/InternLM-Law) — [COLING 2025] InternLM-Law: An Open Source Chinese Legal Large Language Model · `Apache` 🔴 2024-05-14
 - [Equall/SaulLM-141B-Instruct](https://huggingface.co/Equall/SaulLM-141B-Instruct) — SaulLM 141B — legal LLM continued-pretrained on 540B+ legal tokens (French/US). Largest open legal base model family; last updated 2024-07. · `MIT` 🔴 2024-07
 
@@ -159,10 +159,10 @@ Legal-domain and legal-adapted language models you can download and run.
 
 Repositories that ship the code to build a legal dataset — statute scrapers, court scrapers, corpus builders.
 
-- [hiddendevj/Crawler_Illegal_Cases_In_China](https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China) — Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从业者了解我国相关法律，避免触碰数据合规红线。 · `HTML` 🟢 2026-03-12
+- [hiddendevj/Crawler_Illegal_Cases_In_China](https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China) — Collection of cases where mainland Chinese web-crawler developers were sued or found non-compliant, with the news, filings and statutes behind each… · `HTML` 🟢 2026-03-12
 - [lexifina/global-law](https://github.com/lexifina/global-law) — The world's law in one git history. Every word traced to the law that wrote it for any country and any date. · 🟢 2026-12-07
 - [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) — A fully-searchable and accessible archive of court data including growing repositories of opinions, oral arguments, judges, judicial financial reco… · `Py` 🟢 2026-12-09
-- [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) — Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual Report,税号开票,Tax Invoice,失信核查,Dishonest Ju… · `Py` `MIT` 🟢 2026-09-15
+- [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) — Devnors Data Python SDK: interface and data API over court judgments, statutes, law articles, company registry, annual reports, tax invoices, disho… · `Py` `MIT` 🟢 2026-09-15
 - [Liquid-Legal-Institute/Legal-Text-Analytics](https://github.com/Liquid-Legal-Institute/Legal-Text-Analytics) — A list of selected resources, methods, and tools dedicated to Legal Text Analytics. · `CC-BY-SA` 🟢 2026-12-07
 - [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) — An API to scrape American court websites for metadata. · `HTML` `BSD-2-Cl` 🟢 2026-12-08
 - [worldwidelaw/legal-sources](https://github.com/worldwidelaw/legal-sources) — Open-source collection scripts for open legal data from 110+ countries maintained by the Legal Data Hunter agent. · `Py` `AGPL` 🟢 2026-12-09
@@ -171,7 +171,7 @@ Repositories that ship the code to build a legal dataset — statute scrapers, c
 - [DCCouncil/law-xml](https://github.com/DCCouncil/law-xml) — DC Law - statutes and code - in xml format. (project: https://github.com/DCCouncil/dc-law) · 🟢 2026-12-03
 - [RinkeHoekstra/lkif-core](https://github.com/RinkeHoekstra/lkif-core) — The LKIF Core Ontology of Basic Legal Concepts · 🟢 2026-02-23
 - [Vaquill-AI/open-india-law](https://github.com/Vaquill-AI/open-india-law) — Open, structured Indian primary law: 32.5M judgment chunks from the Supreme Court and all 25 High Courts, 1. · `TS` `Apache` 🟢 2026-11-17
-- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — 대한민국 판례를 Git 저장소로 관리합니다. 각 판례는 Markdown 파일이고, 각 판례의 선고일자가 Git commit date로 기록됩니다. · `None` 🟢 2026-12-09
+- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — Korean court precedents managed as a Git repository: each precedent is a Markdown file, and its ruling date is recorded as the Git commit date. · `None` 🟢 2026-12-09
 - [vanga/indian-high-court-judgments](https://github.com/vanga/indian-high-court-judgments) — Code for scraping Indian high court judgments \| Dataset is opensourced via AWS open data exchnage · `Py` 🟢 2026-11-23
 - [39la/gitlaw-jp](https://github.com/39la/gitlaw-jp) — Japanese legislation as a Git repo. · `Py` 🟢 2026-11-13
 - [OpenNyAI/Opennyai](https://github.com/OpenNyAI/Opennyai) — Opennyai : An efficient NLP Pipeline for Indian Legal documents · `Py` `MIT` 🟢 2026-04-01
@@ -194,7 +194,7 @@ Repositories that ship the code to build a legal dataset — statute scrapers, c
 - [Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) — Open EU AI Act dataset mapping obligations to expected evidence, deadlines and audit red flags. · `Py` `CC-BY-4.` 🟢 2026-10-27
 - [NavodPeiris/Sri-Lanka-Case-Law-Dataset](https://github.com/NavodPeiris/Sri-Lanka-Case-Law-Dataset) — pretty_name: Sri Lanka Case Law Dataset · `CC-BY-4.` 🟢 2026-05-01
 - [rnckp/opencaselaw-client](https://github.com/rnckp/opencaselaw-client) — OpenCaseLaw Python Client · `MIT` 🟢 2026-12-07
-- [zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-](https://github.com/zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-) — 夜航星中国法学公开文本清洗语料｜Night Cruise Chinese Legal Corpus · 🟢 2026-05-28
+- [zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-](https://github.com/zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-) — Night Cruise: a cleaned corpus of public Chinese legal texts. · 🟢 2026-05-28
 - [advocatebhatnagar/the-legal-stack](https://github.com/advocatebhatnagar/the-legal-stack) — A curated collection of open source tools, datasets, models, and resources for the Indian legal system. · 🟢 2026-07-27
 - [dacheah/aml-sanctions-law-corpus](https://github.com/dacheah/aml-sanctions-law-corpus) — AML/CTF & Financial-Sanctions Legal Corpus (Australia, United Kingdom, United States & European Union, v1) · 🟢 2026-10-15
 - [rnanda17/bluelab-corpus](https://github.com/rnanda17/bluelab-corpus) — Curated corpus of nine international and EU legal instruments on marine genetic resources and access and benefit-sharing” · 🟢 2026-10-11
@@ -205,13 +205,13 @@ Repositories that ship the code to build a legal dataset — statute scrapers, c
 - [wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution](https://github.com/wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution) — Completed this competition in collaboration with Jiang Yan(https://github.com/jy1993) and Guan Shuicheng(https://github.com/guanshuicheng). · `Py` 🔴 2024-11-06
 - [Liquid-Legal-Institute/Legal-Ontologies](https://github.com/Liquid-Legal-Institute/Legal-Ontologies) — A list of selected resources, methods, and tools dedicated to legal data schemes and ontologies. · `CC-BY-SA` 🔴 2024-03-30
 - [harvard-lil/capstone](https://github.com/harvard-lil/capstone) — Caselaw Access Project — scripts that turn 6.9M US court decisions into structured data. · `HTML` `MIT` 🔴 2024-09-10
-- [yinhao0214/pkulaw_spider](https://github.com/yinhao0214/pkulaw_spider) — 爬取北大法宝网http://www.pkulaw.cn/Case/ · `Py` 🔴 2018-06-10
+- [yinhao0214/pkulaw_spider](https://github.com/yinhao0214/pkulaw_spider) — Scraper for judgments on pkulaw.cn (Peking University's legal database). · `Py` 🔴 2018-06-10
 - [elenanereiss/Legal-Entity-Recognition](https://github.com/elenanereiss/Legal-Entity-Recognition) — A Dataset of German Legal Documents for Named Entity Recognition · `Py` 🔴 2022-10-19
 - [thunlp/LEVEN](https://github.com/thunlp/LEVEN) — Source code and dataset for ACL2022 Findings Paper "LEVEN: A Large-Scale Chinese Legal Event Detection dataset" · `Py` 🔴 2023-08-04
 - [Legal-NLP-EkStep/legal_NER](https://github.com/Legal-NLP-EkStep/legal_NER) — OpenNyAI is a mission aimed at developing open source software and datasets to catalyze the creation of AI-powered solutions to improve access to j… · `Py` `Apache` 🔴 2024-05-15
 - [reglab/casehold](https://github.com/reglab/casehold) — Repository for Zheng and Guha et al., 2021, "When Does Pretraining Help? Assessing Self-Supervised Learning for Law and the CaseHOLD Dataset of 53,… · `Py` `Apache` 🔴 2023-03-27
 - [ELS-RD/anonymisation](https://github.com/ELS-RD/anonymisation) — Anonymization of legal cases (Fr) based on Flair embeddings · `Py` `Apache` 🔴 2020-12-09
-- [china-ai-law-challenge/CAIL2018](https://github.com/china-ai-law-challenge/CAIL2018) — 该项目为 CAIL2018 的代码和模型提交说明。 · `Py` `MIT` 🔴 2020-05-07
+- [china-ai-law-challenge/CAIL2018](https://github.com/china-ai-law-challenge/CAIL2018) — Code and model submission instructions for CAIL2018, the Chinese AI and Law challenge. · `Py` `MIT` 🔴 2020-05-07
 - [trusthlt/mining-legal-arguments](https://github.com/trusthlt/mining-legal-arguments) — Mining Legal Arguments in Court Decisions - Data and software · `Py` `Apache` 🔴 2023-05-15
 - [regardscitoyens/the-law-factory](https://github.com/regardscitoyens/the-law-factory) — La Fabrique de la Loi / The Law Factory · `AGPL` 🔴 2020-11-20
 - [FiscalNote/BillSum](https://github.com/FiscalNote/BillSum) — US Bill Summarization Corpus · `Py` 🔴 2023-08-14
@@ -259,18 +259,18 @@ Evaluation suites, benchmarks, and rubrics for legal AI.
 
 Model Context Protocol servers exposing legal data and tools to any MCP-capable agent.
 
-- [chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) — ⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. · `TS` `MIT` 🟢 2026-12-09
-- [DevnorsAI/devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp) — Devnors Data - MCP Server: MCP,Model Context Protocol,Claude,Cursor,WorkBuddy,接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业… · `Py` `MIT` 🟢 2026-09-15
+- [chrisryugj/korean-law-mcp](https://github.com/chrisryugj/korean-law-mcp) — MCP server that lets an AI look up Korean statutes and court precedents from the Ministry of Government Legislation's original texts and verify the… · `TS` `MIT` 🟢 2026-12-09
+- [DevnorsAI/devnors-data-mcp](https://github.com/DevnorsAI/devnors-data-mcp) — Devnors Data MCP server for Claude, Cursor and WorkBuddy: exposes court judgments, statutes, law articles, company registry, annual reports and mor… · `Py` `MIT` 🟢 2026-09-15
 - [openaccountants/openaccountants](https://github.com/openaccountants/openaccountants) — Open tax skills for AI: 2,000+ skills for 190+ countries and states, every figure cited to the law. Works in ChatGPT, Claude, Cursor and any MCP cl… · `HTML` `AGPL` 🟢 2026-12-09
-- [aa0101181514/tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag) — Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,289 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。 · `Py` 🟢 2026-12-08
+- [aa0101181514/tw-legal-rag](https://github.com/aa0101181514/tw-legal-rag) — Dr.Legal: a Taiwan-law MCP server and CLI searching 22.89 million court judgments, statute provisions, administrative interpretations and labour ru… · `Py` 🟢 2026-12-08
 - [ilhamfp/pasal](https://github.com/ilhamfp/pasal) — Pasal.id - The first open, AI-native Indonesian legal platform. MCP server + REST API + web app giving AI grounded access Indonesian laws. · `TS` `AGPL` 🟢 2026-03-01
-- [lawchat-oss/mcp-taiwan-legal-db](https://github.com/lawchat-oss/mcp-taiwan-legal-db) — 台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent · `Py` `MIT` 🟢 2026-10-21
-- [AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck) — Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK. 开源法律 A… · `JS` `AGPL` 🟢 2026-12-09
+- [lawchat-oss/mcp-taiwan-legal-db](https://github.com/lawchat-oss/mcp-taiwan-legal-db) — Taiwan Judicial Yuan judgments plus the national statutes database, as an MCP server any MCP-capable agent can query. · `Py` `MIT` 🟢 2026-10-21
+- [AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck) — Open-source AI workspace for legal and document work: native Word tracked changes, linked sources, Git history, local MCP server and a plugin SDK. · `JS` `AGPL` 🟢 2026-12-09
 - [duhu2000/dsh-mcp-connector](https://github.com/duhu2000/dsh-mcp-connector) — MCP Connector for DeepSeek Harness: a data marketplace connecting enterprise, financial, legal, patent and research data. · `JS` `MIT` 🟢 2026-12-09
 - [ThomasMoreAI/legal-skills-open](https://github.com/ThomasMoreAI/legal-skills-open) — Open library of legal AI skills (SKILL.md) for MCP-compatible agents — 18,000+ skills, 54 jurisdictions, 410+ plugins, Apache-2.0. · `Py` `Apache` 🟢 2026-10-12
 - [akunikkola/claude-for-legal-finland](https://github.com/akunikkola/claude-for-legal-finland) — Avoimen lähdekoodin Claude-skillit ja -plugarit suomalaiseen juridiseen työhön — Finnish legal skills & plugins for Claude (Finlex, oik.ai, KKO/KHO) · `JS` `MIT` 🟢 2026-10-11
 - [crane-in-clear-sky/WorkWit-AI-Agent](https://github.com/crane-in-clear-sky/WorkWit-AI-Agent) — WorkWit: a self-hosted, open-source (MIT) enterprise AI Agent platform for office automation — built-in contract review & resume screening, 40+ ski… · `Py` 🟢 2026-08-27
-- [ZongziForu/cn-law-hub](https://github.com/ZongziForu/cn-law-hub) — 中国法条与法律法规检索 Agent Skill｜Chinese legal research Agent Skill for retrieving and verifying Chinese laws from official sources｜支持具体法条检索、现行有效核验、10 个官方法律数据源 · `Py` `Apache` 🟢 2026-10-15
+- [ZongziForu/cn-law-hub](https://github.com/ZongziForu/cn-law-hub) — Chinese legal research agent skill that retrieves specific statute provisions from 10 official sources and verifies they are currently in force. · `Py` `Apache` 🟢 2026-10-15
 - [UpstageAI/korean-tax-calc-mcp](https://github.com/UpstageAI/korean-tax-calc-mcp) — Korean tax calculator MCP server: corporate, income and VAT tax, non-resident withholding, foreign worker flat tax, expat cost recharge, foreign su… · `Py` `MIT` 🟢 2026-12-04
 - [ayunis-core/ayunis-legal-mcp](https://github.com/ayunis-core/ayunis-legal-mcp) — An MCP server for German legal codes · `Py` `MIT` 🟢 2026-11-08
 - [i-dot-ai/lex](https://github.com/i-dot-ai/lex) — UK legal API for AI agents and researchers. · `Py` `MIT` 🟢 2026-12-06
@@ -286,14 +286,14 @@ Model Context Protocol servers exposing legal data and tools to any MCP-capable 
 - [veronica-builds/emilie](https://github.com/veronica-builds/emilie) — Swiss sovereign legal AI. Fork of Mike, extended with MCP client and local model support (Apertus). Named after Emilie Kempin-Spyri. · `TS` `AGPL` 🟢 2026-08-25
 - [georgejeffers/uk-case-law-mcp-server](https://github.com/georgejeffers/uk-case-law-mcp-server) — UK Case Law MCP Server · 🟢 2025-12-28
 - [Ansvar-Systems/EU_compliance_MCP](https://github.com/Ansvar-Systems/EU_compliance_MCP) — EU focused compliance MCP server · `TS` `Apache` 🟢 2026-07-22
-- [scvcoder/korean-law-alio-mcp](https://github.com/scvcoder/korean-law-alio-mcp) — 국가법령정보센터와 알리오의 공공기관 내부규정을 검색·비교·분석하는 MCP 입니다. · `MIT` 🟢 2026-09-13
+- [scvcoder/korean-law-alio-mcp](https://github.com/scvcoder/korean-law-alio-mcp) — MCP server that searches, compares and analyses public-institution internal rules from Korea's National Law Information Centre and ALIO. · `MIT` 🟢 2026-09-13
 - [numikel/law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) — A comprehensive Model Context Protocol (MCP) server for accessing and analyzing Polish legal acts from the Sejm API, enabling AI-powered legal rese… · `Py` `MIT` 🟢 2026-12-09
 - [paulieb89/uk-legal-mcp](https://github.com/paulieb89/uk-legal-mcp) — Maintained by BOUCH — private hosting, custom tools and setup: paul@bouch.dev · bouch.dev/products/uk-legal-mcp · `MIT` 🟢 2026-11-19
 - [brunoflma/jurisprudenciaia-mcp](https://github.com/brunoflma/jurisprudenciaia-mcp) — JurisprudênciaIA MCP · `None` 🟢 2026-11-20
 - [matematicsolutions/patron](https://github.com/matematicsolutions/patron) — Local-first AI workspace for law firms: case files stay on your machine, local or chosen cloud model, hash-chained audit trail with its own verifier. · `TS` `AGPL` 🟢 2026-11-16
 - [Travis-Prall/court-listener-mcp](https://github.com/Travis-Prall/court-listener-mcp) — CourtListener ++ MCP Server · `Py` 🟢 2026-11-26
 - [aaked-app/aakd](https://github.com/aaked-app/aakd) — Open-source, self-hosted AI-native contract lifecycle management (CLM) for contract operations. · `TS` `AGPL` 🟢 2026-09-10
-- [THUboran/china-law-mcp](https://github.com/THUboran/china-law-mcp) — 中国法律条文 MCP 服务器 · 让 AI 引用法条不再编造 · `MIT` 🟢 2026-11-03
+- [THUboran/china-law-mcp](https://github.com/THUboran/china-law-mcp) — MCP server for Chinese statutory provisions — so an AI cites real articles instead of inventing them. · `MIT` 🟢 2026-11-03
 - [Vaquill-AI/vaquill-mcp](https://github.com/Vaquill-AI/vaquill-mcp) — MCP server for Vaquill legal research API. Covers US federal + 50-state law (USC, CFR, state legislation, CourtListener case law) · `Py` `MIT` 🟢 2026-12-10
 - [DefendTheDisabled/courtlistener-mcp](https://github.com/DefendTheDisabled/courtlistener-mcp) — CourtListener MCP Server · `MIT` 🟢 2026-03-07
 - [alperu/soundsuite](https://github.com/alperu/soundsuite) — Local-first AI document intelligence for legal case management. 14 MCP tools, semantic search, OCR, and a draft editor — all running on your machine. · `TS` 🟢 2026-11-20
@@ -301,13 +301,13 @@ Model Context Protocol servers exposing legal data and tools to any MCP-capable 
 - [Vaquill-AI/courtlistener-mcp](https://github.com/Vaquill-AI/courtlistener-mcp) — CourtListener MCP Server · `MIT` 🟢 2026-09-06
 - [cyanheads/courtlistener-mcp-server](https://github.com/cyanheads/courtlistener-mcp-server) — @cyanheads/courtlistener-mcp-server · `Apache` 🟢 2026-11-21
 - [saidsurucu/yargi-mcp](https://github.com/saidsurucu/yargi-mcp) — MCP Server For Turkish Legal Databases · 🟢 2026-10-28
-- [duhu2000/qcc-mcp-legal-oauth](https://github.com/duhu2000/qcc-mcp-legal-oauth) — 企查查法律数据 MCP OAuth 插件（DeepSeek Harness） · `MIT` 🟢 2026-11-09
+- [duhu2000/qcc-mcp-legal-oauth](https://github.com/duhu2000/qcc-mcp-legal-oauth) — OAuth MCP plugin for Qichacha legal and company data, built for DeepSeek Harness. · `MIT` 🟢 2026-11-09
 - [Vaquill-AI/integrations](https://github.com/Vaquill-AI/integrations) — MCP servers and integrations for Vaquill - CourtListener, CanLII, chatbots, Slack, Discord, WordPress bots, and more. · `JS` 🟢 2026-09-06
 - [Ansvar-Systems/French-law-mcp](https://github.com/Ansvar-Systems/French-law-mcp) — MCP server for French legislation (Code civil, Code pénal, Code du travail) · `TS` `Apache` 🟢 2026-07-07
 - [cyanheads/finland-law-mcp-server](https://github.com/cyanheads/finland-law-mcp-server) — @cyanheads/finland-law-mcp-server · `Apache` 🟢 2026-12-07
 - [directcase/legal-mcp](https://github.com/directcase/legal-mcp) — Legal MCP server for national and EU law: DirectCase Legal Search · `Apache` 🟢 2026-12-04
 - [DrBaher/compare-cli](https://github.com/DrBaher/compare-cli) — Clause-aware drift detection between two contract versions — a pre-signature gate for legal teams and agent pipelines. · `JS` `MIT` 🟢 2026-08-03
-- [eoylab/jftc-actions](https://github.com/eoylab/jftc-actions) — 公正取引委員会の排除措置命令・取適法勧告のデータセットと MCP サーバー。361件・全件に出典URL。違反の判定はしない。 · `JS` `MIT` 🟢 2026-11-18
+- [eoylab/jftc-actions](https://github.com/eoylab/jftc-actions) — Dataset and MCP server for Japan Fair Trade Commission cease-and-desist orders and competition-law recommendations: 361 records, source URL on ever… · `JS` `MIT` 🟢 2026-11-18
 - [matematicsolutions/mcp-eu-compliance](https://github.com/matematicsolutions/mcp-eu-compliance) — Offline MCP corpus of EU law (EUR-Lex full text via local SQLite FTS5, verbatim zero-LLM): 14 digital, data and cyber regulations - GDPR, AI Act, D… · `TS` `MIT` 🟢 2026-10-13
 - [matematicsolutions/mcp-eu-sparql](https://github.com/matematicsolutions/mcp-eu-sparql) — MCP server for EU legislation and 57k+ CJEU rulings via the Publications Office SPARQL endpoint (EUR-Lex / Cellar), plus national data-protection d… · `TS` `MIT` 🟢 2026-10-13
 - [nulegal-startup/recht-mcp](https://github.com/nulegal-startup/recht-mcp) — An MCP server for German law: federal statutes and regulations, the Landesrecht · `AGPL` 🟢 2026-11-01
@@ -315,7 +315,7 @@ Model Context Protocol servers exposing legal data and tools to any MCP-capable 
 - [CSOAI-ORG/cobol-bridge-mcp](https://github.com/CSOAI-ORG/cobol-bridge-mcp) — 🌉 Maps Mainframe records into AI-governance evidence — EU AI Act Art. 12 audit + Ed25519-signed. · `Py` `MIT` 🟢 2026-11-16
 - [DrBaher/contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp) — One MCP server for the whole contract-ops CLI suite — connect once, drive all nine local-first CLIs as agent tools. Signing stays human-gated. · `JS` `MIT` 🟢 2026-07-16
 - [DrBaher/sign-cli](https://github.com/DrBaher/sign-cli) — Agent-first e-signature CLI. Fully-offline PAdES signer (PKCS#7) — no signup — or hosted providers. · `TS` `MIT` 🟢 2026-07-13
-- [eoylab/keihyo-cases](https://github.com/eoylab/keihyo-cases) — 景品表示法の措置命令・課徴金納付命令のデータセットと MCP サーバー / Machine-readable dataset of Japanese advertising-law enforcement actions, with an MCP server · `JS` `MIT` 🟢 2026-11-18
+- [eoylab/keihyo-cases](https://github.com/eoylab/keihyo-cases) — Machine-readable dataset of Japanese advertising-law enforcement actions (cease-and-desist and surcharge payment orders), with an MCP server. · `JS` `MIT` 🟢 2026-11-18
 - [jurisatlas/cz-legal-mcp](https://github.com/jurisatlas/cz-legal-mcp) — ← All JurisAtlas Jurisdictions · Unified Multi-Country Installer · Interactive Setup Guide · `MIT` 🟢 2026-12-01
 - [jurisatlas/pl-legal-mcp](https://github.com/jurisatlas/pl-legal-mcp) — ← All JurisAtlas Jurisdictions · Unified Multi-Country Installer · Interactive Setup Guide · `MIT` 🟢 2026-12-01
 - [jurisatlas/pt-legal-mcp](https://github.com/jurisatlas/pt-legal-mcp) — ← All JurisAtlas Jurisdictions · Unified Multi-Country Installer · Interactive Setup Guide · `MIT` 🟢 2026-12-01
@@ -331,50 +331,50 @@ Reusable SKILL.md / prompt packages encoding legal procedures.
 - [evolsb/claude-legal-skill](https://github.com/evolsb/claude-legal-skill) — AI-powered contract review skill with CUAD risk detection, market benchmarks, and lawyer-ready redlines. Works with Claude Code, Codex, Cursor, and… · `MIT` 🟢 2026-07-23
 - [shawnpang/startup-founder-skills](https://github.com/shawnpang/startup-founder-skills) — AI agent skills for tech startup founders — fundraising, sales, product, recruiting, engineering, legal, ops, and growth. · `MIT` 🟢 2026-03-16
 - [nevillegrech/gigahorse-toolchain](https://github.com/nevillegrech/gigahorse-toolchain) — A binary lifter and analysis framework for Ethereum smart contracts · `HTML` 🟢 2026-12-09
-- [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) — 专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用 · `Py` 🟢 2026-08-14
+- [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) — Contract review skill built on a structured review methodology, aimed at Chinese legal practitioners. · `Py` 🟢 2026-08-14
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) — Set Up an AI-Powered Full-Service Law Firm in 90 Seconds · `JS` `MIT` 🟢 2026-12-07
 - [CSlawyer1985/china-lawyer-analyst](https://github.com/CSlawyer1985/china-lawyer-analyst) — ⚖️ China Lawyer Analyst Skill · `None` 🟢 2026-02-02
 - [apiotrowski-afk/commercial-legal-pl](https://github.com/apiotrowski-afk/commercial-legal-pl) — Polish Commercial Legal · `Apache` 🟢 2026-12-06
-- [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) — 把法律画出来 · Make the Law Visible · `AGPL` 🟢 2026-12-07
+- [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) — Make the law visible — turns litigation material into visual form. · `AGPL` 🟢 2026-12-07
 - [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) — AI assistant skills for legal work. Compatible with Claude Code, Codex, and other platforms. · `Py` `Apache` 🟢 2026-04-18
-- [Golden2002/legal-research-skill](https://github.com/Golden2002/legal-research-skill) — 本项目提供一套专业的法律检索 Agent Skill，可用于 Cursor、Claude Code、OpenCode 等 AI 编程工具。无论是非法律专业人士需要了解法律知识，还是法律从业者进行法律检索，都能提供系统性的法律规范查找与整理服务。 · `Py` `MIT` 🟢 2026-08-28
-- [xiaodingfeng/contract-review](https://github.com/xiaodingfeng/contract-review) — Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答和受控联网搜索。【 ChatGPT逆向文生文，文生图为爱发电网站 https://gpt.fengzhe… · `JS` `MIT` 🟢 2026-08-05
+- [Golden2002/legal-research-skill](https://github.com/Golden2002/legal-research-skill) — Legal research agent skill for Cursor, Claude Code, OpenCode and similar tools — systematic statute lookup and organisation for both laypeople and… · `Py` `MIT` 🟢 2026-08-28
+- [xiaodingfeng/contract-review](https://github.com/xiaodingfeng/contract-review) — Web app for Chinese-language contract review: upload, AI pre-analysis, configurable review points, OnlyOffice online preview and editing, knowledge… · `JS` `MIT` 🟢 2026-08-05
 - [usyd-blockchain/vandal](https://github.com/usyd-blockchain/vandal) — Static program analysis framework for Ethereum smart contract bytecode. · `Py` `BSD-3-Cl` 🟢 2026-04-13
 - [he-yufeng/ContractGuard](https://github.com/he-yufeng/ContractGuard) — Upload any contract → get red flags, unfair terms, and plain-English explanations in seconds. · `MIT` 🟢 2026-10-22
 - [AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills) — Ready-to-use AI agent skills for formal contract review, creator tracking, structured thinking, multi-week learning, UI showreels, and everyday wor… · `Py` `MIT` 🟢 2026-12-08
 - [pa1nrui1/legal-skills](https://github.com/pa1nrui1/legal-skills) — Chinese legal workflow skills for AI agents · `Py` `MIT` 🟢 2026-07-03
 - [paveldevyatov/refund-anything-ai-prompt](https://github.com/paveldevyatov/refund-anything-ai-prompt) — AI prompt & agent skill that gets your money back — subscriptions, digital purchases, bookings. Polite letter first, legal escalation second. 45+ j… · `MIT` 🟢 2026-10-06
-- [wesky820/china-law-case-analysis-skills](https://github.com/wesky820/china-law-case-analysis-skills) — 通过类案裁判方法和案例库，形成中国法律类案分析skills · 🟢 2026-07-30
+- [wesky820/china-law-case-analysis-skills](https://github.com/wesky820/china-law-case-analysis-skills) — Skills for Chinese same-type case (leipan) analysis, built on the leipan adjudication method and case libraries. · 🟢 2026-07-30
 - [Vaquill-AI/ms-word-addin](https://github.com/Vaquill-AI/ms-word-addin) — Open Source Legal AI assistant for MS Word as Plugin - contract review, playbooks, drafting, and legal research task-pane add-in. · `TS` `Apache` 🟢 2026-10-01
 - [sboghossian/master-claude-for-legal](https://github.com/sboghossian/master-claude-for-legal) — Master skill pack for legal teams using Claude. · 🟢 2026-05-18
-- [bcefghj/multi-agent-contract-review](https://github.com/bcefghj/multi-agent-contract-review) — 多Agent智能合同审查系统 Python/Java/Go · `Py` `Apache` 🟢 2026-04-05
-- [yuc16/PatentRadar](https://github.com/yuc16/PatentRadar) — 输入一个专利公开号，输出一份竞品侵权分析报告——内容包括：逐项技术特征对比表、可点击的公开证据 URL、以及“还缺什么证据 / 下一步去哪查”的可执行建议。 · `None` 🟢 2026-08-29
+- [bcefghj/multi-agent-contract-review](https://github.com/bcefghj/multi-agent-contract-review) — Multi-agent intelligent contract review system in Python, Java and Go. · `Py` `Apache` 🟢 2026-04-05
+- [yuc16/PatentRadar](https://github.com/yuc16/PatentRadar) — Takes a patent publication number and returns a competitor infringement report: element-by-element technical comparison table, clickable evidence U… · `None` 🟢 2026-08-29
 - [NEU-ZHA/legal-ai-skills](https://github.com/NEU-ZHA/legal-ai-skills) — Open-source legal AI agent skills for PKULaw, citations, and DOCX workflows · `Py` `MIT` 🟢 2026-11-25
 - [borghei/AI-Skills-German-Law](https://github.com/borghei/AI-Skills-German-Law) — AI skills for German legal practice and EU compliance. · `HTML` 🟢 2026-12-03
-- [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) — 한국 특허 작성 실무를 돕는 24개 Agent Skills와 문서·도면 도구입니다. 발명자료 검토, 청구항·명세서 작성, 정합성 검토, DOCX 출력에 필요한 작업을 선택해 사용합니다. · `MIT` 🟢 2026-11-20
+- [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) — 24 agent skills and document/drawing tools for Korean patent drafting: invention-disclosure review, claims and specification drafting, consistency… · `MIT` 🟢 2026-11-20
 - [evolsb/legal-redline-tools](https://github.com/evolsb/legal-redline-tools) — Generate tracked-changes Word docs and redline PDFs from a contract review, the same deliverables lawyers actually send. · `Py` `MIT` 🟢 2026-07-23
-- [kimlawtech/korean-contracts](https://github.com/kimlawtech/korean-contracts) — 한국 사업자를 위한 AI 계약서 자동 작성 도구 · 🟢 2026-08-29
-- [vivy-yi/Greater-China-Legal](https://github.com/vivy-yi/Greater-China-Legal) — Greater China Legal Agent Skills — 大中华区法律智能体Skill体系，基于Anthropic claude-for-legal适配，支持中国大陆/香港/澳门/台湾/新加坡，覆盖30个法律场景478个Skills · 🟢 2026-08-20
+- [kimlawtech/korean-contracts](https://github.com/kimlawtech/korean-contracts) — AI tool that drafts contracts automatically for Korean businesses. · 🟢 2026-08-29
+- [vivy-yi/Greater-China-Legal](https://github.com/vivy-yi/Greater-China-Legal) — Agent skills for Greater China legal work, adapted from Anthropic's claude-for-legal, covering mainland China, Hong Kong, Macau, Taiwan and Singapo… · 🟢 2026-08-20
 - [harvard-lil/lawskills-hub](https://github.com/harvard-lil/lawskills-hub) — A collection of AI agent skills for legal education · `HTML` 🟢 2026-10-16
 - [betobetico/claude-para-abogados](https://github.com/betobetico/claude-para-abogados) — Agentes legales de IA para derecho español — Adaptación de claude-for-legal de Anthropic al ordenamiento jurídico español. · `Py` `Apache` 🟢 2026-09-30
-- [CSlawyer1985/legal-skillhub](https://github.com/CSlawyer1985/legal-skillhub) — ⚖️ Legal SkillHub · 法律 Skill 聚合站 · `None` 🟢 2026-09-23
-- [CSlawyer1985/excellent-judgment-doc-skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill) — 专业的裁判文书生成与质量评判辅助工具 · `None` 🟢 2026-02-08
+- [CSlawyer1985/legal-skillhub](https://github.com/CSlawyer1985/legal-skillhub) — Legal SkillHub: an aggregation site for legal agent skills. · `None` 🟢 2026-09-23
+- [CSlawyer1985/excellent-judgment-doc-skill](https://github.com/CSlawyer1985/excellent-judgment-doc-skill) — Assists with generating Chinese court judgments and assessing their quality. · `None` 🟢 2026-02-08
 - [lowtidebuild/contract-review](https://github.com/lowtidebuild/contract-review) — Contract Review Agent · `Py` `Apache` 🟢 2026-07-24
 - [codearranger/claude-legal](https://github.com/codearranger/claude-legal) — A Claude Code / Cowork marketplace of plugins for preparing U.S. court documents, organized one plugin per state plus a shared plugin for federal law. · 🟢 2026-10-10
 - [yxk-lawyer/litigation-prep-skill-cn](https://github.com/yxk-lawyer/litigation-prep-skill-cn) — Company Litigation Case Guide for China · `None` 🟢 2026-06-13
 - [autodevx/legal-skills](https://github.com/autodevx/legal-skills) — Skills de IA para operações jurídicas no Brasil. · `MIT` 🟢 2026-10-23
 - [AniketTati/draft-legal](https://github.com/AniketTati/draft-legal) — The open-source alternative to Ironclad + Harvey. · 🟢 2026-10-02
-- [lilialla/legal-document-format-skill](https://github.com/lilialla/legal-document-format-skill) — 把 Word 模板交给 Claude Code、Codex 或兼容 Agent，让 AI 按模板生成、批处理并校验法律文书。 · `MIT` 🟢 2026-05-29
+- [lilialla/legal-document-format-skill](https://github.com/lilialla/legal-document-format-skill) — Hands Word templates to Claude Code, Codex or any compatible agent so the AI drafts, batch-processes and validates legal documents against the temp… · `MIT` 🟢 2026-05-29
 - [andy-viera/contractorsUy](https://github.com/andy-viera/contractorsUy) — A tool that streamlines the transition from employment to independent contracting for software developers. · `GPL3` 🟢 2026-03-01
 - [maiconfuhr/direito-familiar-imobiliario](https://github.com/maiconfuhr/direito-familiar-imobiliario) — Skill para Claude Code que orienta pessoas leigas em casos brasileiros de direito imobiliário (regularização, usucapião, REURB) e direito de famíli… · `Py` 🟢 2026-05-23
 - [falltwo/Contract-compliance-agent](https://github.com/falltwo/Contract-compliance-agent) — Contract Compliance Agent · `MIT` 🟢 2026-10-11
-- [zj-ai-lab/shuanglv-legal-skills](https://github.com/zj-ai-lab/shuanglv-legal-skills) — 让 AI Agent 按照律师的工作逻辑处理事实、证据、法律、策略与文书。 · 🟢 2026-08-20
+- [zj-ai-lab/shuanglv-legal-skills](https://github.com/zj-ai-lab/shuanglv-legal-skills) — Lets an AI agent work through facts, evidence, law, strategy and drafting in the order a lawyer would. · 🟢 2026-08-20
 - [Themis-Legal-Framework/themis-skills](https://github.com/Themis-Legal-Framework/themis-skills) — Themis Skills: Litigation Pleadings · `MIT` 🟢 2025-12-28
 - [beatricemalatesta99/contract-review-agent](https://github.com/beatricemalatesta99/contract-review-agent) — Contract Review Agent — Prototype · `MIT` 🟢 2026-04-27
 - [ypatel39-commits/c2-contract-risk](https://github.com/ypatel39-commits/c2-contract-risk) — C2 - LLM Contract Clause Risk Engine · `MIT` 🟢 2026-05-01
 - [Vlad1343/ContractLawAI-UK](https://github.com/Vlad1343/ContractLawAI-UK) — ⚖️ Offline AI Legal Research Assistant for UK Contract Law · `None` 🟢 2026-02-14
 - [GPTScan/GPTScan](https://github.com/GPTScan/GPTScan) — ICSE'24 GPTScan: Detecting Logic Vulnerabilities in Smart Contracts by Combining GPT with Program Analysis · `Jv` `AGPL` 🟡 2024-12-11
-- [qingyun1022/smart_contract_reviewer](https://github.com/qingyun1022/smart_contract_reviewer) — 智能合同审查系统是一个基于人工智能的合同分析工具，旨在帮助法律专业人员和企业快速识别合同中的风险条款，提供法律建议，并生成专业的审查报告。 · `Py` 🟡 2025-05-14
+- [qingyun1022/smart_contract_reviewer](https://github.com/qingyun1022/smart_contract_reviewer) — AI contract analysis tool that flags risky clauses, gives legal suggestions and generates structured review reports for legal professionals and com… · `Py` 🟡 2025-05-14
 - [JKerbin/SCO-Smart-Contract-Obfuscation-Tool](https://github.com/JKerbin/SCO-Smart-Contract-Obfuscation-Tool) — A visualized, highly integrated, all-in-one code obfuscation tool specifically for smart contract source code. · `Vue` `Apache` 🟡 2025-03-23
 - [deftio/provisional-patent-template](https://github.com/deftio/provisional-patent-template) — A Provisional Patent Template for Inventors · 🟡 2025-09-15
 - [LexPredict/lexpredict-lexnlp](https://github.com/LexPredict/lexpredict-lexnlp) — LexNLP — open-source NLP library for legal and regulatory text (extract dates, amounts, citations, definitions). · `Nb` `AGPL` 🔴 2024-05-27
@@ -411,7 +411,7 @@ Citation parsing, verification, legal search, and RAG infrastructure.
 - [kgoyal15/dapei-legal-rag](https://github.com/kgoyal15/dapei-legal-rag) — DAPEI: Definition-Aware Pre-Embedding Injection for Legal Contract Retrieval · `None` 🟢 2026-05-12
 - [Nimistu/nimistu-estonia-case-law-citations](https://github.com/Nimistu/nimistu-estonia-case-law-citations) — Estonian Case-Law Citation Network · `CC-BY-SA` 🟢 2026-11-30
 - [ShannonLeeYuehErn/SG-LegalCite](https://github.com/ShannonLeeYuehErn/SG-LegalCite) — SG-LegalCite: A Principle-Augmented Benchmark for Legal Citation Retrieval in Singapore Law · `MIT` 🟢 2026-10-31
-- [yabooung/jp-law-citation-graph](https://github.com/yabooung/jp-law-citation-graph) — English · 日本語 · 한국어 · `Apache` 🟢 2026-12-04
+- [yabooung/jp-law-citation-graph](https://github.com/yabooung/jp-law-citation-graph) — Citation graph for Japanese law — a knowledge graph of how Japanese statutes and cases cite each other. · `Apache` 🟢 2026-12-04
 - [Somnath1998g/LegalMind-Qwen3-Hybrid-RAG](https://github.com/Somnath1998g/LegalMind-Qwen3-Hybrid-RAG) — Developed an end-to-end Legal NLP and Generative AI pipeline for 7,973 Indian and UK court judgments, covering data validation, leakage-safe splitting · `None` 🟢 2026-10-17
 - [zeroentropy-ai/legalbenchrag](https://github.com/zeroentropy-ai/legalbenchrag) — This is the repo for the LegalBench-RAG Paper: https://arxiv.org/abs/2408.10343. · `Py` `MIT` 🟡 2025-05-30
 - [Azure-Samples/graphrag-legalcases-postgres](https://github.com/Azure-Samples/graphrag-legalcases-postgres) — Legal Research Copilot Example Solution built with Generative AI capabilities of PostgreSQL on Azure · `Nb` `MIT` 🟡 2025-03-06
@@ -426,7 +426,7 @@ Citation parsing, verification, legal search, and RAG infrastructure.
 OCR, parsing, redaction, redlining, and document diffing for legal files.
 
 - [wraft/wraft](https://github.com/wraft/wraft) — Wraft is an open-source Document Lifecycle Management platform. · `Elix` `AGPL` 🟢 2026-10-03
-- [moyupeng0422/legal-doc-redactor](https://github.com/moyupeng0422/legal-doc-redactor) — 一款完全离线的法律文档脱敏工具，支持脱敏和还原两大核心功能，数据不上传，安全可控。 · `MIT` 🟢 2026-03-29
+- [moyupeng0422/legal-doc-redactor](https://github.com/moyupeng0422/legal-doc-redactor) — Fully offline legal document redaction tool: redact and restore, with no data ever leaving the machine. · `MIT` 🟢 2026-03-29
 - [caipeijia833/doc-redaction](https://github.com/caipeijia833/doc-redaction) — Local-first offline document redaction and restoration for office documents, legal case files, images, audio and video. · `Jv` `Apache` 🟢 2026-10-03
 - [jamietso/Tabular_Review](https://github.com/jamietso/Tabular_Review) — An AI-powered tabular review tool for legal professionals. · `TS` `MIT` 🟢 2026-01-27
 - [OssamaLouati/Legal-AI_Project](https://github.com/OssamaLouati/Legal-AI_Project) — The Automated Legal Document Analysis Platform is a powerful web application that automates the laborious process of analyzing legal documents. · `TS` 🟢 2026-03-15
@@ -442,13 +442,13 @@ Other legal open-source indexes — read these too.
 - [w95/awesome-claude-corporate-skills](https://github.com/w95/awesome-claude-corporate-skills) — 166 production-ready Claude AI skills organized by corporate role — executive leadership, finance, HR, marketing, sales, legal, operations, enginee… · `Py` `MIT` 🟢 2026-02-26
 - [openlegaldata/awesome-legal-data](https://github.com/openlegaldata/awesome-legal-data) — A collection of datasets and other resources for legal text processing. · 🟢 2026-12-01
 - [Vaquill-AI/awesome-legaltech](https://github.com/Vaquill-AI/awesome-legaltech) — A curated list of awesome LegalTech resources - open source platforms, AI models, MCP servers, companies, datasets, and tools for the global legal… · 🟢 2026-10-26
-- [lilialla/awesome-legal-ai-zh](https://github.com/lilialla/awesome-legal-ai-zh) — 📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list · `Py` 🟢 2026-10-28
+- [lilialla/awesome-legal-ai-zh](https://github.com/lilialla/awesome-legal-ai-zh) — One-stop map of open-source AI tools for Chinese lawyers and in-house counsel: 200+ GitHub-verified repos, grouped by work scenario, with commercia… · `Py` 🟢 2026-10-28
 - [tanko-r/awesome-legal-tech](https://github.com/tanko-r/awesome-legal-tech) — A compilation of useful software, repos, and apps for lawyers and legal tech developers. · `HTML` 🟢 2026-12-07
 - [chen-friedman/awesome-legaltech](https://github.com/chen-friedman/awesome-legaltech) — Curated open-source Legal AI & LegalTech — tools, datasets, benchmarks, and learning resources. Global scope; jurisdiction-tagged. · `CC0-1.0` 🟢 2026-04-06
 - [apiotrowski-afk/awesome-legaltech-pl](https://github.com/apiotrowski-afk/awesome-legaltech-pl) — Prawo w kodzie — katalog polskich narzędzi, danych i modeli dla prawa. · `Py` `CC-BY-4.` 🟢 2026-11-27
 - [ishandutta2007/Awesome-Legal](https://github.com/ishandutta2007/Awesome-Legal) — ⚖️👩🏻‍⚖️ Curated List of SaaS Products & Open-Source Projects Focused on AI Agents for Legal Workflows 🌟 Star if you like it! 🌟 · `MIT` 🟢 2026-11-07
 - [hecongqing/Awesome-LLM4Law](https://github.com/hecongqing/Awesome-LLM4Law) — [Computer Science Review] A Survey of Large Language Models for Legal Tasks: Progress, Prospects and Challenges. · 🟢 2026-01-14
-- [kingselyjoe/awesome-legal-dsh](https://github.com/kingselyjoe/awesome-legal-dsh) — ⚖️ 法律版 DeepSeek Harness 工具集合——DSH 原生法律项目/Skill/广义法律 AI 全景清单，按 star 排列。Awesome list for legal x DeepSeek Harness. · `MIT` 🟢 2026-08-17
+- [kingselyjoe/awesome-legal-dsh](https://github.com/kingselyjoe/awesome-legal-dsh) — Awesome list of legal projects and skills built natively on DeepSeek Harness, sorted by stars — a panoramic index of legal AI on DSH. · `MIT` 🟢 2026-08-17
 - [matematicsolutions/awesome-matematic-skills-pl](https://github.com/matematicsolutions/awesome-matematic-skills-pl) — Polish hub of legal-AI skills - 45 skills in 8 Claude Code / Cowork bundles (LLM output verification, PL/EU case law, DOCX redline, audit bundle). · `Py` `MIT` 🟢 2026-11-20
 - [rnckp/awesome-open-legal-switzerland](https://github.com/rnckp/awesome-open-legal-switzerland) — A curated list of open legal data sources, tools, and resources in Switzerland. · `Py` `CC0-1.0` 🟢 2026-11-28
 - [simonpierreboucher02/awesome-llm-law](https://github.com/simonpierreboucher02/awesome-llm-law) — A curated awesome list of resources at the intersection of Large Language Models (LLMs) and the Legal Domain - Models, Datasets, Benchmarks, Tools,… · 🟢 2026-02-24
@@ -456,7 +456,7 @@ Other legal open-source indexes — read these too.
 - [gbrussich52/awesome-legal-mcp-servers](https://github.com/gbrussich52/awesome-legal-mcp-servers) — Curated list of AI tools & MCP servers for law firms — legal research, contract review, case management, billing, compliance. · 🟢 2026-11-23
 - [HumblePaper/awesome-legal-ai-benchmarks](https://github.com/HumblePaper/awesome-legal-ai-benchmarks) — Awesome Legal AI Benchmarks · `CC0-1.0` 🟢 2026-11-06
 - [maastrichtlawtech/awesome-legal-nlp](https://github.com/maastrichtlawtech/awesome-legal-nlp) — 📖 A curated list of LegalNLP resources from all around the web. · `MIT` 🟡 2025-10-14
-- [pengxiao-song/awesome-chinese-legal-resources](https://github.com/pengxiao-song/awesome-chinese-legal-resources) — 📝 An Awesome Collection of Chinese Legal Dataset and Relevant Resources. 致力于收集全面的中文法律数据源 · 🔴 2023-06-20
+- [pengxiao-song/awesome-chinese-legal-resources](https://github.com/pengxiao-song/awesome-chinese-legal-resources) — Curated collection of Chinese legal datasets and related resources. · 🔴 2023-06-20
 - [dalinvip/Awesome-Law-NLP-Research-Work](https://github.com/dalinvip/Awesome-Law-NLP-Research-Work) — Awesome Law NLP Research Work, Paper, Competition, Onlline System · `Apache` 🔴 2023-03-20
 - [CSHaitao/Awesome-LegalAI-Resources](https://github.com/CSHaitao/Awesome-LegalAI-Resources) — This repository aims to collect all LegalAI data to facilitate the development of intelligent justice systems · `MIT` 🔴 2023-07-15
 - [officeanddragons/awesome-lawtech](https://github.com/officeanddragons/awesome-lawtech) — 😎 A community-curated list of awesome lawtech software and learning resources for legal technology and design. · `HTML` 🔴 2019-10-03

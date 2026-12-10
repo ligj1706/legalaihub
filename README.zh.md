@@ -64,7 +64,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [leo123-tto/case-board](https://github.com/leo123-tto/case-board) — 案件看板 CaseBoard · 免费律师案件管理软件与本地优先法律 AI 办案工作台 (0.4.x 开源源码；0.5 新版免费下载见 lawtools.top) \| Local-first Legal AI W… · `Rs` 🟢 2026-12-07
 - [HeShen-1/AI-Powered-LegalComplianceAssistant](https://github.com/HeShen-1/AI-Powered-LegalComplianceAssistant) — 本项目是一个集自动化审查、智能化问答、专业化报告生成于一体的 AI 法律服务平台，旨在帮助中小企业和律师事务所提高合同审查效率，降低法律风险。平台通过先进的 AI 技术，实现了对法律文本的深度理解和分析，为用户提供… · `Jv` `Apache` 🟢 2026-03-09
 - [Lawyer-ray/FachuanHybridSystem](https://github.com/Lawyer-ray/FachuanHybridSystem) — 源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套 · 🟢 2026-12-09
-- [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — 仅供初步检索——不构成法律意见 · `MIT` 🟢 2026-12-02
+- [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — 仅供初步法律检索——不构成法律意见 · `MIT` 🟢 2026-12-02
 - [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱 · 🟢 2026-07-11
 - [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
 - [sanketjadhav09/ClearClause-Legal-AI-Assistant](https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant) — ClearClause —— 法律 AI 助理 · `MIT` 🟢 2026-06-06
@@ -171,7 +171,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [DCCouncil/law-xml](https://github.com/DCCouncil/law-xml) — 华盛顿特区法条与法典，XML 格式 · 🟢 2026-12-03
 - [RinkeHoekstra/lkif-core](https://github.com/RinkeHoekstra/lkif-core) — LKIF 基础法律概念核心本体 · 🟢 2026-02-23
 - [Vaquill-AI/open-india-law](https://github.com/Vaquill-AI/open-india-law) — 开放结构化的印度一手法律数据：最高法院与全部 25 个高等法院的 3,250 万条判决片段 · `TS` `Apache` 🟢 2026-11-17
-- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — 把韩国判例管理为 Git 仓库。每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期 · `None` 🟢 2026-12-09
+- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — 把韩国判例管理为 Git 仓库：每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期 · `None` 🟢 2026-12-09
 - [vanga/indian-high-court-judgments](https://github.com/vanga/indian-high-court-judgments) — 抓取印度高等法院判决的代码，数据集通过 AWS 开放数据交换发布 · `Py` 🟢 2026-11-23
 - [39la/gitlaw-jp](https://github.com/39la/gitlaw-jp) — 日本立法作为 Git 仓库 · `Py` 🟢 2026-11-13
 - [OpenNyAI/Opennyai](https://github.com/OpenNyAI/Opennyai) — OpenNyAI：高效的印度法律文书 NLP 管线 · `Py` `MIT` 🟢 2026-04-01
@@ -286,7 +286,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [veronica-builds/emilie](https://github.com/veronica-builds/emilie) — 瑞士主权法律 AI。Mike 的分支，扩展了 MCP 客户端与本地模型支持（Apertus），以 Emilie K 命名 · `TS` `AGPL` 🟢 2026-08-25
 - [georgejeffers/uk-case-law-mcp-server](https://github.com/georgejeffers/uk-case-law-mcp-server) — 英国判例 MCP 服务器 · 🟢 2025-12-28
 - [Ansvar-Systems/EU_compliance_MCP](https://github.com/Ansvar-Systems/EU_compliance_MCP) — 面向欧盟合规的 MCP 服务器 · `TS` `Apache` 🟢 2026-07-22
-- [scvcoder/korean-law-alio-mcp](https://github.com/scvcoder/korean-law-alio-mcp) — 检索、比较、分析国家法制信息中心与 ALIO 公共机构内部规定的 MCP · `MIT` 🟢 2026-09-13
+- [scvcoder/korean-law-alio-mcp](https://github.com/scvcoder/korean-law-alio-mcp) — 检索、比较、分析韩国国家法制信息中心与 ALIO 公共机构内部规定的 MCP 服务器 · `MIT` 🟢 2026-09-13
 - [numikel/law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) — 面向波兰法律的分析式 MCP 服务器——从 Sejm API 访问波兰法案 · `Py` `MIT` 🟢 2026-12-09
 - [paulieb89/uk-legal-mcp](https://github.com/paulieb89/uk-legal-mcp) — 由 BOUCH 维护的英国法律 MCP：私有托管、定制工具与部署 · `MIT` 🟢 2026-11-19
 - [brunoflma/jurisprudenciaia-mcp](https://github.com/brunoflma/jurisprudenciaia-mcp) — 巴西判例 AI（JurisprudênciaIA）MCP · `None` 🟢 2026-11-20
@@ -307,7 +307,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [cyanheads/finland-law-mcp-server](https://github.com/cyanheads/finland-law-mcp-server) — @cyanheads/finland-law-mcp-server · `Apache` 🟢 2026-12-07
 - [directcase/legal-mcp](https://github.com/directcase/legal-mcp) — 面向国内法与欧盟法的法律 MCP 服务器：DirectCase 法律检索 · `Apache` 🟢 2026-12-04
 - [DrBaher/compare-cli](https://github.com/DrBaher/compare-cli) — 两份合同版本之间的条款感知漂移检测——签署前的一道闸门，适用于法律团队与 agent 管线 · `JS` `MIT` 🟢 2026-08-03
-- [eoylab/jftc-actions](https://github.com/eoylab/jftc-actions) — 公正取引委員会の排除措置命令・取適法勧告のデータセットと MCP サーバー。361件・全件に出典URL。違反の判定はしない。 · `JS` `MIT` 🟢 2026-11-18
+- [eoylab/jftc-actions](https://github.com/eoylab/jftc-actions) — 日本公正交易委员会的排除措施命令与竞争法劝告数据集及 MCP 服务器：361 条，每条都附来源 URL；不判定是否构成违法 · `JS` `MIT` 🟢 2026-11-18
 - [matematicsolutions/mcp-eu-compliance](https://github.com/matematicsolutions/mcp-eu-compliance) — 欧盟法律离线 MCP 语料库（经本地 SQLite FTS5 存 EUR-Lex 全文，零 LLM 原文检索） · `TS` `MIT` 🟢 2026-10-13
 - [matematicsolutions/mcp-eu-sparql](https://github.com/matematicsolutions/mcp-eu-sparql) — 面向欧盟立法与 5.7 万+ 欧盟法院判决的 MCP 服务器（经 Publications Office SPARQL 端点） · `TS` `MIT` 🟢 2026-10-13
 - [nulegal-startup/recht-mcp](https://github.com/nulegal-startup/recht-mcp) — 面向德国法律的 MCP 服务器：联邦法律法规与州法 · `AGPL` 🟢 2026-11-01
@@ -315,7 +315,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [CSOAI-ORG/cobol-bridge-mcp](https://github.com/CSOAI-ORG/cobol-bridge-mcp) — 把大型机记录映射为 AI 治理证据——欧盟 AI 法案第 12 条审计 + Ed25519 签名 · `Py` `MIT` 🟢 2026-11-16
 - [DrBaher/contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp) — 一个 MCP 服务器驱动整套合同运维 CLI ——连接一次，把九个本地优先 CLI 当 agent 工具用 · `JS` `MIT` 🟢 2026-07-16
 - [DrBaher/sign-cli](https://github.com/DrBaher/sign-cli) — 面向 agent 的电子签名 CLI。完全离线的 PAdES（PKCS#7）签名器，无需注册；也支持托管服务商 · `TS` `MIT` 🟢 2026-07-13
-- [eoylab/keihyo-cases](https://github.com/eoylab/keihyo-cases) — 景品表示法の措置命令・課徴金納付命令のデータセットと MCP サーバー / Machine-readable dataset of Japanese advertising-law enforcement acti… · `JS` `MIT` 🟢 2026-11-18
+- [eoylab/keihyo-cases](https://github.com/eoylab/keihyo-cases) — 日本《景品表示法》执法案例（措置命令与课征金缴纳命令）的可机读数据集，附 MCP 服务器 · `JS` `MIT` 🟢 2026-11-18
 - [jurisatlas/cz-legal-mcp](https://github.com/jurisatlas/cz-legal-mcp) — ← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南 · `MIT` 🟢 2026-12-01
 - [jurisatlas/pl-legal-mcp](https://github.com/jurisatlas/pl-legal-mcp) — ← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南 · `MIT` 🟢 2026-12-01
 - [jurisatlas/pt-legal-mcp](https://github.com/jurisatlas/pt-legal-mcp) — ← 全部 JurisAtlas 法域 · 统一多国安装器 · 交互式安装指南 · `MIT` 🟢 2026-12-01
@@ -351,9 +351,9 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [yuc16/PatentRadar](https://github.com/yuc16/PatentRadar) — 输入一个专利公开号，输出一份竞品侵权分析报告——内容包括：逐项技术特征对比表、可点击的公开证据 URL、以及“还缺什么证据 / 下一步去哪查”的可执行建议。 · `None` 🟢 2026-08-29
 - [NEU-ZHA/legal-ai-skills](https://github.com/NEU-ZHA/legal-ai-skills) — 面向北大法宝、引证与 DOCX 工作流的开源法律 AI agent 技能 · `Py` `MIT` 🟢 2026-11-25
 - [borghei/AI-Skills-German-Law](https://github.com/borghei/AI-Skills-German-Law) — 面向德国法律实务与欧盟合规的 AI 技能 · `HTML` 🟢 2026-12-03
-- [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) — 辅助韩国专利撰写实务的 24 个 Agent 技能与文档、附图工具 · `MIT` 🟢 2026-11-20
+- [lsj4232/KR_PATENT_SKILL](https://github.com/lsj4232/KR_PATENT_SKILL) — 辅助韩国专利撰写实务的 24 个 Agent 技能与文档、附图工具：发明资料审查、权利要求与说明书撰写、一致性检查、DOCX 输出 · `MIT` 🟢 2026-11-20
 - [evolsb/legal-redline-tools](https://github.com/evolsb/legal-redline-tools) — 从合同审查生成带修订痕迹的 Word 文档与红线 PDF——律师真正会发出去的那种交付物 · `Py` `MIT` 🟢 2026-07-23
-- [kimlawtech/korean-contracts](https://github.com/kimlawtech/korean-contracts) — 面向韩国经营者的 AI 合同自动起草工具 · 🟢 2026-08-29
+- [kimlawtech/korean-contracts](https://github.com/kimlawtech/korean-contracts) — 面向韩国企业的 AI 合同自动起草工具 · 🟢 2026-08-29
 - [vivy-yi/Greater-China-Legal](https://github.com/vivy-yi/Greater-China-Legal) — Greater China Legal Agent Skills — 大中华区法律智能体Skill体系，基于Anthropic claude-for-legal适配，支持中国大陆/香港/澳门/台湾/新加坡，覆盖30… · 🟢 2026-08-20
 - [harvard-lil/lawskills-hub](https://github.com/harvard-lil/lawskills-hub) — 面向法律教育的 AI agent 技能合集 · `HTML` 🟢 2026-10-16
 - [betobetico/claude-para-abogados](https://github.com/betobetico/claude-para-abogados) — 面向西班牙法律的 AI 法律 agent——把 Anthropic 的 claude-for-legal 适配到西班牙法体系 · `Py` `Apache` 🟢 2026-09-30
@@ -411,7 +411,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [kgoyal15/dapei-legal-rag](https://github.com/kgoyal15/dapei-legal-rag) — DAPEI：面向法律合同检索的定义感知预嵌入注入 · `None` 🟢 2026-05-12
 - [Nimistu/nimistu-estonia-case-law-citations](https://github.com/Nimistu/nimistu-estonia-case-law-citations) — 爱沙尼亚判例引证网络 · `CC-BY-SA` 🟢 2026-11-30
 - [ShannonLeeYuehErn/SG-LegalCite](https://github.com/ShannonLeeYuehErn/SG-LegalCite) — SG-LegalCite：面向新加坡法引证检索的原理增强基准 · `MIT` 🟢 2026-10-31
-- [yabooung/jp-law-citation-graph](https://github.com/yabooung/jp-law-citation-graph) — English · 日本語 · 한국어 · `Apache` 🟢 2026-12-04
+- [yabooung/jp-law-citation-graph](https://github.com/yabooung/jp-law-citation-graph) — 日本法律的引证图谱——把日本法条与判例之间的相互引用做成知识图谱 · `Apache` 🟢 2026-12-04
 - [Somnath1998g/LegalMind-Qwen3-Hybrid-RAG](https://github.com/Somnath1998g/LegalMind-Qwen3-Hybrid-RAG) — 面向 7,973 份印度与英国法院判决的端到端法律 NLP 与生成式 AI 管线 · `None` 🟢 2026-10-17
 - [zeroentropy-ai/legalbenchrag](https://github.com/zeroentropy-ai/legalbenchrag) — LegalBench-RAG 论文的配套仓库 · `Py` `MIT` 🟡 2025-05-30
 - [Azure-Samples/graphrag-legalcases-postgres](https://github.com/Azure-Samples/graphrag-legalcases-postgres) — 用 Azure 上 PostgreSQL 的生成式 AI 能力构建的法律研究 Copilot 示例方案 · `Nb` `MIT` 🟡 2025-03-06

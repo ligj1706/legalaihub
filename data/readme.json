@@ -2,7 +2,7 @@
  {
   "full": "PKU-YuanGroup/ChatLaw",
   "url": "https://github.com/PKU-YuanGroup/ChatLaw",
-  "desc": "ChatLaw：A Powerful LLM Tailored for Chinese Legal. 中文法律大模型",
+  "desc": "ChatLaw: a powerful LLM tailored for Chinese legal work, trained to answer law questions grounded in Chinese statutes.",
   "stars": 7644,
   "lang": "",
   "lic": "AGPL",
@@ -15,7 +15,7 @@
  {
   "full": "hiddendevj/Crawler_Illegal_Cases_In_China",
   "url": "https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China",
-  "desc": "Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从业者了解我国相关法律，避免触碰数据合规红线。",
+  "desc": "Collection of cases where mainland Chinese web-crawler developers were sued or found non-compliant, with the news, filings and statutes behind each — a data-compliance reference for crawler work in China.",
   "stars": 4773,
   "lang": "HTML",
   "lic": "",
@@ -41,7 +41,7 @@
  {
   "full": "chrisryugj/korean-law-mcp",
   "url": "https://github.com/chrisryugj/korean-law-mcp",
-  "desc": "⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버.",
+  "desc": "MCP server that lets an AI look up Korean statutes and court precedents from the Ministry of Government Legislation's original texts and verify the citations it returns.",
   "stars": 2981,
   "lang": "TS",
   "lic": "MIT",
@@ -119,7 +119,7 @@
  {
   "full": "pengxiao-song/awesome-chinese-legal-resources",
   "url": "https://github.com/pengxiao-song/awesome-chinese-legal-resources",
-  "desc": "📝 An Awesome Collection of Chinese Legal Dataset and Relevant Resources. 致力于收集全面的中文法律数据源",
+  "desc": "Curated collection of Chinese legal datasets and related resources.",
   "stars": 1009,
   "lang": "",
   "lic": "",
@@ -132,7 +132,7 @@
  {
   "full": "AndrewZhe/lawyer-llama",
   "url": "https://github.com/AndrewZhe/lawyer-llama",
-  "desc": "中文法律LLaMA (LLaMA for Chinese legel domain)",
+  "desc": "Chinese legal LLaMA — a LLaMA model adapted to the Chinese legal domain.",
   "stars": 1006,
   "lang": "Py",
   "lic": "Apache",
@@ -145,7 +145,7 @@
  {
   "full": "DevnorsAI/devnors-data-python",
   "url": "https://github.com/DevnorsAI/devnors-data-python",
-  "desc": "Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual Report,税号开票,Tax Invoice,失信核查,Dishonest Judgment Deb…",
+  "desc": "Devnors Data Python SDK: interface and data API over court judgments, statutes, law articles, company registry, annual reports, tax invoices, dishonest-judgment records and more.",
   "stars": 977,
   "lang": "Py",
   "lic": "MIT",
@@ -158,7 +158,7 @@
  {
   "full": "FudanDISC/DISC-LawLLM",
   "url": "https://github.com/FudanDISC/DISC-LawLLM",
-  "desc": "[中文法律大模型] DISC-LawLLM: an intelligent legal system powered by large language models (LLMs) to provide a wide range of legal services.",
+  "desc": "DISC-LawLLM: an intelligent legal system powered by large language models, offering a wide range of legal services for Chinese law.",
   "stars": 961,
   "lang": "Py",
   "lic": "Apache",
@@ -171,7 +171,7 @@
  {
   "full": "DevnorsAI/devnors-data-mcp",
   "url": "https://github.com/DevnorsAI/devnors-data-mcp",
-  "desc": "Devnors Data - MCP Server: MCP,Model Context Protocol,Claude,Cursor,WorkBuddy,接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual…",
+  "desc": "Devnors Data MCP server for Claude, Cursor and WorkBuddy: exposes court judgments, statutes, law articles, company registry, annual reports and more as MCP tools.",
   "stars": 902,
   "lang": "Py",
   "lic": "MIT",
@@ -327,7 +327,7 @@
  {
   "full": "irlab-sdu/fuzi.mingcha",
   "url": "https://github.com/irlab-sdu/fuzi.mingcha",
-  "desc": "夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及司法对话等功能，旨在为用户提供全方位、高精准的法律咨询与解答服务。",
+  "desc": "Fuzi Mingcha judicial LLM, built by Shandong University, Inspur Cloud and China University of Political Science and Law on a ChatGLM base with large unsupervised and supervised Chinese judicial corpora. Supports statute lookup, case analysis, syllogistic judgment reasoning and legal dialogue.",
   "stars": 403,
   "lang": "Py",
   "lic": "Apache",
@@ -353,7 +353,7 @@
  {
   "full": "aa0101181514/tw-legal-rag",
   "url": "https://github.com/aa0101181514/tw-legal-rag",
-  "desc": "Dr.Legal 法律偵探的台灣法律 MCP 伺服器與 CLI：檢索 2,289 萬筆裁判書、現行法條、行政函釋及勞動裁決，支援全文調閱、審級關聯與引用查核。",
+  "desc": "Dr.Legal: a Taiwan-law MCP server and CLI searching 22.89 million court judgments, statute provisions, administrative interpretations and labour rulings — full-text access, appeal-level links and citation checking.",
   "stars": 390,
   "lang": "Py",
   "lic": "",
@@ -496,7 +496,7 @@
  {
   "full": "CSlawyer1985/contract-review-pro",
   "url": "https://github.com/CSlawyer1985/contract-review-pro",
-  "desc": "专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用",
+  "desc": "Contract review skill built on a structured review methodology, aimed at Chinese legal practitioners.",
   "stars": 330,
   "lang": "Py",
   "lic": "",
@@ -574,7 +574,7 @@
  {
   "full": "lawchat-oss/mcp-taiwan-legal-db",
   "url": "https://github.com/lawchat-oss/mcp-taiwan-legal-db",
-  "desc": "台灣司法院判決 + 全國法規資料庫 MCP server · Query Taiwan legal data from any MCP AI agent",
+  "desc": "Taiwan Judicial Yuan judgments plus the national statutes database, as an MCP server any MCP-capable agent can query.",
   "stars": 239,
   "lang": "Py",
   "lic": "MIT",
@@ -665,7 +665,7 @@
  {
   "full": "AI-WorkDeck/aiworkdeck",
   "url": "https://github.com/AI-WorkDeck/aiworkdeck",
-  "desc": "Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK. 开源法律 AI 文档工作台",
+  "desc": "Open-source AI workspace for legal and document work: native Word tracked changes, linked sources, Git history, local MCP server and a plugin SDK.",
   "stars": 199,
   "lang": "JS",
   "lic": "AGPL",
@@ -691,7 +691,7 @@
  {
   "full": "yinhao0214/pkulaw_spider",
   "url": "https://github.com/yinhao0214/pkulaw_spider",
-  "desc": "爬取北大法宝网http://www.pkulaw.cn/Case/",
+  "desc": "Scraper for judgments on pkulaw.cn (Peking University's legal database).",
   "stars": 197,
   "lang": "Py",
   "lic": "",
@@ -717,7 +717,7 @@
  {
   "full": "lilialla/awesome-legal-ai-zh",
   "url": "https://github.com/lilialla/awesome-legal-ai-zh",
-  "desc": "📚 给中国律师/法务的一站式开源 AI 工具地图｜200+ 个 gh 核验开源仓·按工作场景分类·能否商用标注｜awesome list",
+  "desc": "One-stop map of open-source AI tools for Chinese lawyers and in-house counsel: 200+ GitHub-verified repos, grouped by work scenario, with commercial-use permission flagged.",
   "stars": 196,
   "lang": "Py",
   "lic": "",
@@ -769,7 +769,7 @@
  {
   "full": "Golden2002/legal-research-skill",
   "url": "https://github.com/Golden2002/legal-research-skill",
-  "desc": "本项目提供一套专业的法律检索 Agent Skill，可用于 Cursor、Claude Code、OpenCode 等 AI 编程工具。无论是非法律专业人士需要了解法律知识，还是法律从业者进行法律检索，都能提供系统性的法律规范查找与整理服务。",
+  "desc": "Legal research agent skill for Cursor, Claude Code, OpenCode and similar tools — systematic statute lookup and organisation for both laypeople and practitioners.",
   "stars": 176,
   "lang": "Py",
   "lic": "MIT",
@@ -782,7 +782,7 @@
  {
   "full": "xiaodingfeng/contract-review",
   "url": "https://github.com/xiaodingfeng/contract-review",
-  "desc": "Contract Review 是一个面向中文合同审查场景的 Web 应用。系统支持合同上传、AI 预分析、审查点配置、OnlyOffice 在线预览编辑、知识库检索、裁判文书增强、智能问答和受控联网搜索。【 ChatGPT逆向文生文，文生图为爱发电网站 https://gpt.fengzhengx.cn 】",
+  "desc": "Web app for Chinese-language contract review: upload, AI pre-analysis, configurable review points, OnlyOffice online preview and editing, knowledge-base retrieval, court-judgment augmentation, Q&A and controlled web search.",
   "stars": 172,
   "lang": "JS",
   "lic": "MIT",
@@ -1107,7 +1107,7 @@
  {
   "full": "lawflow-boop/LawLink",
   "url": "https://github.com/lawflow-boop/LawLink",
-  "desc": "事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management.",
+  "desc": "Open-source, self-hosted case management for solo lawyers and small firms: matter workbench, admin console, approvals, court correspondence, finance and archiving.",
   "stars": 114,
   "lang": "TS",
   "lic": "MIT",
@@ -1160,7 +1160,7 @@
  {
   "full": "ZongziForu/cn-law-hub",
   "url": "https://github.com/ZongziForu/cn-law-hub",
-  "desc": "中国法条与法律法规检索 Agent Skill｜Chinese legal research Agent Skill for retrieving and verifying Chinese laws from official sources｜支持具体法条检索、现行有效核验、10 个官方法律数据源",
+  "desc": "Chinese legal research agent skill that retrieves specific statute provisions from 10 official sources and verifies they are currently in force.",
   "stars": 110,
   "lang": "Py",
   "lic": "Apache",
@@ -1264,7 +1264,7 @@
  {
   "full": "wesky820/china-law-case-analysis-skills",
   "url": "https://github.com/wesky820/china-law-case-analysis-skills",
-  "desc": "通过类案裁判方法和案例库，形成中国法律类案分析skills",
+  "desc": "Skills for Chinese same-type case (leipan) analysis, built on the leipan adjudication method and case libraries.",
   "stars": 106,
   "lang": "",
   "lic": "",
@@ -1381,7 +1381,7 @@
  {
   "full": "qingyun1022/smart_contract_reviewer",
   "url": "https://github.com/qingyun1022/smart_contract_reviewer",
-  "desc": "智能合同审查系统是一个基于人工智能的合同分析工具，旨在帮助法律专业人员和企业快速识别合同中的风险条款，提供法律建议，并生成专业的审查报告。",
+  "desc": "AI contract analysis tool that flags risky clauses, gives legal suggestions and generates structured review reports for legal professionals and companies.",
   "stars": 100,
   "lang": "Py",
   "lic": "",
@@ -1524,7 +1524,7 @@
  {
   "full": "billvsme/train_law_llm",
   "url": "https://github.com/billvsme/train_law_llm",
-  "desc": "✏️0成本LLM微调上手项目，⚡️一步一步使用colab训练法律LLM，基于microsoft/phi-1_5、chatglm3，包含lora微调，全参微调",
+  "desc": "Zero-cost LLM fine-tuning starter: step-by-step Colab notebooks to train a legal LLM on microsoft/phi-1_5 and chatglm3, covering LoRA and full-parameter fine-tuning.",
   "stars": 85,
   "lang": "Nb",
   "lic": "",
@@ -1706,7 +1706,7 @@
  {
   "full": "bcefghj/multi-agent-contract-review",
   "url": "https://github.com/bcefghj/multi-agent-contract-review",
-  "desc": "多Agent智能合同审查系统 Python/Java/Go",
+  "desc": "Multi-agent intelligent contract review system in Python, Java and Go.",
   "stars": 79,
   "lang": "Py",
   "lic": "Apache",
@@ -1953,7 +1953,7 @@
  {
   "full": "leo123-tto/case-board",
   "url": "https://github.com/leo123-tto/case-board",
-  "desc": "案件看板 CaseBoard · 免费律师案件管理软件与本地优先法律 AI 办案工作台 (0.4.x 开源源码；0.5 新版免费下载见 lawtools.top) | Local-first Legal AI Workbench & Lawyer Case Management for macOS & Windows",
+  "desc": "CaseBoard: free lawyer case-management software and a local-first legal AI workbench for macOS and Windows (0.4.x source open; 0.5 available as a free download).",
   "stars": 62,
   "lang": "Rs",
   "lic": "",
@@ -2122,7 +2122,7 @@
  {
   "full": "vivy-yi/Greater-China-Legal",
   "url": "https://github.com/vivy-yi/Greater-China-Legal",
-  "desc": "Greater China Legal Agent Skills — 大中华区法律智能体Skill体系，基于Anthropic claude-for-legal适配，支持中国大陆/香港/澳门/台湾/新加坡，覆盖30个法律场景478个Skills",
+  "desc": "Agent skills for Greater China legal work, adapted from Anthropic's claude-for-legal, covering mainland China, Hong Kong, Macau, Taiwan and Singapore across 30 scenarios and 478 skills.",
   "stars": 54,
   "lang": "",
   "lic": "",
@@ -2161,7 +2161,7 @@
  {
   "full": "HeShen-1/AI-Powered-LegalComplianceAssistant",
   "url": "https://github.com/HeShen-1/AI-Powered-LegalComplianceAssistant",
-  "desc": "本项目是一个集自动化审查、智能化问答、专业化报告生成于一体的 AI 法律服务平台，旨在帮助中小企业和律师事务所提高合同审查效率，降低法律风险。平台通过先进的 AI 技术，实现了对法律文本的深度理解和分析，为用户提供精准、高效的法律合规支持。",
+  "desc": "AI legal service platform combining automated review, Q&A and report generation, aimed at helping SMEs and law firms review contracts faster and reduce legal risk.",
   "stars": 53,
   "lang": "Jv",
   "lic": "Apache",
@@ -2252,7 +2252,7 @@
  {
   "full": "Lawyer-ray/FachuanHybridSystem",
   "url": "https://github.com/Lawyer-ray/FachuanHybridSystem",
-  "desc": "源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套",
+  "desc": "Source-available legal system for private deployment with self-hosted data — not a demo, but a stack running 24/7 in production.",
   "stars": 370,
   "lang": "",
   "lic": "",
@@ -2279,7 +2279,7 @@
  {
   "full": "MiaoQichuan/new-litigation-visualization",
   "url": "https://github.com/MiaoQichuan/new-litigation-visualization",
-  "desc": "把法律画出来 · Make the Law Visible",
+  "desc": "Make the law visible — turns litigation material into visual form.",
   "stars": 189,
   "lang": "",
   "lic": "AGPL",
@@ -2305,7 +2305,7 @@
  {
   "full": "moyupeng0422/legal-doc-redactor",
   "url": "https://github.com/moyupeng0422/legal-doc-redactor",
-  "desc": "一款完全离线的法律文档脱敏工具，支持脱敏和还原两大核心功能，数据不上传，安全可控。",
+  "desc": "Fully offline legal document redaction tool: redact and restore, with no data ever leaving the machine.",
   "stars": 143,
   "lang": "",
   "lic": "MIT",
@@ -2331,7 +2331,7 @@
  {
   "full": "yuc16/PatentRadar",
   "url": "https://github.com/yuc16/PatentRadar",
-  "desc": "输入一个专利公开号，输出一份竞品侵权分析报告——内容包括：逐项技术特征对比表、可点击的公开证据 URL、以及“还缺什么证据 / 下一步去哪查”的可执行建议。",
+  "desc": "Takes a patent publication number and returns a competitor infringement report: element-by-element technical comparison table, clickable evidence URLs, and actionable advice on what evidence is still missing and where to look next.",
   "stars": 74,
   "lang": "",
   "lic": "None",
@@ -2344,7 +2344,7 @@
  {
   "full": "lsj4232/KR_PATENT_SKILL",
   "url": "https://github.com/lsj4232/KR_PATENT_SKILL",
-  "desc": "한국 특허 작성 실무를 돕는 24개 Agent Skills와 문서·도면 도구입니다. 발명자료 검토, 청구항·명세서 작성, 정합성 검토, DOCX 출력에 필요한 작업을 선택해 사용합니다.",
+  "desc": "24 agent skills and document/drawing tools for Korean patent drafting: invention-disclosure review, claims and specification drafting, consistency checks, DOCX output.",
   "stars": 72,
   "lang": "",
   "lic": "MIT",
@@ -2352,12 +2352,12 @@
   "pushed": "2026-11-20",
   "cat": "skills",
   "src": "gh",
-  "desc_zh": "辅助韩国专利撰写实务的 24 个 Agent 技能与文档、附图工具"
+  "desc_zh": "辅助韩国专利撰写实务的 24 个 Agent 技能与文档、附图工具：发明资料审查、权利要求与说明书撰写、一致性检查、DOCX 输出"
  },
  {
   "full": "kimlawtech/korean-contracts",
   "url": "https://github.com/kimlawtech/korean-contracts",
-  "desc": "한국 사업자를 위한 AI 계약서 자동 작성 도구",
+  "desc": "AI tool that drafts contracts automatically for Korean businesses.",
   "stars": 64,
   "lang": "",
   "lic": "",
@@ -2365,7 +2365,7 @@
   "pushed": "2026-08-29",
   "cat": "skills",
   "src": "gh",
-  "desc_zh": "面向韩国经营者的 AI 合同自动起草工具"
+  "desc_zh": "面向韩国企业的 AI 合同自动起草工具"
  },
  {
   "full": "lttxzmj/chinese-law-corpus",
@@ -2396,7 +2396,7 @@
  {
   "full": "Samix2026/saudi-legal-ai-framework",
   "url": "https://github.com/Samix2026/saudi-legal-ai-framework",
-  "desc": "⚠️ للبحث الأولي فقط — ليس استشارة قانونية. For preliminary research only — not legal advice.",
+  "desc": "Preliminary legal research only — not legal advice.",
   "stars": 39,
   "lang": "",
   "lic": "MIT",
@@ -2404,12 +2404,12 @@
   "pushed": "2026-12-02",
   "cat": "platform",
   "src": "gh",
-  "desc_zh": "仅供初步检索——不构成法律意见"
+  "desc_zh": "仅供初步法律检索——不构成法律意见"
  },
  {
   "full": "Youchu-lawhub/cn-litigation-toolkit",
   "url": "https://github.com/Youchu-lawhub/cn-litigation-toolkit",
-  "desc": "cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱",
+  "desc": "End-to-end litigation toolkit for practising lawyers and in-house counsel in China.",
   "stars": 38,
   "lang": "",
   "lic": "",
@@ -2500,7 +2500,7 @@
  {
   "full": "scvcoder/korean-law-alio-mcp",
   "url": "https://github.com/scvcoder/korean-law-alio-mcp",
-  "desc": "국가법령정보센터와 알리오의 공공기관 내부규정을 검색·비교·분석하는 MCP 입니다.",
+  "desc": "MCP server that searches, compares and analyses public-institution internal rules from Korea's National Law Information Centre and ALIO.",
   "stars": 25,
   "lang": "",
   "lic": "MIT",
@@ -2508,7 +2508,7 @@
   "pushed": "2026-09-13",
   "cat": "mcp",
   "src": "gh",
-  "desc_zh": "检索、比较、分析国家法制信息中心与 ALIO 公共机构内部规定的 MCP"
+  "desc_zh": "检索、比较、分析韩国国家法制信息中心与 ALIO 公共机构内部规定的 MCP 服务器"
  },
  {
   "full": "yxk-lawyer/litigation-prep-skill-cn",
@@ -2617,7 +2617,7 @@
  {
   "full": "CSlawyer1985/legal-skillhub",
   "url": "https://github.com/CSlawyer1985/legal-skillhub",
-  "desc": "⚖️ Legal SkillHub · 法律 Skill 聚合站",
+  "desc": "Legal SkillHub: an aggregation site for legal agent skills.",
   "stars": 49,
   "lang": "",
   "lic": "None",
@@ -2630,7 +2630,7 @@
  {
   "full": "CSlawyer1985/excellent-judgment-doc-skill",
   "url": "https://github.com/CSlawyer1985/excellent-judgment-doc-skill",
-  "desc": "专业的裁判文书生成与质量评判辅助工具",
+  "desc": "Assists with generating Chinese court judgments and assessing their quality.",
   "stars": 44,
   "lang": "",
   "lic": "None",
@@ -2695,7 +2695,7 @@
  {
   "full": "lilialla/legal-document-format-skill",
   "url": "https://github.com/lilialla/legal-document-format-skill",
-  "desc": "把 Word 模板交给 Claude Code、Codex 或兼容 Agent，让 AI 按模板生成、批处理并校验法律文书。",
+  "desc": "Hands Word templates to Claude Code, Codex or any compatible agent so the AI drafts, batch-processes and validates legal documents against the template.",
   "stars": 20,
   "lang": "",
   "lic": "MIT",
@@ -2747,7 +2747,7 @@
  {
   "full": "NJU-LegalAI/Legal-ChatGLM",
   "url": "https://github.com/NJU-LegalAI/Legal-ChatGLM",
-  "desc": "Legal-ChatGLM: 基于中文法律知识的ChatGLM微调模型",
+  "desc": "Legal-ChatGLM: a ChatGLM model fine-tuned on Chinese legal knowledge.",
   "stars": 45,
   "lang": "",
   "lic": "None",
@@ -2799,7 +2799,7 @@
  {
   "full": "zj-ai-lab/shuanglv-legal-skills",
   "url": "https://github.com/zj-ai-lab/shuanglv-legal-skills",
-  "desc": "让 AI Agent 按照律师的工作逻辑处理事实、证据、法律、策略与文书。",
+  "desc": "Lets an AI agent work through facts, evidence, law, strategy and drafting in the order a lawyer would.",
   "stars": 13,
   "lang": "",
   "lic": "",
@@ -2825,7 +2825,7 @@
  {
   "full": "THUboran/china-law-mcp",
   "url": "https://github.com/THUboran/china-law-mcp",
-  "desc": "中国法律条文 MCP 服务器 · 让 AI 引用法条不再编造",
+  "desc": "MCP server for Chinese statutory provisions — so an AI cites real articles instead of inventing them.",
   "stars": 12,
   "lang": "",
   "lic": "MIT",
@@ -2929,7 +2929,7 @@
  {
   "full": "legalize-kr/precedent-kr",
   "url": "https://github.com/legalize-kr/precedent-kr",
-  "desc": "대한민국 판례를 Git 저장소로 관리합니다. 각 판례는 Markdown 파일이고, 각 판례의 선고일자가 Git commit date로 기록됩니다.",
+  "desc": "Korean court precedents managed as a Git repository: each precedent is a Markdown file, and its ruling date is recorded as the Git commit date.",
   "stars": 140,
   "lang": "",
   "lic": "None",
@@ -2937,7 +2937,7 @@
   "pushed": "2026-12-09",
   "cat": "data",
   "src": "gh",
-  "desc_zh": "把韩国判例管理为 Git 仓库。每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期"
+  "desc_zh": "把韩国判例管理为 Git 仓库：每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期"
  },
  {
   "full": "russellbrenner/jurisd",
@@ -3033,7 +3033,7 @@
  {
   "full": "duhu2000/qcc-mcp-legal-oauth",
   "url": "https://github.com/duhu2000/qcc-mcp-legal-oauth",
-  "desc": "企查查法律数据 MCP OAuth 插件（DeepSeek Harness）",
+  "desc": "OAuth MCP plugin for Qichacha legal and company data, built for DeepSeek Harness.",
   "stars": 3,
   "lang": "",
   "lic": "MIT",
@@ -3267,7 +3267,7 @@
  {
   "full": "yabooung/jp-law-citation-graph",
   "url": "https://github.com/yabooung/jp-law-citation-graph",
-  "desc": "English · 日本語 · 한국어",
+  "desc": "Citation graph for Japanese law — a knowledge graph of how Japanese statutes and cases cite each other.",
   "stars": 2,
   "lang": "",
   "lic": "Apache",
@@ -3275,7 +3275,7 @@
   "pushed": "2026-12-04",
   "cat": "retrieval",
   "src": "gh",
-  "desc_zh": "English · 日本語 · 한국어"
+  "desc_zh": "日本法律的引证图谱——把日本法条与判例之间的相互引用做成知识图谱"
  },
  {
   "full": "kgoyal15/dapei-legal-rag",
@@ -3345,7 +3345,7 @@
  {
   "full": "zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-",
   "url": "https://github.com/zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-",
-  "desc": "夜航星中国法学公开文本清洗语料｜Night Cruise Chinese Legal Corpus",
+  "desc": "Night Cruise: a cleaned corpus of public Chinese legal texts.",
   "stars": 1,
   "lang": "",
   "lic": "",
@@ -3592,7 +3592,7 @@
  {
   "full": "china-ai-law-challenge/CAIL2018",
   "url": "https://github.com/china-ai-law-challenge/CAIL2018",
-  "desc": "该项目为 CAIL2018 的代码和模型提交说明。",
+  "desc": "Code and model submission instructions for CAIL2018, the Chinese AI and Law challenge.",
   "stars": 88,
   "lang": "Py",
   "lic": "MIT",
@@ -3696,7 +3696,7 @@
  {
   "full": "eoylab/jftc-actions",
   "url": "https://github.com/eoylab/jftc-actions",
-  "desc": "公正取引委員会の排除措置命令・取適法勧告のデータセットと MCP サーバー。361件・全件に出典URL。違反の判定はしない。",
+  "desc": "Dataset and MCP server for Japan Fair Trade Commission cease-and-desist orders and competition-law recommendations: 361 records, source URL on every one. Does not judge whether a violation occurred.",
   "stars": 1,
   "lang": "JS",
   "lic": "MIT",
@@ -3704,12 +3704,12 @@
   "pushed": "2026-11-18",
   "cat": "mcp",
   "src": "gh",
-  "desc_zh": "公正取引委員会の排除措置命令・取適法勧告のデータセットと MCP サーバー。361件・全件に出典URL。違反の判定はしない。"
+  "desc_zh": "日本公正交易委员会的排除措施命令与竞争法劝告数据集及 MCP 服务器：361 条，每条都附来源 URL；不判定是否构成违法"
  },
  {
   "full": "eoylab/keihyo-cases",
   "url": "https://github.com/eoylab/keihyo-cases",
-  "desc": "景品表示法の措置命令・課徴金納付命令のデータセットと MCP サーバー / Machine-readable dataset of Japanese advertising-law enforcement actions, with an MCP server",
+  "desc": "Machine-readable dataset of Japanese advertising-law enforcement actions (cease-and-desist and surcharge payment orders), with an MCP server.",
   "stars": 0,
   "lang": "JS",
   "lic": "MIT",
@@ -3717,7 +3717,7 @@
   "pushed": "2026-11-18",
   "cat": "mcp",
   "src": "gh",
-  "desc_zh": "景品表示法の措置命令・課徴金納付命令のデータセットと MCP サーバー / Machine-readable dataset of Japanese advertising-law enforcement actions, with an MCP server"
+  "desc_zh": "日本《景品表示法》执法案例（措置命令与课征金缴纳命令）的可机读数据集，附 MCP 服务器"
  },
  {
   "full": "firelex/suzielaw",
@@ -3892,7 +3892,7 @@
  {
   "full": "kingselyjoe/awesome-legal-dsh",
   "url": "https://github.com/kingselyjoe/awesome-legal-dsh",
-  "desc": "⚖️ 法律版 DeepSeek Harness 工具集合——DSH 原生法律项目/Skill/广义法律 AI 全景清单，按 star 排列。Awesome list for legal x DeepSeek Harness.",
+  "desc": "Awesome list of legal projects and skills built natively on DeepSeek Harness, sorted by stars — a panoramic index of legal AI on DSH.",
   "stars": 9,
   "lang": "",
   "lic": "MIT",
