@@ -1,7 +1,7 @@
 # Contributing
 
-Thanks for helping keep this list useful. The bar is high on purpose — a list of 379 verified
-repositories is more useful than a list of 2,000 links, half of them dead.
+Thanks for helping keep this list useful. The bar is high on purpose — a curated list of
+verified repositories is more useful than a long list of links, half of them dead.
 
 ## What belongs here
 
@@ -22,11 +22,11 @@ AI workflow. That means one of:
 
 - **Data portals and API landing pages** (CourtListener REST, EUR-Lex, Westlaw, etc.).
   If it has no cloneable code, it is out of scope — even if it is legal and useful.
-  Other lists cover those; this one covers software.
+  Those are covered by other lists; this one focuses on software.
 - **Closed-source SaaS products.**
 - **Paper-only repositories with no runnable code.**
-- **Abandoned repos** — unless you are *removing* them or marking them. We keep a few
-  🟡/🔴 entries on purpose so readers know what to avoid; new additions should be 🟢.
+- **Archived repositories**, unless they are already listed. Existing 🟡/🔴 entries are kept
+  for completeness; new additions should be 🟢.
 
 ## Entry format
 
@@ -43,10 +43,16 @@ hand-write them; if a status looks wrong, open an issue and we will re-sync.
 
 1. Open a PR that edits `data/readme.json` (add one object to the array) — **or** just open
    an issue with the repo URL and we will fetch it.
-2. Include: `full`, `url`, `desc`, `stars`, `lang`, `lic`, `pushed`, `cat`.
-3. `cat` must be one of: `platform`, `harness`, `mcp`, `skills`, `model`, `data`,
-   `retrieval`, `docproc`, `benchmark`, `awesome`, `general`.
-4. One-line description: what it does and for whom, in under ~140 characters, no marketing.
+2. Include: `full`, `url`, `desc`, `desc_zh`, `stars`, `lang`, `lic`, `pushed`, `cat`.
+3. `cat` must be one of: `platform`, `harness`, `general`, `model`, `data`, `benchmark`,
+   `mcp`, `skills`, `retrieval`, `docproc`, `awesome`.
+4. `desc_zh` is the Chinese description used by `README.zh.md`; if omitted, the Chinese
+   edition falls back to `desc`.
+5. One-line description: what it does and for whom, in under ~140 characters, no marketing.
+6. Ordering is automatic: active entries (🟢) first, then 🟡, then 🔴; within a group,
+   by stars descending. An optional `rank` field (integer) overrides stars as the ordering
+   key for a single entry — larger value sorts earlier. Use it sparingly, for quality
+   judgement, and never to move an entry across status groups.
 
 ## Regenerating the README
 
