@@ -75,6 +75,8 @@ def md_line(r, zh=False):
 
 HEADER_EN = """# Legal AI Hub
 
+**English** · [中文版](README.zh.md) · [Contributing](CONTRIBUTING.md)
+
 ![Updated](https://img.shields.io/badge/updated-2026--12-brightgreen)
 
 > **A survey of the open-source legal AI landscape — what exists, what it does, and where the ecosystem is going.**
@@ -103,12 +105,13 @@ are a quiet historical layer, while recent activity has moved to MCP servers, ag
 small national open-weight models — XLaw-JP passing the Japanese bar exam, OpenThai citing Thai
 statute sections, Apertus from the Swiss AI Initiative.
 
-Related: [中文版 / Chinese version](README.zh.md) · [Contributing](CONTRIBUTING.md)
 
 ---
 """
 
 HEADER_ZH = """# 法律 AI Hub
+
+[English](README.md) · **中文版** · [贡献指南](CONTRIBUTING.md)
 
 ![Updated](https://img.shields.io/badge/updated-2026--12-brightgreen)
 
@@ -138,7 +141,6 @@ HEADER_ZH = """# 法律 AI Hub
 XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiative 的 Apertus。
 下面 63 个 MCP 服务器和 61 个技能包，是这些活动最集中的地方。
 
-相关：[English version](README.md) · [贡献指南](CONTRIBUTING.md)
 
 ---
 """

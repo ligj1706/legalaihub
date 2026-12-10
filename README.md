@@ -1,5 +1,7 @@
 # Legal AI Hub
 
+**English** · [中文版](README.zh.md) · [Contributing](CONTRIBUTING.md)
+
 ![Updated](https://img.shields.io/badge/updated-2026--12-brightgreen)
 
 > **A survey of the open-source legal AI landscape — what exists, what it does, and where the ecosystem is going.**
@@ -27,8 +29,6 @@ Open-source projects related to legal work — from the infrastructure layer to 
 are a quiet historical layer, while recent activity has moved to MCP servers, agent skills, and
 small national open-weight models — XLaw-JP passing the Japanese bar exam, OpenThai citing Thai
 statute sections, Apertus from the Swiss AI Initiative.
-
-Related: [中文版 / Chinese version](README.zh.md) · [Contributing](CONTRIBUTING.md)
 
 ---
 

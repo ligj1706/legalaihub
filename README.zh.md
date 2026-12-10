@@ -1,5 +1,7 @@
 # 法律 AI Hub
 
+[English](README.md) · **中文版** · [贡献指南](CONTRIBUTING.md)
+
 ![Updated](https://img.shields.io/badge/updated-2026--12-brightgreen)
 
 > **一份法律 AI 开源生态的观察——都有什么、各自做什么、这个领域在往哪走。**
@@ -27,8 +29,6 @@
 已成为安静的历史层；近期的活跃转移到 MCP 服务器、Agent 技能，以及小国团队做的开源模型上——
 XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiative 的 Apertus。
 下面 63 个 MCP 服务器和 61 个技能包，是这些活动最集中的地方。
-
-相关：[English version](README.md) · [贡献指南](CONTRIBUTING.md)
 
 ---
 
