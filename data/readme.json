@@ -1115,7 +1115,8 @@
   "pushed": "2026-11-02",
   "cat": "platform",
   "src": "gh",
-  "desc_zh": "事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management."
+  "desc_zh": "事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management.",
+  "rank": 30
  },
  {
   "full": "crane-in-clear-sky/WorkWit-AI-Agent",
@@ -2259,7 +2260,8 @@
   "pushed": "2026-12-09",
   "cat": "platform",
   "src": "gh",
-  "desc_zh": "源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套"
+  "desc_zh": "源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套",
+  "rank": 50
  },
  {
   "full": "apiotrowski-afk/commercial-legal-pl",
@@ -2556,7 +2558,7 @@
   "lic": "None",
   "status": "🟢",
   "pushed": "2026-02-02",
-  "cat": "platform",
+  "cat": "skills",
   "src": "gh",
   "desc_zh": "中国律师分析技能"
  },
@@ -3741,7 +3743,8 @@
   "pushed": "2026-10-07",
   "cat": "platform",
   "src": "gh",
-  "desc_zh": "Harvey 的开源替代。法律 AI 工作台，律师可与专用助理对话、上传合同与文件"
+  "desc_zh": "Harvey 的开源替代。法律 AI 工作台，律师可与专用助理对话、上传合同与文件",
+  "rank": 99999
  },
  {
   "full": "FiscalNote/BillSum",

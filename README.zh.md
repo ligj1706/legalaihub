@@ -53,21 +53,20 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 
 合同审查、法律研究、案件管理等一体化工作台，可整体部署。
 
+- [firelex/suzielaw](https://github.com/firelex/suzielaw) — Harvey 的开源替代。法律 AI 工作台，律师可与专用助理对话、上传合同与文件 · `TS` `MIT` 🟢 2026-10-07
 - [open-legal-products/mike](https://github.com/open-legal-products/mike) — 开源法律 AI 平台 · `TS` `MIT` 🟢 2026-12-09
-- [Lawyer-ray/FachuanHybridSystem](https://github.com/Lawyer-ray/FachuanHybridSystem) — 源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套 · 🟢 2026-12-09
 - [FuturixAI-and-Quantum-Works/Prism-Legal-OS](https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS) — 用于合同分析、法律研究和诉讼的开源法律 AI · `TS` `AGPL` 🟢 2026-10-03
-- [CSlawyer1985/china-lawyer-analyst](https://github.com/CSlawyer1985/china-lawyer-analyst) — 中国律师分析技能 · `None` 🟢 2026-02-02
 - [openlegaldata/oldp](https://github.com/openlegaldata/oldp) — 开放法律数据平台 · `Py` `MIT` 🟢 2026-12-04
-- [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
 - [discover-legal/BigLaw](https://github.com/discover-legal/BigLaw) — 面向法律工作的 AI · `Go` `Apache` 🟢 2026-12-03
 - [jlawyerorg/j-lawyer-org](https://github.com/jlawyerorg/j-lawyer-org) — j-lawyer.org 核心项目与构建 · `AGPL` 🟢 2026-12-07
 - [antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT](https://github.com/antrc2/R2AI2026-BUILD-AI-LEGAL-ASSISTANT) — 法律 RAG 聊天机器人——越南法律问答 API · `Py` 🟢 2026-07-24
-- [firelex/suzielaw](https://github.com/firelex/suzielaw) — Harvey 的开源替代。法律 AI 工作台，律师可与专用助理对话、上传合同与文件 · `TS` `MIT` 🟢 2026-10-07
 - [SuffolkLITLab/docassemble-AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine) — 从一纸法院表格，快速变成 Docassemble 驱动的分步引导式 Web 应用 · `Py` `MIT` 🟢 2026-12-08
 - [leo123-tto/case-board](https://github.com/leo123-tto/case-board) — 案件看板 CaseBoard · 免费律师案件管理软件与本地优先法律 AI 办案工作台 (0.4.x 开源源码；0.5 新版免费下载见 lawtools.top) \| Local-first Legal AI W… · `Rs` 🟢 2026-12-07
 - [HeShen-1/AI-Powered-LegalComplianceAssistant](https://github.com/HeShen-1/AI-Powered-LegalComplianceAssistant) — 本项目是一个集自动化审查、智能化问答、专业化报告生成于一体的 AI 法律服务平台，旨在帮助中小企业和律师事务所提高合同审查效率，降低法律风险。平台通过先进的 AI 技术，实现了对法律文本的深度理解和分析，为用户提供… · `Jv` `Apache` 🟢 2026-03-09
+- [Lawyer-ray/FachuanHybridSystem](https://github.com/Lawyer-ray/FachuanHybridSystem) — 源码公开 · 私有化部署 · 数据自持 · 不是 Demo，是 7×24 跑在生产环境的那一套 · 🟢 2026-12-09
 - [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) — 仅供初步检索——不构成法律意见 · `MIT` 🟢 2026-12-02
 - [Youchu-lawhub/cn-litigation-toolkit](https://github.com/Youchu-lawhub/cn-litigation-toolkit) — cn-litigation-toolkit — 面向执业律师与公司法务的全流程诉讼工具箱 · 🟢 2026-07-11
+- [lawflow-boop/LawLink](https://github.com/lawflow-boop/LawLink) — 事有经纬，案有始终。面向独立律师与小型律所的开源自部署案件管理系统：墨案工作台、管理后台、审批、法院来件、财务与归档。Open-source, self-hosted legal case management. · `TS` `MIT` 🟢 2026-11-02
 - [OneC0de/legal-ai-architect-toolkit](https://github.com/OneC0de/legal-ai-architect-toolkit) — 法律 AI 架构师工具箱 · `MIT` 🟢 2026-04-30
 - [sanketjadhav09/ClearClause-Legal-AI-Assistant](https://github.com/sanketjadhav09/ClearClause-Legal-AI-Assistant) — ClearClause —— 法律 AI 助理 · `MIT` 🟢 2026-06-06
 - [varunreddy03-builds/vidhi-legal-platform](https://github.com/varunreddy03-builds/vidhi-legal-platform) — AI 辅助，资料支撑，图谱连接，逻辑验证，律师决定 · 🟢 2026-11-19
@@ -333,6 +332,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [nevillegrech/gigahorse-toolchain](https://github.com/nevillegrech/gigahorse-toolchain) — 以太坊智能合约的二进制提升与分析框架 · `HTML` 🟢 2026-12-09
 - [CSlawyer1985/contract-review-pro](https://github.com/CSlawyer1985/contract-review-pro) — 专业合同审核 Skill，基于合同审核方法论体系构建，中国法律人适用 · `Py` 🟢 2026-08-14
 - [rohasnagpal/legal-ai-skills](https://github.com/rohasnagpal/legal-ai-skills) — 90 秒搭建一个 AI 驱动的全服务律所 · `JS` `MIT` 🟢 2026-12-07
+- [CSlawyer1985/china-lawyer-analyst](https://github.com/CSlawyer1985/china-lawyer-analyst) — 中国律师分析技能 · `None` 🟢 2026-02-02
 - [apiotrowski-afk/commercial-legal-pl](https://github.com/apiotrowski-afk/commercial-legal-pl) — 波兰商事法律 · `Apache` 🟢 2026-12-06
 - [MiaoQichuan/new-litigation-visualization](https://github.com/MiaoQichuan/new-litigation-visualization) — 把法律画出来 · Make the Law Visible · `AGPL` 🟢 2026-12-07
 - [zh-xx/legal-assistant-skills](https://github.com/zh-xx/legal-assistant-skills) — 面向法律工作的 AI 助理技能。兼容 Claude Code、Codex 等平台 · `Py` `Apache` 🟢 2026-04-18

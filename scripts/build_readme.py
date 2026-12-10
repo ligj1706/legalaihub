@@ -186,13 +186,16 @@ def build(zh=False):
         items = [r for r in rows if r["cat"] == key]
         if not items:
             continue
-        # 排序：先按维护状态（🟢→🟡→🔴），同状态内按星数降序；HF 模型与 GitHub 同规则
-        # status 可能形如 "🟢" 或 "🟢 2026-10"，取首个 emoji 判定
+        # 排序：先按维护状态（🟢→🟡→🔴）分组，组内按星数降序；
+        # 若条目带 rank，则用它替代星数参与排序（rank 越小越靠前）
         STATUS_RANK = {"🟢": 0, "🟡": 1, "🔴": 2}
         def _rank(r):
             st = (r.get("status") or "")[:1]
             return STATUS_RANK.get(st, 3)
-        items.sort(key=lambda x: (_rank(x), -x["stars"], x["full"].lower()))
+        def _order(r):
+            # rank 语义：直接作为“虚拟星数”，越大越靠前
+            return r.get("rank", r["stars"])
+        items.sort(key=lambda x: (_rank(x), -_order(x), x["full"].lower()))
         title = cn if zh else en
         desc = dcn if zh else den
         out.append(f"## {title}\n\n{desc}\n")
