@@ -28,6 +28,9 @@ SECTIONS = [
     ("harness", "Legal Agent Frameworks & Orchestration", "法律 Agent 框架与编排",
      "Agent frameworks, multi-agent orchestration, and harnesses built for legal work.",
      "面向法律工作的 agent 框架、多 agent 编排与 harness。"),
+    ("general", "General Agent Harnesses (legal-ready)", "通用 Agent Harness（可用于法律）",
+     "General-purpose agent harnesses that legal projects are actually built on.",
+     "法律项目实际基于的通用 agent harness。"),
     ("mcp", "MCP Servers", "MCP 服务器",
      "Model Context Protocol servers exposing legal data and tools to any MCP-capable agent.",
      "把法律数据与工具暴露给任意支持 MCP 的 agent 的服务器。"),
@@ -52,9 +55,6 @@ SECTIONS = [
     ("awesome", "Other Awesome Lists", "其他 Awesome 列表",
      "Other legal open-source indexes — read these too.",
      "其他法律开源索引——也值得看。"),
-    ("general", "General Agent Harnesses (legal-ready)", "通用 Agent Harness（可用于法律）",
-     "General-purpose agent harnesses that legal projects are actually built on.",
-     "法律项目实际基于的通用 agent harness。"),
 ]
 
 def esc(s):

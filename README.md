@@ -10,6 +10,7 @@ Open-source projects related to legal work — from the infrastructure layer to 
 
 - **Full-stack Legal Platforms** — Self-hostable or open-source platforms you can run as a whole product.
 - **Legal Agent Frameworks & Orchestration** — Agent frameworks, multi-agent orchestration, and harnesses built for legal work.
+- **General Agent Harnesses (legal-ready)** — General-purpose agent harnesses that legal projects are actually built on.
 - **MCP Servers** — Model Context Protocol servers exposing legal data and tools to any MCP-capable agent.
 - **Agent Skills & Prompt Packs** — Reusable SKILL.md / prompt packages encoding legal procedures.
 - **Open-weight Legal Models** — Legal-domain and legal-adapted language models you can download and run.
@@ -18,7 +19,6 @@ Open-source projects related to legal work — from the infrastructure layer to 
 - **Document Processing** — OCR, parsing, redaction, redlining, and document diffing for legal files.
 - **Benchmarks & Evaluation** — Evaluation suites, benchmarks, and rubrics for legal AI.
 - **Other Awesome Lists** — Other legal open-source indexes — read these too.
-- **General Agent Harnesses (legal-ready)** — General-purpose agent harnesses that legal projects are actually built on.
 
 **How to read it:**
 
@@ -38,6 +38,7 @@ statute sections, Apertus from the Swiss AI Initiative.
 
 - [Full-stack Legal Platforms](#full-stack-legal-platforms)
 - [Legal Agent Frameworks & Orchestration](#legal-agent-frameworks--orchestration)
+- [General Agent Harnesses (legal-ready)](#general-agent-harnesses-legal-ready)
 - [MCP Servers](#mcp-servers)
 - [Agent Skills & Prompt Packs](#agent-skills--prompt-packs)
 - [Open-weight Legal Models](#open-weight-legal-models)
@@ -46,7 +47,6 @@ statute sections, Apertus from the Swiss AI Initiative.
 - [Document Processing](#document-processing)
 - [Benchmarks & Evaluation](#benchmarks--evaluation)
 - [Other Awesome Lists](#other-awesome-lists)
-- [General Agent Harnesses (legal-ready)](#general-agent-harnesses-legal-ready)
 ---
 
 ## Full-stack Legal Platforms
@@ -90,6 +90,21 @@ Agent frameworks, multi-agent orchestration, and harnesses built for legal work.
 - [meta-models/legal-agent-workshop](https://github.com/meta-models/legal-agent-workshop) — Code for building an AI legal agent using Muse Code and Muse Spark · `Py` `MIT` 🟢 2026-11-06
 - [XMUDeepLIT/LegalGraphRAG](https://github.com/XMUDeepLIT/LegalGraphRAG) — [ACL'26 Main] Official code for "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning". · `Py` 🟢 2026-10-31
 - [WenzhuoXu/lawgent](https://github.com/WenzhuoXu/lawgent) — Lawgent — an open-source legal AI agent. 40 official legal databases in 23 jurisdictions, citation-verified; runs on its own loop or inside Claude Cod · `Py` `MIT` 🟢 2026-11-29
+
+## General Agent Harnesses (legal-ready)
+
+General-purpose agent harnesses that legal projects are actually built on.
+
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness: Everything is a Plugin. · `TS` `MIT` 🟢 2026-12-05
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — Your lightweight open-source personal agent. · `Py` `MIT` 🟢 2026-12-10
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. · `Rs` `MIT` 🟢 2026-12-10
+- [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — A reliable coding agent for complex software engineering tasks. · `Go` `MIT` 🟢 2026-11-12
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser pri · `JS` `Apache-2.0` 🟢 2026-12-09
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without · `Py` `Apache-2.0` 🟢 2026-12-10
+- [aden-hive/hive](https://github.com/aden-hive/hive) — Multi-Agent Harness for Production AI · `Py` `Apache-2.0` 🟢 2026-12-10
+- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) — All your AI agent sessions in one place — browse, search, resume. Rust + GPUI. · `Rs` `MIT` 🟢 2026-11-25
+- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) — Agent Plugins — An open standard for packaging agent extensions as distributable plugins · 🟢 2026-12-10
+- [hieuphung97/dely](https://github.com/hieuphung97/dely) — Multi-harness control protocol that turns requests into approved design contracts, orchestrating isolated worker sessions for sequential implementa… · `JS` `MIT` 🟢 2026-11-20
 
 ## MCP Servers
 
@@ -446,21 +461,6 @@ Other legal open-source indexes — read these too.
 - [officeanddragons/awesome-lawtech](https://github.com/officeanddragons/awesome-lawtech) — 😎 A community-curated list of awesome lawtech software and learning resources for legal technology and design. · `HTML` 🔴 2019-10-03
 - [Liquid-Legal-Institute/Meta-Lex](https://github.com/Liquid-Legal-Institute/Meta-Lex) — A curated list to help all people who are interested in the transformation of the legal profession and industry, regardless of stage on their journ… · `CC-BY-SA` 🔴 2022-06-27
 - [monk1337/awesome-legal-machine-learning](https://github.com/monk1337/awesome-legal-machine-learning) — A curated list of awesome legal machine learning algorithms,study materials,libraries and software (by language). · 🔴 2021-11-22
-
-## General Agent Harnesses (legal-ready)
-
-General-purpose agent harnesses that legal projects are actually built on.
-
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness: Everything is a Plugin. · `TS` `MIT` 🟢 2026-12-05
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — Your lightweight open-source personal agent. · `Py` `MIT` 🟢 2026-12-10
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. · `Rs` `MIT` 🟢 2026-12-10
-- [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — A reliable coding agent for complex software engineering tasks. · `Go` `MIT` 🟢 2026-11-12
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser pri · `JS` `Apache-2.0` 🟢 2026-12-09
-- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without · `Py` `Apache-2.0` 🟢 2026-12-10
-- [aden-hive/hive](https://github.com/aden-hive/hive) — Multi-Agent Harness for Production AI · `Py` `Apache-2.0` 🟢 2026-12-10
-- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) — All your AI agent sessions in one place — browse, search, resume. Rust + GPUI. · `Rs` `MIT` 🟢 2026-11-25
-- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) — Agent Plugins — An open standard for packaging agent extensions as distributable plugins · 🟢 2026-12-10
-- [hieuphung97/dely](https://github.com/hieuphung97/dely) — Multi-harness control protocol that turns requests into approved design contracts, orchestrating isolated worker sessions for sequential implementa… · `JS` `MIT` 🟢 2026-11-20
 
 ---
 

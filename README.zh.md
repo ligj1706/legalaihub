@@ -10,6 +10,7 @@
 
 - **可自托管或开源的完整法律 AI 平台**：合同审查、法律研究、案件管理等一体化工作台，可整体部署。
 - **法律 Agent 框架与编排**：面向法律工作的 agent 框架、多 agent 编排与 harness。
+- **通用 Agent Harness（可用于法律）**：法律项目实际基于的通用 agent harness。
 - **MCP 服务器**：把法律数据与工具暴露给任意支持 MCP 的 agent 的服务器。
 - **Agent 技能与提示词包**：封装法律流程的可复用 SKILL.md / 提示词包。
 - **开源法律模型**：可下载运行的法律领域语言模型。
@@ -18,7 +19,6 @@
 - **文档处理**：法律文件的 OCR、解析、脱敏、红线与版本比对。
 - **基准与评测**：法律 AI 的评测集、基准与 rubric。
 - **其他 Awesome 列表**：其他法律开源索引——也值得看。
-- **通用 Agent Harness（可用于法律）**：法律项目实际基于的通用 agent harness。
 
 **怎么看：**
 
@@ -38,6 +38,7 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 
 - [可自托管或开源的完整法律 AI 平台](#可自托管或开源的完整法律-ai-平台)
 - [法律 Agent 框架与编排](#法律-agent-框架与编排)
+- [通用 Agent Harness（可用于法律）](#通用-agent-harness可用于法律)
 - [MCP 服务器](#mcp-服务器)
 - [Agent 技能与提示词包](#agent-技能与提示词包)
 - [开源法律模型](#开源法律模型)
@@ -46,7 +47,6 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [文档处理](#文档处理)
 - [基准与评测](#基准与评测)
 - [其他 Awesome 列表](#其他-awesome-列表)
-- [通用 Agent Harness（可用于法律）](#通用-agent-harness可用于法律)
 ---
 
 ## 可自托管或开源的完整法律 AI 平台
@@ -90,6 +90,21 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [meta-models/legal-agent-workshop](https://github.com/meta-models/legal-agent-workshop) — 使用 Muse Code 与 Muse Spark 构建 AI 法律 agent 的代码 · `Py` `MIT` 🟢 2026-11-06
 - [XMUDeepLIT/LegalGraphRAG](https://github.com/XMUDeepLIT/LegalGraphRAG) — LegalGraphRAG：用于可靠法律推理的多 agent 图谱检索增强生成（ACL'26 Main）官方代码 · `Py` 🟢 2026-10-31
 - [WenzhuoXu/lawgent](https://github.com/WenzhuoXu/lawgent) — Lawgent —— 开源法律 AI agent。覆盖 23 个法域的 40 个官方法律数据库，带引证核验；可跑在自己的循环里或 Claude Code 中 · `Py` `MIT` 🟢 2026-11-29
+
+## 通用 Agent Harness（可用于法律）
+
+法律项目实际基于的通用 agent harness。
+
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness：一切皆插件 · `TS` `MIT` 🟢 2026-12-05
+- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — 轻量开源个人 agent · `Py` `MIT` 🟢 2026-12-10
+- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — 开源 Rust coding agent，支持终端、Web 与桌面。任意模型、多 agent 编队、MCP 与插件、操作系统沙箱 · `Rs` `MIT` 🟢 2026-12-10
+- [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — 面向复杂软件工程任务的可靠 coding agent · `Go` `MIT` 🟢 2026-11-12
+- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — 把任意网站变成 CLI，并为 AI agent 自动化你已登录的 Chrome（Claude Code、Cursor、MCP） · `JS` `Apache-2.0` 🟢 2026-12-09
+- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent —— 开源 AI agent 框架与元 harness：可编排 Claude Code、Codex、Cursor、Pi 与自定义 agent · `Py` `Apache-2.0` 🟢 2026-12-10
+- [aden-hive/hive](https://github.com/aden-hive/hive) — 面向生产级 AI 的多 agent harness · `Py` `Apache-2.0` 🟢 2026-12-10
+- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) — 把所有 AI agent 会话集中到一处——浏览、搜索、恢复。Rust + GPUI · `Rs` `MIT` 🟢 2026-11-25
+- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) — Agent Plugins —— 把 agent 扩展打包为可分发包的开放标准 · 🟢 2026-12-10
+- [hieuphung97/dely](https://github.com/hieuphung97/dely) — 多 harness 控制协议：把请求转成经批准的设计契约，编排隔离的工人会话 · `JS` `MIT` 🟢 2026-11-20
 
 ## MCP 服务器
 
@@ -446,21 +461,6 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [officeanddragons/awesome-lawtech](https://github.com/officeanddragons/awesome-lawtech) — 社区精选的法律科技软件与学习资源清单 · `HTML` 🔴 2019-10-03
 - [Liquid-Legal-Institute/Meta-Lex](https://github.com/Liquid-Legal-Institute/Meta-Lex) — 面向所有对法律职业与行业变革感兴趣者的精选清单 · `CC-BY-SA` 🔴 2022-06-27
 - [monk1337/awesome-legal-machine-learning](https://github.com/monk1337/awesome-legal-machine-learning) — 按语言整理的法律机器学习算法、学习资料、库与软件精选 · 🔴 2021-11-22
-
-## 通用 Agent Harness（可用于法律）
-
-法律项目实际基于的通用 agent harness。
-
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness：一切皆插件 · `TS` `MIT` 🟢 2026-12-05
-- [HKUDS/nanobot](https://github.com/HKUDS/nanobot) — 轻量开源个人 agent · `Py` `MIT` 🟢 2026-12-10
-- [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) — 开源 Rust coding agent，支持终端、Web 与桌面。任意模型、多 agent 编队、MCP 与插件、操作系统沙箱 · `Rs` `MIT` 🟢 2026-12-10
-- [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) — 面向复杂软件工程任务的可靠 coding agent · `Go` `MIT` 🟢 2026-11-12
-- [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) — 把任意网站变成 CLI，并为 AI agent 自动化你已登录的 Chrome（Claude Code、Cursor、MCP） · `JS` `Apache-2.0` 🟢 2026-12-09
-- [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) — Omnigent —— 开源 AI agent 框架与元 harness：可编排 Claude Code、Codex、Cursor、Pi 与自定义 agent · `Py` `Apache-2.0` 🟢 2026-12-10
-- [aden-hive/hive](https://github.com/aden-hive/hive) — 面向生产级 AI 的多 agent harness · `Py` `Apache-2.0` 🟢 2026-12-10
-- [iAmCorey/Wake](https://github.com/iAmCorey/Wake) — 把所有 AI agent 会话集中到一处——浏览、搜索、恢复。Rust + GPUI · `Rs` `MIT` 🟢 2026-11-25
-- [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) — Agent Plugins —— 把 agent 扩展打包为可分发包的开放标准 · 🟢 2026-12-10
-- [hieuphung97/dely](https://github.com/hieuphung97/dely) — 多 harness 控制协议：把请求转成经批准的设计契约，编排隔离的工人会话 · `JS` `MIT` 🟢 2026-11-20
 
 ---
 
