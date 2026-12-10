@@ -16,7 +16,9 @@ Open-source projects related to legal work — from the infrastructure layer to 
 - **Benchmarks** — evaluation suites and rubrics for legal AI
 - **Full-stack platforms** — self-hostable legal AI you can run as a whole product
 - **Agent frameworks** — multi-agent orchestration and harnesses for legal work
+- **General agent harnesses** — coding/agent harnesses legal projects are built on
 - **Document processing** — OCR, redaction, redlining, diffing for legal files
+- **Other lists** — related indexes worth reading
 
 **How to read it:**
 
@@ -34,17 +36,17 @@ statute sections, Apertus from the Swiss AI Initiative.
 
 ## Contents
 
-- [Full-stack Legal Platforms](#full-stack-legal-platforms) (26)
-- [Legal Agent Frameworks & Orchestration](#legal-agent-frameworks--orchestration) (6)
-- [MCP Servers](#mcp-servers) (63)
-- [Agent Skills & Prompt Packs](#agent-skills--prompt-packs) (61)
-- [Open-weight Legal Models](#open-weight-legal-models) (44)
-- [Data & Corpora (code only)](#data--corpora-code-only) (60)
-- [Retrieval & Citation Tooling](#retrieval--citation-tooling) (26)
-- [Document Processing](#document-processing) (7)
-- [Benchmarks & Evaluation](#benchmarks--evaluation) (30)
-- [Other Awesome Lists](#other-awesome-lists) (25)
-- [General Agent Harnesses (legal-ready)](#general-agent-harnesses-legal-ready) (10)
+- [Full-stack Legal Platforms](#full-stack-legal-platforms)
+- [Legal Agent Frameworks & Orchestration](#legal-agent-frameworks--orchestration)
+- [MCP Servers](#mcp-servers)
+- [Agent Skills & Prompt Packs](#agent-skills--prompt-packs)
+- [Open-weight Legal Models](#open-weight-legal-models)
+- [Data & Corpora (code only)](#data--corpora-code-only)
+- [Retrieval & Citation Tooling](#retrieval--citation-tooling)
+- [Document Processing](#document-processing)
+- [Benchmarks & Evaluation](#benchmarks--evaluation)
+- [Other Awesome Lists](#other-awesome-lists)
+- [General Agent Harnesses (legal-ready)](#general-agent-harnesses-legal-ready)
 ---
 
 ## Full-stack Legal Platforms

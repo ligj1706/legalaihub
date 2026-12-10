@@ -93,7 +93,9 @@ Open-source projects related to legal work — from the infrastructure layer to 
 - **Benchmarks** — evaluation suites and rubrics for legal AI
 - **Full-stack platforms** — self-hostable legal AI you can run as a whole product
 - **Agent frameworks** — multi-agent orchestration and harnesses for legal work
+- **General agent harnesses** — coding/agent harnesses legal projects are built on
 - **Document processing** — OCR, redaction, redlining, diffing for legal files
+- **Other lists** — related indexes worth reading
 
 **How to read it:**
 
@@ -129,7 +131,9 @@ HEADER_ZH = """# 法律 AI Hub
 - **评测基准** —— 法律 AI 的评测集与 rubric
 - **全栈平台** —— 可自托管、能整体跑起来的法律 AI
 - **Agent 框架** —— 面向法律工作的多 agent 编排与 harness
+- **通用 Harness** —— 法律项目实际基于的通用 agent harness
 - **文档处理** —— 法律文件的 OCR、脱敏、红线、比对
+- **其他索引** —— 值得一看的相关清单
 
 **怎么看：**
 
@@ -159,7 +163,7 @@ def build(zh=False):
         title = cn if zh else en
         anchor = title.lower().replace(" ", "-")
         anchor = re.sub(r'[^\w\-一-鿿]', '', anchor)
-        toc.append(f"- [{title}](#{anchor}) ({n})")
+        toc.append(f"- [{title}](#{anchor})")
     out.append("\n".join(toc) + "\n---\n")
 
     for key, en, cn, den, dcn in SECTIONS:
