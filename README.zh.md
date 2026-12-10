@@ -11,13 +11,13 @@
 - **可自托管或开源的完整法律 AI 平台**：合同审查、法律研究、案件管理等一体化工作台，可整体部署。
 - **法律 Agent 框架与编排**：面向法律工作的 agent 框架、多 agent 编排与 harness。
 - **通用 Agent Harness（可用于法律）**：法律项目实际基于的通用 agent harness。
-- **MCP 服务器**：把法律数据与工具暴露给任意支持 MCP 的 agent 的服务器。
-- **Agent 技能与提示词包**：封装法律流程的可复用 SKILL.md / 提示词包。
 - **开源法律模型**：可下载运行的法律领域语言模型。
 - **数据与语料（仅代码）**：提供构建法律数据集代码的仓库——法条爬虫、法院爬虫、语料构建。
+- **基准与评测**：法律 AI 的评测集、基准与 rubric。
+- **MCP 服务器**：把法律数据与工具暴露给任意支持 MCP 的 agent 的服务器。
+- **Agent 技能与提示词包**：封装法律流程的可复用 SKILL.md / 提示词包。
 - **检索与引证工具**：引证解析、核验、法律检索与 RAG 基础设施。
 - **文档处理**：法律文件的 OCR、解析、脱敏、红线与版本比对。
-- **基准与评测**：法律 AI 的评测集、基准与 rubric。
 - **其他 Awesome 列表**：其他法律开源索引——也值得看。
 
 **怎么看：**
@@ -39,13 +39,13 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [可自托管或开源的完整法律 AI 平台](#可自托管或开源的完整法律-ai-平台)
 - [法律 Agent 框架与编排](#法律-agent-框架与编排)
 - [通用 Agent Harness（可用于法律）](#通用-agent-harness可用于法律)
-- [MCP 服务器](#mcp-服务器)
-- [Agent 技能与提示词包](#agent-技能与提示词包)
 - [开源法律模型](#开源法律模型)
 - [数据与语料（仅代码）](#数据与语料仅代码)
+- [基准与评测](#基准与评测)
+- [MCP 服务器](#mcp-服务器)
+- [Agent 技能与提示词包](#agent-技能与提示词包)
 - [检索与引证工具](#检索与引证工具)
 - [文档处理](#文档处理)
-- [基准与评测](#基准与评测)
 - [其他 Awesome 列表](#其他-awesome-列表)
 ---
 
@@ -105,6 +105,155 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [iAmCorey/Wake](https://github.com/iAmCorey/Wake) — 把所有 AI agent 会话集中到一处——浏览、搜索、恢复。Rust + GPUI · `Rs` `MIT` 🟢 2026-11-25
 - [agentplugins/agent-plugins-spec](https://github.com/agentplugins/agent-plugins-spec) — Agent Plugins —— 把 agent 扩展打包为可分发包的开放标准 · 🟢 2026-12-10
 - [hieuphung97/dely](https://github.com/hieuphung97/dely) — 多 harness 控制协议：把请求转成经批准的设计契约，编排隔离的工人会话 · `JS` `MIT` 🟢 2026-11-20
+
+## 开源法律模型
+
+可下载运行的法律领域语言模型。
+
+- [Ramseygithub/ai-legal-compliance-assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant) — AI 法律合规助理：针对酒精饮料定价法规，抽取、分析并解释纽约州法规 · `Py` 🟢 2026-02-03
+- [Jeryi-Sun/LLM-and-Law](https://github.com/Jeryi-Sun/LLM-and-Law) — 本仓库专门汇总法律领域大语言模型相关论文 · 🟢 2026-12-08
+- [el1ght/aulite](https://github.com/el1ght/aulite) — 面向 AI 系统的欧盟 AI 法案合规代理 · `TS` 🟢 2026-06-14
+- [QiYao-Wang/AutoPatent](https://github.com/QiYao-Wang/AutoPatent) — AutoPatent 官方仓库（JCIP 2026） · `JS` 🟢 2026-01-04
+- [Paparusi/legal-ai-agent](https://github.com/Paparusi/legal-ai-agent) — 越南语 \| 英语 · `Py` `MIT` 🟢 2026-03-21
+- [zoharbabin/due-diligence-agents](https://github.com/zoharbabin/due-diligence-agents) — 法律标注一种风险，财务标注另一种 · `Py` `Apache` 🟢 2026-12-04
+- [adityaprasad-sudo/ExploreSingapore](https://github.com/adityaprasad-sudo/ExploreSingapore) — 面向新加坡法律、政策与历史的精密 RAG 智能引擎 · `Py` `MIT` 🟢 2026-04-21
+- [sure-scale/doc-haus](https://github.com/sure-scale/doc-haus) — 开源法律 AI agent。文档留在你的硬盘，红线以 Word 修订痕迹返回。OpenCode 分支 · `TS` `GPL3` 🟢 2026-11-28
+- [Ranjith00005/LawLens](https://github.com/Ranjith00005/LawLens) — AI 法律研究助理，从 PDF 文档中提供法律咨询、案件结果预测与报告生成 · `Py` `MIT` 🟢 2026-09-07
+- [Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding](https://github.com/Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding) — 用大语言模型理解孟加拉语法律文书 · 🟢 2026-08-15
+- [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench) — LegalAgentBench：法律领域 LLM agent 评测（论文官方仓库） · `Py` 🟢 2026-04-10
+- [aieng-abdullah/production-rag-assistant](https://github.com/aieng-abdullah/production-rag-assistant) — 面向法律与学术文档的 RAG，带引用级核验：每个论断都引用源文本块并核对原文 · `Py` `MIT` 🟢 2026-10-24
+- [janderswag/docuchat.app](https://github.com/janderswag/docuchat.app) — 面向律师的私有自托管文档问答：解析法律 PDF，用本地开源 LLM（Ollama）查询 · `Py` `MIT` 🟢 2026-07-22
+- [jaablon/buried-events-parser](https://github.com/jaablon/buried-events-parser) — 在 SEC 8-K 文件中找出申报人未披露的重大事件。纯 Python 正则分类器，不用 LLM · `Py` `MIT` 🟢 2026-06-19
+- [nmhieuhieuhieu/LegalChatbotVN_UETThesis](https://github.com/nmhieuhieuhieu/LegalChatbotVN_UETThesis) — 面向越南法律的 AI 法律咨询系统 · `MIT` 🟢 2026-05-14
+- [iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b) — OpenThai 2.0 Legal —— Nemotron-3 上的 30B MoE（约 3B 激活），用 NeMo 训练（CPT/SFT/GRPO）。闭卷记住泰国法条并按 JSON 引用法名与条号；民法商法召回… · `NVIDIA Open Model` 🟢 2026-07
+- [ivo/sage](https://aidb.intlo.com/blog/2026-10-03-ivo-releases-ivo-sage-first-open-source-legal-ai-model-post-trained-f) — Ivo Sage —— DeepSeek V4 Flash 底座，后训练；LAB 全过率 7.2%→15.6% · `Open` 🟢 2026-10
+- [litil/litil-one](https://litil.ai/litil-one) — LiTiL One —— 27B（16.5GB），基于 Qwen3.8-27B 后训练；单张工作站显卡可跑；LAB Contracts 13.3%，胜过 Kimi K3 与 Opus 5.5 · `Open` 🟢 2026-09
+- [navinsreyas/LLM-Finetune-LegalRisk](https://github.com/navinsreyas/LLM-Finetune-LegalRisk) — Legalrisk 分析器 · `MIT` 🟢 2026-07-24
+- [swiss-ai/Apertus-v1.5-70B](https://huggingface.co/swiss-ai/Apertus-v1.5-70B) — Apertus 1.5 70B —— 瑞士 AI Initiative，完全开放（权重 + 数据 + 配方），17T token，262k 上下文，多模态。Apache-2.0；用于瑞士公共部门法律工作，含法院判决翻译 · `Apache` 🟢 2026-09
+- [X-LawJapan/xlaw-jp-27b](https://huggingface.co/X-LawJapan/xlaw-jp-27b) — XLaw-JP-27B —— Qwen3.8-27B 底座，混合检索全部日本法令 + 3.1 万判例摘要，自蒸馏 QLoRA，合同 LoRA 适配器，四样本投票。唯一连续三年通过日本法考的开源模型（129/120/… · `Apache` 🟢 2026-10
+- [PKU-YuanGroup/ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) — ChatLaw：A Powerful LLM Tailored for Chinese Legal. 中文法律大模型 · `AGPL` 🟡 2025-01-04
+- [FudanDISC/DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) — [中文法律大模型] DISC-LawLLM: an intelligent legal system powered by large language models (LLMs) to provide a wid… · `Py` `Apache` 🟡 2025-05-27
+- [irlab-sdu/fuzi.mingcha](https://github.com/irlab-sdu/fuzi.mingcha) — 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及… · `Py` `Apache` 🟡 2025-07-30
+- [tomasonjo-labs/legal-tech-chat](https://github.com/tomasonjo-labs/legal-tech-chat) — 用 LangChain 从 CUAD 合同中抽取结构化数据、构建知识图谱，并通过 LangGraph agent 查询洞察 · `Nb` `MIT` 🟡 2025-06-03
+- [Azure-Samples/ally-legal-assistant](https://github.com/Azure-Samples/ally-legal-assistant) — Ally —— AI 合同助理，基于 Azure OpenAI 的 Word 插件，提供合同分析、实时问答与自动批注 · `JS` 🟡 2025-04-29
+- [R-A-J-1-3/Law-Advisor](https://github.com/R-A-J-1-3/Law-Advisor) — 用 LLaMA 3.2（3B）微调的法律顾问，专门协助法律查询 · `Py` `MIT` 🟡 2025-09-27
+- [KarlaDSJ/LegalArgumentsLLM](https://github.com/KarlaDSJ/LegalArgumentsLLM) — 探索 LLM 在法律文本论证挖掘标注中的潜力 · `None` 🟡 2025-11-04
+- [shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification](https://github.com/shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification) — 面向法律判决分类的零样本与半监督模型 · `None` 🟡 2025-04-30
+- [AndrewZhe/lawyer-llama](https://github.com/AndrewZhe/lawyer-llama) — 中文法律LLaMA (LLaMA for Chinese legel domain) · `Py` `Apache` 🔴 2024-08-28
+- [ICLRandD/Blackstone](https://github.com/ICLRandD/Blackstone) — 用于非结构化法律文本 NLP 的 spaCy 处理管线与模型 · `Py` `Apache` 🔴 2024-07-16
+- [Law-AI/summarization](https://github.com/Law-AI/summarization) — 不同摘要算法在法院判决上的实现 · `Py` 🔴 2022-11-09
+- [microsoft/mattercenter](https://github.com/microsoft/mattercenter) — 微软公司法务部（CELA）与 Office 扩展团队合作开发的庭审中心（Matter Center） · `C#` 🔴 2023-07-07
+- [Breakend/PileOfLaw](https://github.com/Breakend/PileOfLaw) — 面向法律任务、用于预训练语言模型的数据集 · `Nb` 🔴 2022-06-30
+- [Liquid-Legal-Institute/Legal-LLMs-GPTs](https://github.com/Liquid-Legal-Institute/Legal-LLMs-GPTs) — 面向法律的大语言模型与生成式预训练 Transformer · `CC-BY-SA` 🔴 2023-04-13
+- [NisaarAgharia/Indian-LawyerGPT](https://github.com/NisaarAgharia/Indian-LawyerGPT) — 用 QLoRA 微调 Falcon-7B 与 LLaMA 2，构建深入理解印度法律的 AI 模型 · `Nb` 🔴 2024-02-04
+- [thunlp/TopJudge](https://github.com/thunlp/TopJudge) — TopJudge 源码，用于法律判决预测（LJP） · `MIT` 🔴 2018-08-28
+- [CTU-LinguTechies/VN-Law-Advisor](https://github.com/CTU-LinguTechies/VN-Law-Advisor) — 基于越南法律汇编与法规数据库的法律知识检索问答应用 · `TS` `GPL3` 🔴 2024-01-11
+- [billvsme/train_law_llm](https://github.com/billvsme/train_law_llm) — ✏️0成本LLM微调上手项目，⚡️一步一步使用colab训练法律LLM，基于microsoft/phi-1_5、chatglm3，包含lora微调，全参微调 · `Nb` 🔴 2023-12-27
+- [medelman17/blackstone-api](https://github.com/medelman17/blackstone-api) — Blackstone 是处理长篇非结构化法律文本的 spaCy 模型与库 · `Py` 🔴 2021-01-12
+- [suryanshgupta9933/Law-GPT](https://github.com/suryanshgupta9933/Law-GPT) — 基于 Llama-7B-chat、LangChain 与 Streamlit 的印度法聊天机器人 · `Py` `MIT` 🔴 2023-09-24
+- [NJU-LegalAI/Legal-ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM) — Legal-ChatGLM: 基于中文法律知识的ChatGLM微调模型 · `None` 🔴 2023-04-28
+- [InternLM/InternLM-Law](https://github.com/InternLM/InternLM-Law) — InternLM-Law：开源中文法律大语言模型（COLING 2025） · `Apache` 🔴 2024-05-14
+- [Equall/SaulLM-141B-Instruct](https://huggingface.co/Equall/SaulLM-141B-Instruct) — SaulLM 141B —— 在 540B+ 法律 token（法/美）上继续预训练的法律 LLM。最大的开放法律基础模型族，最后更新 2024-07 · `MIT` 🔴 2024-07
+
+## 数据与语料（仅代码）
+
+提供构建法律数据集代码的仓库——法条爬虫、法院爬虫、语料构建。
+
+- [hiddendevj/Crawler_Illegal_Cases_In_China](https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China) — Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从… · `HTML` 🟢 2026-03-12
+- [lexifina/global-law](https://github.com/lexifina/global-law) — 把全世界的法律放进一份 git 历史。每个字都可追溯到写下它的法律，任何国家、任何日期 · 🟢 2026-12-07
+- [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) — 可全文检索的法院数据档案库，收录判决书、口头辩论、法官等持续增长的数据 · `Py` 🟢 2026-12-09
+- [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) — Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual R… · `Py` `MIT` 🟢 2026-09-15
+- [Liquid-Legal-Institute/Legal-Text-Analytics](https://github.com/Liquid-Legal-Institute/Legal-Text-Analytics) — 法律文本分析领域的资源、方法与工具精选 · `CC-BY-SA` 🟢 2026-12-07
+- [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) — 抓取美国法院网站元数据的 API · `HTML` `BSD-2-Cl` 🟢 2026-12-08
+- [worldwidelaw/legal-sources](https://github.com/worldwidelaw/legal-sources) — 由 Legal Data Hunter agent 维护的开放法律数据采集脚本，覆盖 110+ 国家 · `Py` `AGPL` 🟢 2026-12-09
+- [ahmeabd/italia-corpus](https://github.com/ahmeabd/italia-corpus) — 持续更新的意大利立法机读语料库 · `MIT` 🟢 2026-07-18
+- [neelguha/legal-ml-datasets](https://github.com/neelguha/legal-ml-datasets) — 用于法律机器学习的数据集与任务合集 · 🟢 2026-04-19
+- [DCCouncil/law-xml](https://github.com/DCCouncil/law-xml) — 华盛顿特区法条与法典，XML 格式 · 🟢 2026-12-03
+- [RinkeHoekstra/lkif-core](https://github.com/RinkeHoekstra/lkif-core) — LKIF 基础法律概念核心本体 · 🟢 2026-02-23
+- [Vaquill-AI/open-india-law](https://github.com/Vaquill-AI/open-india-law) — 开放结构化的印度一手法律数据：最高法院与全部 25 个高等法院的 3,250 万条判决片段 · `TS` `Apache` 🟢 2026-11-17
+- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — 把韩国判例管理为 Git 仓库。每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期 · `None` 🟢 2026-12-09
+- [vanga/indian-high-court-judgments](https://github.com/vanga/indian-high-court-judgments) — 抓取印度高等法院判决的代码，数据集通过 AWS 开放数据交换发布 · `Py` 🟢 2026-11-23
+- [39la/gitlaw-jp](https://github.com/39la/gitlaw-jp) — 日本立法作为 Git 仓库 · `Py` 🟢 2026-11-13
+- [OpenNyAI/Opennyai](https://github.com/OpenNyAI/Opennyai) — OpenNyAI：高效的印度法律文书 NLP 管线 · `Py` `MIT` 🟢 2026-04-01
+- [vanga/indian-supreme-court-judgments](https://github.com/vanga/indian-supreme-court-judgments) — 抓取印度最高法院判决的代码，数据集通过 AWS 开放数据交换发布 · `Py` `CC-BY-4.` 🟢 2026-10-14
+- [Vaquill-AI/open-us-law](https://github.com/Vaquill-AI/open-us-law) — 开放结构化的美国一手法律语料：500 万+ 条目，涵盖法条、法规、宪法、法院规则等 · `Py` `Apache` 🟢 2026-11-24
+- [cc-archive/legaldb](https://github.com/cc-archive/legaldb) — CC 法律数据库：以 Django 网站形式精选的全球判例与学术资料库 · `Py` `MIT` 🟢 2026-02-26
+- [cool-japan/legalis](https://github.com/cool-japan/legalis) — Legalis-RS：用 Rust 解析、分析与模拟法律法规的框架 · `Rs` `Apache` 🟢 2026-12-08
+- [lttxzmj/chinese-law-corpus](https://github.com/lttxzmj/chinese-law-corpus) — 中国法律法规、司法解释与法院判例的结构化语料，干净 JSON 格式 · 🟢 2026-11-17
+- [freelawproject/courtlistener-api-client](https://github.com/freelawproject/courtlistener-api-client) — CourtListener API 客户端 · `BSD-2-Cl` 🟢 2026-12-07
+- [maastrichtlawtech/case-law-explorer](https://github.com/maastrichtlawtech/case-law-explorer) — 判例探索器的 CI/CD 配置目录 · `MIT` 🟢 2026-11-27
+- [s4nniyusuf/nigerian-legal-corpus](https://github.com/s4nniyusuf/nigerian-legal-corpus) — 尼日利亚法律文本精选语料，含 1999 年宪法、部分法案与拉各斯租赁法 · 🟢 2026-10-16
+- [clarvia-org/clarvia-graph](https://github.com/clarvia-org/clarvia-graph) — 开放式后果图谱、全球 1,000 页指南库（196 国、14 种语言）、Ask Clarvia 与立法变更追踪 · `TS` `EUPL-1.2` 🟢 2026-12-10
+- [pythonclcoding/Free-Books](https://github.com/pythonclcoding/Free-Books) — 面向编程、Python、数据科学、工程等的合法免费书籍与学习资源精选 · 🟢 2026-08-23
+- [javohirmat/uzbek-legal-corpus](https://github.com/javohirmat/uzbek-legal-corpus) — 乌兹别克语法律语料库 · `CC0-1.0` 🟢 2026-11-20
+- [lightbluetitan/legaldatasets-py](https://github.com/lightbluetitan/legaldatasets-py) — legaldatasets 包提供精选的法律、刑事司法与政治数据集合 · `GPL3` 🟢 2026-03-09
+- [rohitjain-rohitjain/global-case-law-tracker](https://github.com/rohitjain-rohitjain/global-case-law-tracker) — 全球判例追踪器 · `MIT` 🟢 2026-12-06
+- [eoin-obrien/courts-service-scraper](https://github.com/eoin-obrien/courts-service-scraper) — 归档已发布书面判决的研究工具 · `MIT` 🟢 2026-07-23
+- [harshildarji/openlegaldata](https://github.com/harshildarji/openlegaldata) — 干净开放的 legal data · `MIT` 🟢 2026-05-31
+- [johnisanerd/n8n-nodes-google-scholar-case-law-api](https://github.com/johnisanerd/n8n-nodes-google-scholar-case-law-api) — n8n 节点：Google 学术判例 API · `MIT` 🟢 2026-06-18
+- [Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) — 欧盟 AI 法案开放数据集：把义务映射到应有证据、期限与审计红旗 · `Py` `CC-BY-4.` 🟢 2026-10-27
+- [NavodPeiris/Sri-Lanka-Case-Law-Dataset](https://github.com/NavodPeiris/Sri-Lanka-Case-Law-Dataset) — 斯里兰卡判例数据集 · `CC-BY-4.` 🟢 2026-05-01
+- [rnckp/opencaselaw-client](https://github.com/rnckp/opencaselaw-client) — OpenCaseLaw Python 客户端 · `MIT` 🟢 2026-12-07
+- [zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-](https://github.com/zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-) — 夜航星中国法学公开文本清洗语料｜Night Cruise Chinese Legal Corpus · 🟢 2026-05-28
+- [advocatebhatnagar/the-legal-stack](https://github.com/advocatebhatnagar/the-legal-stack) — 面向印度法律体系的开源工具、数据集、模型与资源精选 · 🟢 2026-07-27
+- [dacheah/aml-sanctions-law-corpus](https://github.com/dacheah/aml-sanctions-law-corpus) — 反洗钱/反恐融资与金融制裁法律语料（澳、英、美、欧盟 v1） · 🟢 2026-10-15
+- [rnanda17/bluelab-corpus](https://github.com/rnanda17/bluelab-corpus) — 关于海洋遗传资源及其获取与惠益分享的九部国际与欧盟法律文书精选语料 · 🟢 2026-10-11
+- [isaacus-dev/open-australian-legal-corpus-creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator) — 用于创建和更新“开放澳大利亚法律语料库”的代码——首个也是唯一的多法域开放语料库 · `Py` `MIT` 🟡 2025-05-26
+- [courtsbr/JurisMiner](https://github.com/courtsbr/JurisMiner) — 司法判决挖掘工具 · `R` 🟡 2025-07-16
+- [allenai/s2orc](https://github.com/allenai/s2orc) — S2ORC —— Semantic Scholar 开放研究语料库：8100 万+ 全文论文（JSON），广泛用于法律与科学检索 · `Py` 🔴 2024-04-26
+- [The-Atticus-Project/cuad](https://github.com/The-Atticus-Project/cuad) — CUAD（NeurIPS 2021）——510 份合同、41 类条款上的 13,000+ 专家标注，合同审查的标准基准 · `Py` 🔴 2023-07-13
+- [wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution](https://github.com/wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution) — 本次竞赛的参赛方案，与 Jiang Yan、Guan Shuicheng 合作完成 · `Py` 🔴 2024-11-06
+- [Liquid-Legal-Institute/Legal-Ontologies](https://github.com/Liquid-Legal-Institute/Legal-Ontologies) — 法律数据模式与本体领域的资源、方法与工具精选 · `CC-BY-SA` 🔴 2024-03-30
+- [harvard-lil/capstone](https://github.com/harvard-lil/capstone) — 判例访问项目（CAP）——把 690 万份美国法院判决转为结构化数据的脚本 · `HTML` `MIT` 🔴 2024-09-10
+- [yinhao0214/pkulaw_spider](https://github.com/yinhao0214/pkulaw_spider) — 爬取北大法宝网http://www.pkulaw.cn/Case/ · `Py` 🔴 2018-06-10
+- [elenanereiss/Legal-Entity-Recognition](https://github.com/elenanereiss/Legal-Entity-Recognition) — 德语法律文书命名实体识别数据集 · `Py` 🔴 2022-10-19
+- [thunlp/LEVEN](https://github.com/thunlp/LEVEN) — ACL2022 Findings 论文“LEVEN：大规模中文法律事件检测数据集”的代码与数据 · `Py` 🔴 2023-08-04
+- [Legal-NLP-EkStep/legal_NER](https://github.com/Legal-NLP-EkStep/legal_NER) — OpenNyAI：开发开源软件与数据集，推动 AI 驱动的法律解决方案 · `Py` `Apache` 🔴 2024-05-15
+- [reglab/casehold](https://github.com/reglab/casehold) — Zheng 与 Guha 等人 2021 年论文《预训练何时有用？评估法律领域的自监督学习》的代码仓库 · `Py` `Apache` 🔴 2023-03-27
+- [ELS-RD/anonymisation](https://github.com/ELS-RD/anonymisation) — 基于 Flair 嵌入的法国法律案件匿名化 · `Py` `Apache` 🔴 2020-12-09
+- [china-ai-law-challenge/CAIL2018](https://github.com/china-ai-law-challenge/CAIL2018) — 该项目为 CAIL2018 的代码和模型提交说明。 · `Py` `MIT` 🔴 2020-05-07
+- [trusthlt/mining-legal-arguments](https://github.com/trusthlt/mining-legal-arguments) — 挖掘法院判决中的法律论证——数据与软件 · `Py` `Apache` 🔴 2023-05-15
+- [regardscitoyens/the-law-factory](https://github.com/regardscitoyens/the-law-factory) — 法律工厂（La Fabrique de la Loi） · `AGPL` 🔴 2020-11-20
+- [FiscalNote/BillSum](https://github.com/FiscalNote/BillSum) — 美国法案摘要语料库 · `Py` 🔴 2023-08-14
+- [harvard-lil/cap-examples](https://github.com/harvard-lil/cap-examples) — 开始使用 case.law 的示例 · `Nb` `MIT` 🔴 2022-09-13
+- [iliaschalkidis/LegalCrawler](https://github.com/iliaschalkidis/LegalCrawler) — LegalCrawler：自动抓取英文法律语料的工具 · `Py` 🔴 2022-08-18
+- [civictech-India/Indian-Law-Penal-Code-Json](https://github.com/civictech-India/Indian-Law-Penal-Code-Json) — 印度法律、印度法案、刑法典的 JSON 格式数据 · `None` 🔴 2021-06-10
+- [multilexsum/dataset](https://github.com/multilexsum/dataset) — Multi-LexSum：美国民权诉讼的摘要式数据集 · `Nb` 🔴 2022-12-15
+
+## 基准与评测
+
+法律 AI 的评测集、基准与 rubric。
+
+- [harveyai/harvey-labs](https://github.com/harveyai/harvey-labs) — 用于评估和提升 agent 处理法律工作能力的基准 · `Py` `MIT` 🟢 2026-12-09
+- [HazyResearch/legalbench](https://github.com/HazyResearch/legalbench) — 对基础模型法律推理能力进行评测的开放科学项目 · `Py` 🟢 2026-03-30
+- [HKUST-KnowComp/NewtonBench](https://github.com/HKUST-KnowComp/NewtonBench) — NewtonBench：评测 LLM agent 科学定律发现泛化能力的基准（ICLR 2026） · `Py` `MIT` 🟢 2026-02-27
+- [prinz-ai/prinzbench](https://github.com/prinz-ai/prinzbench) — prinzbench —— 私有基准，按 LLM 开展法律研究与分析、定位法源的能力排名 · 🟢 2026-11-28
+- [XMUDeepLIT/LegalGraphRAG](https://github.com/XMUDeepLIT/LegalGraphRAG) — LegalGraphRAG：用于可靠法律推理的多 agent 图谱检索增强生成（ACL'26 Main）官方代码 · `Py` 🟢 2026-10-31
+- [notch776/law_rag_system](https://github.com/notch776/law_rag_system) — 企业法 agent 系统，采用创新的检索与上下文策略 · `Py` 🟢 2026-06-28
+- [param20h/PDF-Assistant-RAG](https://github.com/param20h/PDF-Assistant-RAG) — PDF-Assistant-RAG：完整的生产级 AI 文档助理，可上传复杂 PDF、财务报告等 · `Py` `MIT` 🟢 2026-08-19
+- [russellbrenner/jurisd](https://github.com/russellbrenner/jurisd) — jurisd：面向澳新法律的开放、本地优先的研究与起草工作台 · `TS` `Apache` 🟢 2026-12-09
+- [isaacus-dev/mleb](https://github.com/isaacus-dev/mleb) — 在海量法律嵌入基准（MLEB）上评测嵌入模型的代码 · `Py` `MIT` 🟢 2026-12-06
+- [LEXam-Benchmark/LEXam](https://github.com/LEXam-Benchmark/LEXam) — 在 LEXam 上评测 LLM 的代码——评估 AI 系统法律推理能力的综合基准（ICLR） · `Py` `Apache` 🟢 2026-01-30
+- [Vaquill-AI/open-legal-answer-benchmark](https://github.com/Vaquill-AI/open-legal-answer-benchmark) — 美国法律回答质量的开放可复现基准：经验证的题目、标准库评分器与任何人可复算的结果 · `Py` `MIT` 🟢 2026-09-06
+- [beita6969/JusticeAxis](https://github.com/beita6969/JusticeAxis) — JusticeAxis —— 18 国 256 个多模态刑事案件的判例推理基准（规则适用 vs 无依据的自由裁量） · `MIT` 🟢 2026-10-25
+- [mjyanna/legal-ai-data](https://github.com/mjyanna/legal-ai-data) — 法律 AI 数据集与基准精选，含数据结构、任务类型、评测方法与链接 · 🟢 2026-11-10
+- [alshehriamal1994/uk-statute-retrieval](https://github.com/alshehriamal1994/uk-statute-retrieval) — 面向英国法条检索的神经重排序 · `MIT` 🟢 2026-06-07
+- [raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation](https://github.com/raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation) — 法律合同 LLM：QLoRA 微调与前后评估对比 · `None` 🟢 2026-10-06
+- [SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering](https://github.com/SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering) — 面向尼泊尔法律领域问答的 RAG 框架 · `None` 🟢 2026-03-11
+- [Sergey-Kit/hybrid-retrieval-over-russian-tax-law](https://github.com/Sergey-Kit/hybrid-retrieval-over-russian-tax-law) — P3 —— 俄罗斯税法混合检索 · 🟢 2026-10-28
+- [coastalcph/lex-glue](https://github.com/coastalcph/lex-glue) — LexGLUE：英文法律语言理解基准数据集 · `Py` 🟡 2025-07-23
+- [THUIR/LeCaRDv2](https://github.com/THUIR/LeCaRDv2) — 大规模中文法律案例检索数据集 · `MIT` 🟡 2024-12-29
+- [nguyenthai-duong/Deploying-RAG-on-Kubernetes-with-Jenkins-for-Legal-Document-Retrieval](https://github.com/nguyenthai-duong/Deploying-RAG-on-Kubernetes-with-Jenkins-for-Legal-Document-Retrieval) — 在混合 GCP 架构上构建并部署可扩展的 LLM 检索 API，含完整 CI/CD、IaC 与监控 · `Nb` 🟡 2025-08-10
+- [AbhaySingh71/AI-Lawyer-RAG-with-Deepseek](https://github.com/AbhaySingh71/AI-Lawyer-RAG-with-Deepseek) — AI Lawyer：基于 DeepSeek、Ollama RAG 与 LangChain 的智能推理法律助理 · `Py` `MIT` 🟡 2025-07-15
+- [CSHaitao/LexRAG](https://github.com/CSHaitao/LexRAG) — 多轮法律咨询对话中的 RAG 评测 · `Py` 🟡 2025-03-03
+- [open-compass/LawBench](https://github.com/open-compass/LawBench) — 评测大语言模型法律知识能力的基准 · `Py` `Apache` 🔴 2023-11-13
+- [myx666/LeCaRD](https://github.com/myx666/LeCaRD) — 中文法律案例检索数据集 · `Py` `MIT` 🔴 2024-01-02
+- [harvard-lil/olaw](https://github.com/harvard-lil/olaw) — AI + 法律 API：面向法律 AI 用户体验研究的、基于工具的 RAG 工作台 · `JS` `MIT` 🔴 2024-10-29
+- [bukosabino/justicio](https://github.com/bukosabino/justicio) — 基于西班牙官方公报（BOE）法律数据的检索式助理 · `HTML` `MIT` 🔴 2024-07-17
+- [CSHaitao/LexEval](https://github.com/CSHaitao/LexEval) — LexEval：法律领域大语言模型综合评测基准 · `Py` `MIT` 🔴 2024-10-30
+- [lixx21/legal-document-assistant](https://github.com/lixx21/legal-document-assistant) — 用于查询法律文档的 RAG 应用 · `Nb` 🔴 2024-09-08
+- [Dai-shen/LAiW](https://github.com/Dai-shen/LAiW) — LAiW：中文法律大语言模型基准 · `Py` `MIT` 🔴 2024-07-03
+- [TilmanLudewigtHaufe/GraphAugmented-Legal-RAG](https://github.com/TilmanLudewigtHaufe/GraphAugmented-Legal-RAG) — 从非结构化法律文本构建知识图谱，并用于图谱增强的 RAG · `Py` 🔴 2024-09-22
 
 ## MCP 服务器
 
@@ -240,120 +389,6 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [block42-blockchain-company/smart-wedding-contract](https://github.com/block42-blockchain-company/smart-wedding-contract) — 智能婚礼合同 · `MIT` 🔴 2019-07-23
 - [ahmetkumass/contract-analyzer](https://github.com/ahmetkumass/contract-analyzer) — 使用 Meta-Llama-3-8B-Instruct 的合同分析 RAG 系统 · `None` 🔴 2024-10-07
 
-## 开源法律模型
-
-可下载运行的法律领域语言模型。
-
-- [Ramseygithub/ai-legal-compliance-assistant](https://github.com/Ramseygithub/ai-legal-compliance-assistant) — AI 法律合规助理：针对酒精饮料定价法规，抽取、分析并解释纽约州法规 · `Py` 🟢 2026-02-03
-- [Jeryi-Sun/LLM-and-Law](https://github.com/Jeryi-Sun/LLM-and-Law) — 本仓库专门汇总法律领域大语言模型相关论文 · 🟢 2026-12-08
-- [el1ght/aulite](https://github.com/el1ght/aulite) — 面向 AI 系统的欧盟 AI 法案合规代理 · `TS` 🟢 2026-06-14
-- [QiYao-Wang/AutoPatent](https://github.com/QiYao-Wang/AutoPatent) — AutoPatent 官方仓库（JCIP 2026） · `JS` 🟢 2026-01-04
-- [Paparusi/legal-ai-agent](https://github.com/Paparusi/legal-ai-agent) — 越南语 \| 英语 · `Py` `MIT` 🟢 2026-03-21
-- [zoharbabin/due-diligence-agents](https://github.com/zoharbabin/due-diligence-agents) — 法律标注一种风险，财务标注另一种 · `Py` `Apache` 🟢 2026-12-04
-- [adityaprasad-sudo/ExploreSingapore](https://github.com/adityaprasad-sudo/ExploreSingapore) — 面向新加坡法律、政策与历史的精密 RAG 智能引擎 · `Py` `MIT` 🟢 2026-04-21
-- [sure-scale/doc-haus](https://github.com/sure-scale/doc-haus) — 开源法律 AI agent。文档留在你的硬盘，红线以 Word 修订痕迹返回。OpenCode 分支 · `TS` `GPL3` 🟢 2026-11-28
-- [Ranjith00005/LawLens](https://github.com/Ranjith00005/LawLens) — AI 法律研究助理，从 PDF 文档中提供法律咨询、案件结果预测与报告生成 · `Py` `MIT` 🟢 2026-09-07
-- [Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding](https://github.com/Hazrat-Ali9/LLM-based-Bangla-Legal-Document-Understanding) — 用大语言模型理解孟加拉语法律文书 · 🟢 2026-08-15
-- [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench) — LegalAgentBench：法律领域 LLM agent 评测（论文官方仓库） · `Py` 🟢 2026-04-10
-- [aieng-abdullah/production-rag-assistant](https://github.com/aieng-abdullah/production-rag-assistant) — 面向法律与学术文档的 RAG，带引用级核验：每个论断都引用源文本块并核对原文 · `Py` `MIT` 🟢 2026-10-24
-- [janderswag/docuchat.app](https://github.com/janderswag/docuchat.app) — 面向律师的私有自托管文档问答：解析法律 PDF，用本地开源 LLM（Ollama）查询 · `Py` `MIT` 🟢 2026-07-22
-- [jaablon/buried-events-parser](https://github.com/jaablon/buried-events-parser) — 在 SEC 8-K 文件中找出申报人未披露的重大事件。纯 Python 正则分类器，不用 LLM · `Py` `MIT` 🟢 2026-06-19
-- [nmhieuhieuhieu/LegalChatbotVN_UETThesis](https://github.com/nmhieuhieuhieu/LegalChatbotVN_UETThesis) — 面向越南法律的 AI 法律咨询系统 · `MIT` 🟢 2026-05-14
-- [iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b](https://huggingface.co/iapp/openthai2.0-legal-thaillm-nemotron-3-nano-30b-a3b) — OpenThai 2.0 Legal —— Nemotron-3 上的 30B MoE（约 3B 激活），用 NeMo 训练（CPT/SFT/GRPO）。闭卷记住泰国法条并按 JSON 引用法名与条号；民法商法召回… · `NVIDIA Open Model` 🟢 2026-07
-- [ivo/sage](https://aidb.intlo.com/blog/2026-10-03-ivo-releases-ivo-sage-first-open-source-legal-ai-model-post-trained-f) — Ivo Sage —— DeepSeek V4 Flash 底座，后训练；LAB 全过率 7.2%→15.6% · `Open` 🟢 2026-10
-- [litil/litil-one](https://litil.ai/litil-one) — LiTiL One —— 27B（16.5GB），基于 Qwen3.8-27B 后训练；单张工作站显卡可跑；LAB Contracts 13.3%，胜过 Kimi K3 与 Opus 5.5 · `Open` 🟢 2026-09
-- [navinsreyas/LLM-Finetune-LegalRisk](https://github.com/navinsreyas/LLM-Finetune-LegalRisk) — Legalrisk 分析器 · `MIT` 🟢 2026-07-24
-- [swiss-ai/Apertus-v1.5-70B](https://huggingface.co/swiss-ai/Apertus-v1.5-70B) — Apertus 1.5 70B —— 瑞士 AI Initiative，完全开放（权重 + 数据 + 配方），17T token，262k 上下文，多模态。Apache-2.0；用于瑞士公共部门法律工作，含法院判决翻译 · `Apache` 🟢 2026-09
-- [X-LawJapan/xlaw-jp-27b](https://huggingface.co/X-LawJapan/xlaw-jp-27b) — XLaw-JP-27B —— Qwen3.8-27B 底座，混合检索全部日本法令 + 3.1 万判例摘要，自蒸馏 QLoRA，合同 LoRA 适配器，四样本投票。唯一连续三年通过日本法考的开源模型（129/120/… · `Apache` 🟢 2026-10
-- [PKU-YuanGroup/ChatLaw](https://github.com/PKU-YuanGroup/ChatLaw) — ChatLaw：A Powerful LLM Tailored for Chinese Legal. 中文法律大模型 · `AGPL` 🟡 2025-01-04
-- [FudanDISC/DISC-LawLLM](https://github.com/FudanDISC/DISC-LawLLM) — [中文法律大模型] DISC-LawLLM: an intelligent legal system powered by large language models (LLMs) to provide a wid… · `Py` `Apache` 🟡 2025-05-27
-- [irlab-sdu/fuzi.mingcha](https://github.com/irlab-sdu/fuzi.mingcha) — 夫子•明察司法大模型是由山东大学、浪潮云、中国政法大学联合研发，以 ChatGLM 为大模型底座，基于海量中文无监督司法语料与有监督司法微调数据训练的中文司法大模型。该模型支持法条检索、案例分析、三段论推理判决以及… · `Py` `Apache` 🟡 2025-07-30
-- [tomasonjo-labs/legal-tech-chat](https://github.com/tomasonjo-labs/legal-tech-chat) — 用 LangChain 从 CUAD 合同中抽取结构化数据、构建知识图谱，并通过 LangGraph agent 查询洞察 · `Nb` `MIT` 🟡 2025-06-03
-- [Azure-Samples/ally-legal-assistant](https://github.com/Azure-Samples/ally-legal-assistant) — Ally —— AI 合同助理，基于 Azure OpenAI 的 Word 插件，提供合同分析、实时问答与自动批注 · `JS` 🟡 2025-04-29
-- [R-A-J-1-3/Law-Advisor](https://github.com/R-A-J-1-3/Law-Advisor) — 用 LLaMA 3.2（3B）微调的法律顾问，专门协助法律查询 · `Py` `MIT` 🟡 2025-09-27
-- [KarlaDSJ/LegalArgumentsLLM](https://github.com/KarlaDSJ/LegalArgumentsLLM) — 探索 LLM 在法律文本论证挖掘标注中的潜力 · `None` 🟡 2025-11-04
-- [shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification](https://github.com/shimizumarcel/zero-shot-and-semi-supervised-models-for-legal-judgement-classification) — 面向法律判决分类的零样本与半监督模型 · `None` 🟡 2025-04-30
-- [AndrewZhe/lawyer-llama](https://github.com/AndrewZhe/lawyer-llama) — 中文法律LLaMA (LLaMA for Chinese legel domain) · `Py` `Apache` 🔴 2024-08-28
-- [ICLRandD/Blackstone](https://github.com/ICLRandD/Blackstone) — 用于非结构化法律文本 NLP 的 spaCy 处理管线与模型 · `Py` `Apache` 🔴 2024-07-16
-- [Law-AI/summarization](https://github.com/Law-AI/summarization) — 不同摘要算法在法院判决上的实现 · `Py` 🔴 2022-11-09
-- [microsoft/mattercenter](https://github.com/microsoft/mattercenter) — 微软公司法务部（CELA）与 Office 扩展团队合作开发的庭审中心（Matter Center） · `C#` 🔴 2023-07-07
-- [Breakend/PileOfLaw](https://github.com/Breakend/PileOfLaw) — 面向法律任务、用于预训练语言模型的数据集 · `Nb` 🔴 2022-06-30
-- [Liquid-Legal-Institute/Legal-LLMs-GPTs](https://github.com/Liquid-Legal-Institute/Legal-LLMs-GPTs) — 面向法律的大语言模型与生成式预训练 Transformer · `CC-BY-SA` 🔴 2023-04-13
-- [NisaarAgharia/Indian-LawyerGPT](https://github.com/NisaarAgharia/Indian-LawyerGPT) — 用 QLoRA 微调 Falcon-7B 与 LLaMA 2，构建深入理解印度法律的 AI 模型 · `Nb` 🔴 2024-02-04
-- [thunlp/TopJudge](https://github.com/thunlp/TopJudge) — TopJudge 源码，用于法律判决预测（LJP） · `MIT` 🔴 2018-08-28
-- [CTU-LinguTechies/VN-Law-Advisor](https://github.com/CTU-LinguTechies/VN-Law-Advisor) — 基于越南法律汇编与法规数据库的法律知识检索问答应用 · `TS` `GPL3` 🔴 2024-01-11
-- [billvsme/train_law_llm](https://github.com/billvsme/train_law_llm) — ✏️0成本LLM微调上手项目，⚡️一步一步使用colab训练法律LLM，基于microsoft/phi-1_5、chatglm3，包含lora微调，全参微调 · `Nb` 🔴 2023-12-27
-- [medelman17/blackstone-api](https://github.com/medelman17/blackstone-api) — Blackstone 是处理长篇非结构化法律文本的 spaCy 模型与库 · `Py` 🔴 2021-01-12
-- [suryanshgupta9933/Law-GPT](https://github.com/suryanshgupta9933/Law-GPT) — 基于 Llama-7B-chat、LangChain 与 Streamlit 的印度法聊天机器人 · `Py` `MIT` 🔴 2023-09-24
-- [NJU-LegalAI/Legal-ChatGLM](https://github.com/NJU-LegalAI/Legal-ChatGLM) — Legal-ChatGLM: 基于中文法律知识的ChatGLM微调模型 · `None` 🔴 2023-04-28
-- [InternLM/InternLM-Law](https://github.com/InternLM/InternLM-Law) — InternLM-Law：开源中文法律大语言模型（COLING 2025） · `Apache` 🔴 2024-05-14
-- [Equall/SaulLM-141B-Instruct](https://huggingface.co/Equall/SaulLM-141B-Instruct) — SaulLM 141B —— 在 540B+ 法律 token（法/美）上继续预训练的法律 LLM。最大的开放法律基础模型族，最后更新 2024-07 · `MIT` 🔴 2024-07
-
-## 数据与语料（仅代码）
-
-提供构建法律数据集代码的仓库——法条爬虫、法院爬虫、语料构建。
-
-- [hiddendevj/Crawler_Illegal_Cases_In_China](https://github.com/hiddendevj/Crawler_Illegal_Cases_In_China) — Collection of China illegal cases about web crawler 本项目用来整理所有中国大陆爬虫开发者涉诉与违规相关的新闻、资料与法律法规。致力于帮助在中国大陆工作的爬虫行业从… · `HTML` 🟢 2026-03-12
-- [lexifina/global-law](https://github.com/lexifina/global-law) — 把全世界的法律放进一份 git 历史。每个字都可追溯到写下它的法律，任何国家、任何日期 · 🟢 2026-12-07
-- [freelawproject/courtlistener](https://github.com/freelawproject/courtlistener) — 可全文检索的法院数据档案库，收录判决书、口头辩论、法官等持续增长的数据 · `Py` 🟢 2026-12-09
-- [DevnorsAI/devnors-data-python](https://github.com/DevnorsAI/devnors-data-python) — Devnors Data - Python SDK: 接口,数据API,裁判文书,Legal Case,法律法规,法条,Law Article,企业工商,Company Registry,企业年报,Annual R… · `Py` `MIT` 🟢 2026-09-15
-- [Liquid-Legal-Institute/Legal-Text-Analytics](https://github.com/Liquid-Legal-Institute/Legal-Text-Analytics) — 法律文本分析领域的资源、方法与工具精选 · `CC-BY-SA` 🟢 2026-12-07
-- [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper) — 抓取美国法院网站元数据的 API · `HTML` `BSD-2-Cl` 🟢 2026-12-08
-- [worldwidelaw/legal-sources](https://github.com/worldwidelaw/legal-sources) — 由 Legal Data Hunter agent 维护的开放法律数据采集脚本，覆盖 110+ 国家 · `Py` `AGPL` 🟢 2026-12-09
-- [ahmeabd/italia-corpus](https://github.com/ahmeabd/italia-corpus) — 持续更新的意大利立法机读语料库 · `MIT` 🟢 2026-07-18
-- [neelguha/legal-ml-datasets](https://github.com/neelguha/legal-ml-datasets) — 用于法律机器学习的数据集与任务合集 · 🟢 2026-04-19
-- [DCCouncil/law-xml](https://github.com/DCCouncil/law-xml) — 华盛顿特区法条与法典，XML 格式 · 🟢 2026-12-03
-- [RinkeHoekstra/lkif-core](https://github.com/RinkeHoekstra/lkif-core) — LKIF 基础法律概念核心本体 · 🟢 2026-02-23
-- [Vaquill-AI/open-india-law](https://github.com/Vaquill-AI/open-india-law) — 开放结构化的印度一手法律数据：最高法院与全部 25 个高等法院的 3,250 万条判决片段 · `TS` `Apache` 🟢 2026-11-17
-- [legalize-kr/precedent-kr](https://github.com/legalize-kr/precedent-kr) — 把韩国判例管理为 Git 仓库。每份判例是一个 Markdown 文件，判决日期记为 Git 提交日期 · `None` 🟢 2026-12-09
-- [vanga/indian-high-court-judgments](https://github.com/vanga/indian-high-court-judgments) — 抓取印度高等法院判决的代码，数据集通过 AWS 开放数据交换发布 · `Py` 🟢 2026-11-23
-- [39la/gitlaw-jp](https://github.com/39la/gitlaw-jp) — 日本立法作为 Git 仓库 · `Py` 🟢 2026-11-13
-- [OpenNyAI/Opennyai](https://github.com/OpenNyAI/Opennyai) — OpenNyAI：高效的印度法律文书 NLP 管线 · `Py` `MIT` 🟢 2026-04-01
-- [vanga/indian-supreme-court-judgments](https://github.com/vanga/indian-supreme-court-judgments) — 抓取印度最高法院判决的代码，数据集通过 AWS 开放数据交换发布 · `Py` `CC-BY-4.` 🟢 2026-10-14
-- [Vaquill-AI/open-us-law](https://github.com/Vaquill-AI/open-us-law) — 开放结构化的美国一手法律语料：500 万+ 条目，涵盖法条、法规、宪法、法院规则等 · `Py` `Apache` 🟢 2026-11-24
-- [cc-archive/legaldb](https://github.com/cc-archive/legaldb) — CC 法律数据库：以 Django 网站形式精选的全球判例与学术资料库 · `Py` `MIT` 🟢 2026-02-26
-- [cool-japan/legalis](https://github.com/cool-japan/legalis) — Legalis-RS：用 Rust 解析、分析与模拟法律法规的框架 · `Rs` `Apache` 🟢 2026-12-08
-- [lttxzmj/chinese-law-corpus](https://github.com/lttxzmj/chinese-law-corpus) — 中国法律法规、司法解释与法院判例的结构化语料，干净 JSON 格式 · 🟢 2026-11-17
-- [freelawproject/courtlistener-api-client](https://github.com/freelawproject/courtlistener-api-client) — CourtListener API 客户端 · `BSD-2-Cl` 🟢 2026-12-07
-- [maastrichtlawtech/case-law-explorer](https://github.com/maastrichtlawtech/case-law-explorer) — 判例探索器的 CI/CD 配置目录 · `MIT` 🟢 2026-11-27
-- [s4nniyusuf/nigerian-legal-corpus](https://github.com/s4nniyusuf/nigerian-legal-corpus) — 尼日利亚法律文本精选语料，含 1999 年宪法、部分法案与拉各斯租赁法 · 🟢 2026-10-16
-- [clarvia-org/clarvia-graph](https://github.com/clarvia-org/clarvia-graph) — 开放式后果图谱、全球 1,000 页指南库（196 国、14 种语言）、Ask Clarvia 与立法变更追踪 · `TS` `EUPL-1.2` 🟢 2026-12-10
-- [pythonclcoding/Free-Books](https://github.com/pythonclcoding/Free-Books) — 面向编程、Python、数据科学、工程等的合法免费书籍与学习资源精选 · 🟢 2026-08-23
-- [javohirmat/uzbek-legal-corpus](https://github.com/javohirmat/uzbek-legal-corpus) — 乌兹别克语法律语料库 · `CC0-1.0` 🟢 2026-11-20
-- [lightbluetitan/legaldatasets-py](https://github.com/lightbluetitan/legaldatasets-py) — legaldatasets 包提供精选的法律、刑事司法与政治数据集合 · `GPL3` 🟢 2026-03-09
-- [rohitjain-rohitjain/global-case-law-tracker](https://github.com/rohitjain-rohitjain/global-case-law-tracker) — 全球判例追踪器 · `MIT` 🟢 2026-12-06
-- [eoin-obrien/courts-service-scraper](https://github.com/eoin-obrien/courts-service-scraper) — 归档已发布书面判决的研究工具 · `MIT` 🟢 2026-07-23
-- [harshildarji/openlegaldata](https://github.com/harshildarji/openlegaldata) — 干净开放的 legal data · `MIT` 🟢 2026-05-31
-- [johnisanerd/n8n-nodes-google-scholar-case-law-api](https://github.com/johnisanerd/n8n-nodes-google-scholar-case-law-api) — n8n 节点：Google 学术判例 API · `MIT` 🟢 2026-06-18
-- [Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset) — 欧盟 AI 法案开放数据集：把义务映射到应有证据、期限与审计红旗 · `Py` `CC-BY-4.` 🟢 2026-10-27
-- [NavodPeiris/Sri-Lanka-Case-Law-Dataset](https://github.com/NavodPeiris/Sri-Lanka-Case-Law-Dataset) — 斯里兰卡判例数据集 · `CC-BY-4.` 🟢 2026-05-01
-- [rnckp/opencaselaw-client](https://github.com/rnckp/opencaselaw-client) — OpenCaseLaw Python 客户端 · `MIT` 🟢 2026-12-07
-- [zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-](https://github.com/zararogers338-hash/Night-Cruise-Chinese-Legal-Corpus-) — 夜航星中国法学公开文本清洗语料｜Night Cruise Chinese Legal Corpus · 🟢 2026-05-28
-- [advocatebhatnagar/the-legal-stack](https://github.com/advocatebhatnagar/the-legal-stack) — 面向印度法律体系的开源工具、数据集、模型与资源精选 · 🟢 2026-07-27
-- [dacheah/aml-sanctions-law-corpus](https://github.com/dacheah/aml-sanctions-law-corpus) — 反洗钱/反恐融资与金融制裁法律语料（澳、英、美、欧盟 v1） · 🟢 2026-10-15
-- [rnanda17/bluelab-corpus](https://github.com/rnanda17/bluelab-corpus) — 关于海洋遗传资源及其获取与惠益分享的九部国际与欧盟法律文书精选语料 · 🟢 2026-10-11
-- [isaacus-dev/open-australian-legal-corpus-creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator) — 用于创建和更新“开放澳大利亚法律语料库”的代码——首个也是唯一的多法域开放语料库 · `Py` `MIT` 🟡 2025-05-26
-- [courtsbr/JurisMiner](https://github.com/courtsbr/JurisMiner) — 司法判决挖掘工具 · `R` 🟡 2025-07-16
-- [allenai/s2orc](https://github.com/allenai/s2orc) — S2ORC —— Semantic Scholar 开放研究语料库：8100 万+ 全文论文（JSON），广泛用于法律与科学检索 · `Py` 🔴 2024-04-26
-- [The-Atticus-Project/cuad](https://github.com/The-Atticus-Project/cuad) — CUAD（NeurIPS 2021）——510 份合同、41 类条款上的 13,000+ 专家标注，合同审查的标准基准 · `Py` 🔴 2023-07-13
-- [wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution](https://github.com/wangxupeng/2019Legal-AI-Challenge-Legal-Case-Element-Recognition-solution) — 本次竞赛的参赛方案，与 Jiang Yan、Guan Shuicheng 合作完成 · `Py` 🔴 2024-11-06
-- [Liquid-Legal-Institute/Legal-Ontologies](https://github.com/Liquid-Legal-Institute/Legal-Ontologies) — 法律数据模式与本体领域的资源、方法与工具精选 · `CC-BY-SA` 🔴 2024-03-30
-- [harvard-lil/capstone](https://github.com/harvard-lil/capstone) — 判例访问项目（CAP）——把 690 万份美国法院判决转为结构化数据的脚本 · `HTML` `MIT` 🔴 2024-09-10
-- [yinhao0214/pkulaw_spider](https://github.com/yinhao0214/pkulaw_spider) — 爬取北大法宝网http://www.pkulaw.cn/Case/ · `Py` 🔴 2018-06-10
-- [elenanereiss/Legal-Entity-Recognition](https://github.com/elenanereiss/Legal-Entity-Recognition) — 德语法律文书命名实体识别数据集 · `Py` 🔴 2022-10-19
-- [thunlp/LEVEN](https://github.com/thunlp/LEVEN) — ACL2022 Findings 论文“LEVEN：大规模中文法律事件检测数据集”的代码与数据 · `Py` 🔴 2023-08-04
-- [Legal-NLP-EkStep/legal_NER](https://github.com/Legal-NLP-EkStep/legal_NER) — OpenNyAI：开发开源软件与数据集，推动 AI 驱动的法律解决方案 · `Py` `Apache` 🔴 2024-05-15
-- [reglab/casehold](https://github.com/reglab/casehold) — Zheng 与 Guha 等人 2021 年论文《预训练何时有用？评估法律领域的自监督学习》的代码仓库 · `Py` `Apache` 🔴 2023-03-27
-- [ELS-RD/anonymisation](https://github.com/ELS-RD/anonymisation) — 基于 Flair 嵌入的法国法律案件匿名化 · `Py` `Apache` 🔴 2020-12-09
-- [china-ai-law-challenge/CAIL2018](https://github.com/china-ai-law-challenge/CAIL2018) — 该项目为 CAIL2018 的代码和模型提交说明。 · `Py` `MIT` 🔴 2020-05-07
-- [trusthlt/mining-legal-arguments](https://github.com/trusthlt/mining-legal-arguments) — 挖掘法院判决中的法律论证——数据与软件 · `Py` `Apache` 🔴 2023-05-15
-- [regardscitoyens/the-law-factory](https://github.com/regardscitoyens/the-law-factory) — 法律工厂（La Fabrique de la Loi） · `AGPL` 🔴 2020-11-20
-- [FiscalNote/BillSum](https://github.com/FiscalNote/BillSum) — 美国法案摘要语料库 · `Py` 🔴 2023-08-14
-- [harvard-lil/cap-examples](https://github.com/harvard-lil/cap-examples) — 开始使用 case.law 的示例 · `Nb` `MIT` 🔴 2022-09-13
-- [iliaschalkidis/LegalCrawler](https://github.com/iliaschalkidis/LegalCrawler) — LegalCrawler：自动抓取英文法律语料的工具 · `Py` 🔴 2022-08-18
-- [civictech-India/Indian-Law-Penal-Code-Json](https://github.com/civictech-India/Indian-Law-Penal-Code-Json) — 印度法律、印度法案、刑法典的 JSON 格式数据 · `None` 🔴 2021-06-10
-- [multilexsum/dataset](https://github.com/multilexsum/dataset) — Multi-LexSum：美国民权诉讼的摘要式数据集 · `Nb` 🔴 2022-12-15
-
 ## 检索与引证工具
 
 引证解析、核验、法律检索与 RAG 基础设施。
@@ -396,41 +431,6 @@ XLaw-JP 通过日本法考、OpenThai 能引用泰国法条、瑞士 AI Initiati
 - [OssamaLouati/Legal-AI_Project](https://github.com/OssamaLouati/Legal-AI_Project) — 自动化法律文书分析平台，把繁琐的分析流程自动化 · `TS` 🟢 2026-03-15
 - [gandhiashutosh14/contract-clause-extraction](https://github.com/gandhiashutosh14/contract-clause-extraction) — 合同条款抽取：审计与检查权 · `MIT` 🟢 2026-09-17
 - [AnjaneyaTripathi/knowledge_graph](https://github.com/AnjaneyaTripathi/knowledge_graph) — 基于 SEC 网站诉讼公告文本的法律文档知识图谱 · `Nb` 🔴 2022-02-15
-
-## 基准与评测
-
-法律 AI 的评测集、基准与 rubric。
-
-- [harveyai/harvey-labs](https://github.com/harveyai/harvey-labs) — 用于评估和提升 agent 处理法律工作能力的基准 · `Py` `MIT` 🟢 2026-12-09
-- [HazyResearch/legalbench](https://github.com/HazyResearch/legalbench) — 对基础模型法律推理能力进行评测的开放科学项目 · `Py` 🟢 2026-03-30
-- [HKUST-KnowComp/NewtonBench](https://github.com/HKUST-KnowComp/NewtonBench) — NewtonBench：评测 LLM agent 科学定律发现泛化能力的基准（ICLR 2026） · `Py` `MIT` 🟢 2026-02-27
-- [prinz-ai/prinzbench](https://github.com/prinz-ai/prinzbench) — prinzbench —— 私有基准，按 LLM 开展法律研究与分析、定位法源的能力排名 · 🟢 2026-11-28
-- [XMUDeepLIT/LegalGraphRAG](https://github.com/XMUDeepLIT/LegalGraphRAG) — LegalGraphRAG：用于可靠法律推理的多 agent 图谱检索增强生成（ACL'26 Main）官方代码 · `Py` 🟢 2026-10-31
-- [notch776/law_rag_system](https://github.com/notch776/law_rag_system) — 企业法 agent 系统，采用创新的检索与上下文策略 · `Py` 🟢 2026-06-28
-- [param20h/PDF-Assistant-RAG](https://github.com/param20h/PDF-Assistant-RAG) — PDF-Assistant-RAG：完整的生产级 AI 文档助理，可上传复杂 PDF、财务报告等 · `Py` `MIT` 🟢 2026-08-19
-- [russellbrenner/jurisd](https://github.com/russellbrenner/jurisd) — jurisd：面向澳新法律的开放、本地优先的研究与起草工作台 · `TS` `Apache` 🟢 2026-12-09
-- [isaacus-dev/mleb](https://github.com/isaacus-dev/mleb) — 在海量法律嵌入基准（MLEB）上评测嵌入模型的代码 · `Py` `MIT` 🟢 2026-12-06
-- [LEXam-Benchmark/LEXam](https://github.com/LEXam-Benchmark/LEXam) — 在 LEXam 上评测 LLM 的代码——评估 AI 系统法律推理能力的综合基准（ICLR） · `Py` `Apache` 🟢 2026-01-30
-- [Vaquill-AI/open-legal-answer-benchmark](https://github.com/Vaquill-AI/open-legal-answer-benchmark) — 美国法律回答质量的开放可复现基准：经验证的题目、标准库评分器与任何人可复算的结果 · `Py` `MIT` 🟢 2026-09-06
-- [beita6969/JusticeAxis](https://github.com/beita6969/JusticeAxis) — JusticeAxis —— 18 国 256 个多模态刑事案件的判例推理基准（规则适用 vs 无依据的自由裁量） · `MIT` 🟢 2026-10-25
-- [mjyanna/legal-ai-data](https://github.com/mjyanna/legal-ai-data) — 法律 AI 数据集与基准精选，含数据结构、任务类型、评测方法与链接 · 🟢 2026-11-10
-- [alshehriamal1994/uk-statute-retrieval](https://github.com/alshehriamal1994/uk-statute-retrieval) — 面向英国法条检索的神经重排序 · `MIT` 🟢 2026-06-07
-- [raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation](https://github.com/raghavpli515/Legal-contract-LLM-fine-tuning-with-evaluation) — 法律合同 LLM：QLoRA 微调与前后评估对比 · `None` 🟢 2026-10-06
-- [SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering](https://github.com/SamirWagle/Retrieval-Augmented-Generation-Framework-for-the-Nepali-Legal-Domain-Question-Answering) — 面向尼泊尔法律领域问答的 RAG 框架 · `None` 🟢 2026-03-11
-- [Sergey-Kit/hybrid-retrieval-over-russian-tax-law](https://github.com/Sergey-Kit/hybrid-retrieval-over-russian-tax-law) — P3 —— 俄罗斯税法混合检索 · 🟢 2026-10-28
-- [coastalcph/lex-glue](https://github.com/coastalcph/lex-glue) — LexGLUE：英文法律语言理解基准数据集 · `Py` 🟡 2025-07-23
-- [THUIR/LeCaRDv2](https://github.com/THUIR/LeCaRDv2) — 大规模中文法律案例检索数据集 · `MIT` 🟡 2024-12-29
-- [nguyenthai-duong/Deploying-RAG-on-Kubernetes-with-Jenkins-for-Legal-Document-Retrieval](https://github.com/nguyenthai-duong/Deploying-RAG-on-Kubernetes-with-Jenkins-for-Legal-Document-Retrieval) — 在混合 GCP 架构上构建并部署可扩展的 LLM 检索 API，含完整 CI/CD、IaC 与监控 · `Nb` 🟡 2025-08-10
-- [AbhaySingh71/AI-Lawyer-RAG-with-Deepseek](https://github.com/AbhaySingh71/AI-Lawyer-RAG-with-Deepseek) — AI Lawyer：基于 DeepSeek、Ollama RAG 与 LangChain 的智能推理法律助理 · `Py` `MIT` 🟡 2025-07-15
-- [CSHaitao/LexRAG](https://github.com/CSHaitao/LexRAG) — 多轮法律咨询对话中的 RAG 评测 · `Py` 🟡 2025-03-03
-- [open-compass/LawBench](https://github.com/open-compass/LawBench) — 评测大语言模型法律知识能力的基准 · `Py` `Apache` 🔴 2023-11-13
-- [myx666/LeCaRD](https://github.com/myx666/LeCaRD) — 中文法律案例检索数据集 · `Py` `MIT` 🔴 2024-01-02
-- [harvard-lil/olaw](https://github.com/harvard-lil/olaw) — AI + 法律 API：面向法律 AI 用户体验研究的、基于工具的 RAG 工作台 · `JS` `MIT` 🔴 2024-10-29
-- [bukosabino/justicio](https://github.com/bukosabino/justicio) — 基于西班牙官方公报（BOE）法律数据的检索式助理 · `HTML` `MIT` 🔴 2024-07-17
-- [CSHaitao/LexEval](https://github.com/CSHaitao/LexEval) — LexEval：法律领域大语言模型综合评测基准 · `Py` `MIT` 🔴 2024-10-30
-- [lixx21/legal-document-assistant](https://github.com/lixx21/legal-document-assistant) — 用于查询法律文档的 RAG 应用 · `Nb` 🔴 2024-09-08
-- [Dai-shen/LAiW](https://github.com/Dai-shen/LAiW) — LAiW：中文法律大语言模型基准 · `Py` `MIT` 🔴 2024-07-03
-- [TilmanLudewigtHaufe/GraphAugmented-Legal-RAG](https://github.com/TilmanLudewigtHaufe/GraphAugmented-Legal-RAG) — 从非结构化法律文本构建知识图谱，并用于图谱增强的 RAG · `Py` 🔴 2024-09-22
 
 ## 其他 Awesome 列表
 
